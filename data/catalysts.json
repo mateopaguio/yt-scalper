@@ -1,5 +1,288 @@
 [
   {
+    "event_id": "cat_43888d44220b67",
+    "title": "FDA Pediatric Safety Communications",
+    "source": "FDA Drugs",
+    "published": "2026-11-30T13:42:19-05:00",
+    "url": "http://www.fda.gov/science-research/pediatrics/fda-pediatric-safety-communications",
+    "category": "regulatory",
+    "body_chars": 14912,
+    "has_body": true,
+    "findings": {
+      "is_market_relevant": true,
+      "event_type": "recall_safety",
+      "summary": "FDA's Pediatric Safety Communications page, published 2026-11-30, lists recent pediatric safety items. The most recent entry (November 6, 2026) says FDA is investigating a serious risk of malignancy linked to the Zolgensma gene therapy. The page lists many other recalls and alerts, mostly routine, with the most relevant being the May 11, 2026 Tazverik withdrawal and the June 24, 2025 ELEVIDYS liver-failure investigation.",
+      "companies": [
+        {
+          "company": "Novartis",
+          "ticker": "",
+          "role": "subject"
+        }
+      ],
+      "direction": "likely_negative",
+      "materiality": 4
+    }
+  },
+  {
+    "event_id": "cat_6879954b9fca43",
+    "title": "Tropical Disease Priority Review Voucher Program",
+    "source": "FDA Drugs",
+    "published": "2026-11-30T10:44:54-05:00",
+    "url": "http://www.fda.gov/about-fda/center-drug-evaluation-and-research-cder/tropical-disease-priority-review-voucher-program",
+    "category": "regulatory",
+    "body_chars": 7159,
+    "has_body": true,
+    "findings": {
+      "is_market_relevant": false,
+      "event_type": "other",
+      "summary": "FDA posted an updated general page describing the Tropical Disease Priority Review Voucher program, its eligibility criteria, and the list of qualifying diseases. The page notes a May 22, 2026 Federal Register notice that FDA does not consider Hepatitis Delta Virus to meet the tropical disease standard; no specific sponsor or product is named.",
+      "companies": [],
+      "direction": "unclear",
+      "materiality": 1
+    }
+  },
+  {
+    "event_id": "cat_57708a5c5a7a5a",
+    "title": "2026 Biological Device Application Approvals",
+    "source": "FDA Biologics and Vaccines",
+    "published": "2026-11-30T10:03:08-05:00",
+    "url": "http://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2026-biological-device-application-approvals",
+    "category": "regulatory",
+    "body_chars": 23249,
+    "has_body": true,
+    "findings": {
+      "affected_sectors": [
+        "medical devices",
+        "diagnostics",
+        "blood services"
+      ],
+      "companies": [],
+      "direction": "unclear",
+      "event_type": "regulatory_approval",
+      "is_market_relevant": false,
+      "materiality": 1,
+      "scheduled_date": "",
+      "summary": "FDA CBER published a running 2026 list of biological device applications approved or cleared, covering blood bank, donor screening, diagnostic, and tissue-processing devices, with clearance dates from 01/02/2026 through 10/20/2026. The list is a routine administrative compilation and is not updated for later applicant or status changes."
+    }
+  },
+  {
+    "event_id": "cat_55832484a19ab7",
+    "title": "Upcoming EL-PFDD Meetings",
+    "source": "FDA Drugs",
+    "published": "2026-11-30T09:37:54-05:00",
+    "url": "http://www.fda.gov/industry/prescription-drug-user-fee-amendments/upcoming-el-pfdd-meetings",
+    "category": "regulatory",
+    "body_chars": 2811,
+    "has_body": true,
+    "findings": {
+      "event_type": "other",
+      "summary": "FDA posted a list of upcoming Externally-Led Patient-Focused Drug Development meetings for disease areas with submitted letters of intent, with anticipated dates from January 12, 2027 to September 21, 2027. FDA states it does not conduct these meetings and listing does not reflect endorsement.",
+      "companies": [],
+      "direction": "unclear",
+      "materiality": 1,
+      "is_market_relevant": false,
+      "scheduled_date": "2027-01-12"
+    }
+  },
+  {
+    "event_id": "cat_2056734755ceca",
+    "title": "FDA Grand Rounds - Real-World Evidence Series: Reducing Uncertainty in Regulatory Decisions with Real-World Evidence at the Center for Biologics Evaluation and Research - 12/10/2026",
+    "source": "FDA Biologics and Vaccines",
+    "published": "2026-11-30T09:27:48-05:00",
+    "url": "http://www.fda.gov/science-research/fda-grand-rounds/fda-grand-rounds-real-world-evidence-series-reducing-uncertainty-regulatory-decisions-real-world",
+    "category": "regulatory",
+    "body_chars": 10310,
+    "has_body": true,
+    "findings": {
+      "is_market_relevant": false,
+      "event_type": "other",
+      "summary": "FDA CBER announced an FDA Grand Rounds educational session on real-world evidence in regulatory decisions, scheduled for December 10, 2026, from 12:00 to 1:00 p.m. ET. It is a routine internal educational event with no company-specific or policy-change content.",
+      "companies": [],
+      "direction": "unclear",
+      "materiality": 1,
+      "scheduled_date": "2026-12-10",
+      "affected_sectors": []
+    }
+  },
+  {
+    "event_id": "cat_46c432722221fe",
+    "title": "Cellular, Tissue, and Gene Therapies Advisory Committee July 30, 2026 Meeting Announcement - 07/30/2026",
+    "source": "FDA Biologics and Vaccines",
+    "published": "2026-11-30T09:16:57-05:00",
+    "url": "http://www.fda.gov/advisory-committees/advisory-committee-calendar/cellular-tissue-and-gene-therapies-advisory-committee-july-30-2026-meeting-announcement-07302026",
+    "category": "regulatory",
+    "body_chars": 12589,
+    "has_body": true,
+    "findings": {
+      "is_market_relevant": true,
+      "event_type": "regulatory_action",
+      "summary": "FDA's Cellular, Tissue, and Gene Therapies Advisory Committee will meet July 30, 2026 (time updated to 9:30 a.m.-4:50 p.m. ET) to discuss and make recommendations on Replimune's BLA 125827 for vusolimogene oderparepvec, in combination with nivolumab, for advanced melanoma after prior anti-PD-1 therapy.",
+      "companies": [
+        {
+          "company": "Replimune, Inc.",
+          "ticker": "",
+          "role": "subject"
+        }
+      ],
+      "direction": "unclear",
+      "materiality": 4,
+      "scheduled_date": "2026-07-30",
+      "affected_sectors": [
+        "biotechnology",
+        "oncology",
+        "cell and gene therapy"
+      ]
+    }
+  },
+  {
+    "event_id": "cat_7ef842541775c1",
+    "title": "2026 Biological License Application Supplement Noteworthy Approvals",
+    "source": "FDA Biologics and Vaccines",
+    "published": "2026-11-30T09:14:54-05:00",
+    "url": "http://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2026-biological-license-application-supplement-noteworthy-approvals",
+    "category": "regulatory",
+    "body_chars": 7339,
+    "has_body": true,
+    "findings": {
+      "is_market_relevant": true,
+      "event_type": "regulatory_approval",
+      "summary": "FDA CBER published a list of 2026 biologics license application supplement noteworthy approvals, covering supplements approved from February 5, 2026 through October 8, 2026, including pediatric label expansions for Casgevy, CAPVAXIVE, WILATE, and ASCENIV, a conversion to traditional approval for TECARTUS and BREYANZI, and an AREPANRIX strain update. The list is not updated for later applicant or status changes.",
+      "companies": [
+        {
+          "company": "Ethicon, Inc.",
+          "ticker": "",
+          "role": "subject"
+        },
+        {
+          "company": "GlaxoSmithKline Biologicals",
+          "ticker": "",
+          "role": "subject"
+        },
+        {
+          "company": "Octapharma",
+          "ticker": "",
+          "role": "subject"
+        },
+        {
+          "company": "Vertex Pharmaceuticals, Inc.",
+          "ticker": "VRTX",
+          "role": "subject"
+        },
+        {
+          "company": "Merck Sharp & Dohme LLC",
+          "ticker": "",
+          "role": "subject"
+        },
+        {
+          "company": "ADMA Biologics",
+          "ticker": "ADMA",
+          "role": "subject"
+        },
+        {
+          "company": "CSL Behring LLC",
+          "ticker": "",
+          "role": "subject"
+        },
+        {
+          "company": "Kite Pharma, Inc.",
+          "ticker": "",
+          "role": "subject"
+        },
+        {
+          "company": "BioNTech Manufacturing GmbH",
+          "ticker": "",
+          "role": "subject"
+        },
+        {
+          "company": "Pfizer, Inc.",
+          "ticker": "",
+          "role": "partner"
+        },
+        {
+          "company": "Juno Therapeutics, Inc., a Bristol-Myers Squibb Company",
+          "ticker": "",
+          "role": "subject"
+        },
+        {
+          "company": "ID Biomedical Corporation of Quebec",
+          "ticker": "",
+          "role": "subject"
+        }
+      ],
+      "direction": "likely_positive",
+      "materiality": 2,
+      "affected_sectors": [
+        "biotechnology",
+        "pharmaceuticals",
+        "vaccines",
+        "cell and gene therapy"
+      ]
+    }
+  },
+  {
+    "event_id": "cat_4c8eff9099a1bc",
+    "title": "Cellular, Tissue, and Gene Therapies Advisory Committee July 29, 2026 Meeting Announcement - 07/29/2026",
+    "source": "FDA Biologics and Vaccines",
+    "published": "2026-11-30T09:09:14-05:00",
+    "url": "http://www.fda.gov/advisory-committees/advisory-committee-calendar/cellular-tissue-and-gene-therapies-advisory-committee-july-29-2026-meeting-announcement-07292026",
+    "category": "regulatory",
+    "body_chars": 12545,
+    "has_body": true,
+    "findings": {
+      "is_market_relevant": true,
+      "event_type": "regulatory_action",
+      "summary": "FDA's Cellular, Tissue, and Gene Therapies Advisory Committee will meet July 29, 2026 (9:30 a.m. to 4:50 p.m. ET) to discuss and make recommendations on Capricor's BLA 125842 for deramiocel for cardiomyopathy in Duchenne muscular dystrophy. The meeting time was updated as of 7/16/2026, and the committee's recommendation is non-binding.",
+      "companies": [
+        {
+          "company": "Capricor, Inc.",
+          "ticker": "",
+          "role": "subject"
+        }
+      ],
+      "direction": "unclear",
+      "materiality": 4,
+      "scheduled_date": "2026-07-29",
+      "affected_sectors": [
+        "biotechnology",
+        "gene and cell therapy"
+      ]
+    }
+  },
+  {
+    "event_id": "cat_f65a7ea4a19bac",
+    "title": "Spring Wire Guide Recall: Arrow International Removes Products Containing Spring Wire Guide Components",
+    "source": "FDA MedWatch Safety Alerts",
+    "published": "2026-11-30T00:00:00-05:00",
+    "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spring-wire-guide-recall-arrow-international-removes-products-containing-spring-wire-guide",
+    "category": "regulatory",
+    "body_chars": 4785,
+    "has_body": true,
+    "findings": {
+      "affected_sectors": [
+        "medical devices",
+        "healthcare"
+      ],
+      "companies": [
+        {
+          "company": "Arrow International (subsidiary of Teleflex Incorporated)",
+          "ticker": "",
+          "role": "subject"
+        },
+        {
+          "company": "Teleflex Incorporated",
+          "ticker": "",
+          "role": "subject"
+        }
+      ],
+      "direction": "likely_negative",
+      "event_type": "recall_safety",
+      "is_market_relevant": true,
+      "materiality": 4,
+      "scheduled_date": "",
+      "summary": "FDA classified as Class I (most serious) the recall by Arrow International, a Teleflex subsidiary, of about 20 PICC, JACC, and guidewire products containing hydrophilic-coated Spring Wire Guide components, due to possible inconsistent coating swelling and detachment that could cause emboli. Arrow reported no serious injuries or deaths as of November 5, 2026, and customers were told to quarantine and return affected product."
+    }
+  },
+  {
     "event_id": "cat_d7ab0029cc21de",
     "title": "SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting",
     "source": "SEC Press Releases",

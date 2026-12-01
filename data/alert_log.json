@@ -3028,6 +3028,16 @@
       "reason": "suppressed_not_owner",
       "headline": "22 ticker(s) tracked / 159 signal(s) resolved",
       "key": "digest:all:32a26a267c"
+    },
+    {
+      "at": "2026-12-01T13:30:28.362207+00:00",
+      "runner": "github-actions",
+      "tier": "critical",
+      "ticker": "NVS",
+      "delivered": false,
+      "reason": "suppressed_not_owner",
+      "headline": "NVS \u2014 recall safety (materiality 4/5)",
+      "key": "cat:cat_43888d44220b67:cb9855c3"
     }
   ],
   "ops": {},
