@@ -1,5 +1,11 @@
 [
   {
+    "generated_at": "2026-12-02T12:11:31.506112+00:00",
+    "video_count": 0,
+    "ticker_count": 0,
+    "trigger": "github-actions"
+  },
+  {
     "generated_at": "2026-12-01T13:29:30.273761+00:00",
     "video_count": 0,
     "ticker_count": 0,
@@ -710,12 +716,6 @@
   {
     "generated_at": "2026-10-29T18:27:48.626545+00:00",
     "video_count": 6,
-    "ticker_count": 150,
-    "trigger": "scheduled"
-  },
-  {
-    "generated_at": "2026-10-29T12:40:30.557732+00:00",
-    "video_count": 8,
     "ticker_count": 150,
     "trigger": "scheduled"
   }

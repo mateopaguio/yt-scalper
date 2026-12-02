@@ -1,5 +1,29 @@
 [
   {
+    "event_id": "cat_c13e3cc7aeff6c",
+    "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+    "source": "SEC Press Releases",
+    "published": "2026-12-01T16:00:52-05:00",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+    "category": "regulatory",
+    "body_chars": 0,
+    "has_body": false,
+    "findings": {
+      "is_market_relevant": true,
+      "event_type": "enforcement",
+      "summary": "The SEC announced charges against Morgan Stanley entities for security-based swap reporting violations. Only the headline was retrieved; no body text describing penalties or details was available.",
+      "companies": [
+        {
+          "company": "Morgan Stanley",
+          "ticker": "MS",
+          "role": "subject"
+        }
+      ],
+      "direction": "likely_negative",
+      "materiality": 2
+    }
+  },
+  {
     "event_id": "cat_43888d44220b67",
     "title": "FDA Pediatric Safety Communications",
     "source": "FDA Drugs",
