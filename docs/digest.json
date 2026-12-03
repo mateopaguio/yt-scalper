@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:11:31.506112+00:00",
+  "generated_at": "2026-12-03T15:31:44.788847+00:00",
   "video_count": 0,
   "videos": [],
   "aggregate": {
@@ -68,6 +68,25 @@
   },
   "catalysts": [
     {
+      "event_id": "cat_295fb5e790c564",
+      "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
+      "source": "SEC Press Releases",
+      "published": "2026-12-02T13:15:00-05:00",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
+      "category": "regulatory",
+      "body_chars": 0,
+      "has_body": false,
+      "findings": {
+        "is_market_relevant": false,
+        "event_type": "regulatory_action",
+        "summary": "The SEC published guidance on proxy voting responsibilities for investment advisers. Only the headline was retrieved; no body text was available to confirm details.",
+        "companies": [],
+        "direction": "unclear",
+        "materiality": 1
+      },
+      "_state": "new"
+    },
+    {
       "event_id": "cat_c13e3cc7aeff6c",
       "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
       "source": "SEC Press Releases",
@@ -90,7 +109,7 @@
         "direction": "likely_negative",
         "materiality": 2
       },
-      "_state": "new"
+      "_state": "seen"
     },
     {
       "event_id": "cat_43888d44220b67",
@@ -429,7 +448,7 @@
       "180": 0
     },
     "price_feed_healthy": true,
-    "last_run": "2026-12-02T12:11:31.623516+00:00",
+    "last_run": "2026-12-03T15:31:44.880581+00:00",
     "warning": "",
     "note": "Statistical conclusions need a few hundred resolved signals. At the 7-day horizon there are 159."
   },
@@ -443,8 +462,8 @@
     "diagnostics": [
       {
         "ticker": "SPY",
-        "bars": 1254,
-        "range": "2021-12-02 .. 2026-12-01",
+        "bars": 1255,
+        "range": "2021-12-03 .. 2026-12-03",
         "missing_fields": [],
         "usable": true,
         "last_fired": {
@@ -455,8 +474,8 @@
       },
       {
         "ticker": "QQQ",
-        "bars": 1254,
-        "range": "2021-12-02 .. 2026-12-01",
+        "bars": 1255,
+        "range": "2021-12-03 .. 2026-12-03",
         "missing_fields": [],
         "usable": true,
         "last_fired": {
@@ -501,6 +520,28 @@
   "catalyst_changes": {
     "new": [
       {
+        "event_id": "cat_295fb5e790c564",
+        "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
+        "source": "SEC Press Releases",
+        "published": "2026-12-02T13:15:00-05:00",
+        "url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
+        "category": "regulatory",
+        "body_chars": 0,
+        "has_body": false,
+        "findings": {
+          "is_market_relevant": false,
+          "event_type": "regulatory_action",
+          "summary": "The SEC published guidance on proxy voting responsibilities for investment advisers. Only the headline was retrieved; no body text was available to confirm details.",
+          "companies": [],
+          "direction": "unclear",
+          "materiality": 1
+        },
+        "_state": "new"
+      }
+    ],
+    "updated": [],
+    "unchanged": [
+      {
         "event_id": "cat_c13e3cc7aeff6c",
         "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
         "source": "SEC Press Releases",
@@ -523,11 +564,8 @@
           "direction": "likely_negative",
           "materiality": 2
         },
-        "_state": "new"
-      }
-    ],
-    "updated": [],
-    "unchanged": [
+        "_state": "seen"
+      },
       {
         "event_id": "cat_43888d44220b67",
         "title": "FDA Pediatric Safety Communications",
@@ -824,9 +862,9 @@
     "counts": {
       "new": 1,
       "updated": 0,
-      "unchanged": 9
+      "unchanged": 10
     },
-    "known_events": 166,
+    "known_events": 167,
     "note": "Freshness is measured against our own record, not against a publication date. An event is new because we have never stored it, not because it was published recently."
   },
   "funnel": {
@@ -1254,294 +1292,294 @@
       "META": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NVDA": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "TSLA": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CRWV": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 422,
+        "bars": 424,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "AAPL": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "LRCX": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NFLX": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "MSFT": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "IBM": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NBIS": {
         "status": "degraded",
         "detail": "2 move(s) >=35% - possible unadjusted split",
-        "bars": 530,
+        "bars": 532,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "AMD": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "GOOGL": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "T": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "TMUS": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "WDC": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "AXP": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "BE": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "UBER": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NCLH": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "HOOD": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "AMZN": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CVX": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "ORCL": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "VZ": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "XOM": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "TTWO": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "STX": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "SBUX": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "LLY": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "KO": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "KLAC": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CAT": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "V": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "SPGI": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "ADP": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "VRT": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "COR": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CGNX": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NOK": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CHPT": {
         "status": "degraded",
         "detail": "2 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "QQQ": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "SPY": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       }
@@ -1561,7 +1599,7 @@
           "ticker": "META",
           "state": "resolved",
           "why": "",
-          "age_days": 37,
+          "age_days": 38,
           "return_pct": -1.64,
           "relative": {
             "qqq_pct": 1.271,
@@ -1575,7 +1613,7 @@
           "ticker": "NVDA",
           "state": "resolved",
           "why": "",
-          "age_days": 37,
+          "age_days": 38,
           "return_pct": 0.9,
           "relative": {
             "qqq_pct": 1.271,
@@ -1589,7 +1627,7 @@
           "ticker": "TSLA",
           "state": "resolved",
           "why": "",
-          "age_days": 37,
+          "age_days": 38,
           "return_pct": 4.04,
           "relative": {
             "qqq_pct": 1.271,
@@ -1603,7 +1641,7 @@
           "ticker": "CRWV",
           "state": "resolved",
           "why": "",
-          "age_days": 37,
+          "age_days": 38,
           "return_pct": 7.94,
           "relative": {
             "qqq_pct": 1.271,
@@ -1617,7 +1655,7 @@
           "ticker": "AAPL",
           "state": "resolved",
           "why": "",
-          "age_days": 37,
+          "age_days": 38,
           "return_pct": 0.93,
           "relative": {
             "qqq_pct": 1.271,
@@ -1631,7 +1669,7 @@
           "ticker": "LRCX",
           "state": "resolved",
           "why": "",
-          "age_days": 37,
+          "age_days": 38,
           "return_pct": 1.41,
           "relative": {
             "qqq_pct": 1.271,
@@ -1645,7 +1683,7 @@
           "ticker": "NFLX",
           "state": "resolved",
           "why": "",
-          "age_days": 37,
+          "age_days": 38,
           "return_pct": -2.16,
           "relative": {
             "qqq_pct": 1.271,
@@ -1659,7 +1697,7 @@
           "ticker": "MSFT",
           "state": "resolved",
           "why": "",
-          "age_days": 37,
+          "age_days": 38,
           "return_pct": -0.24,
           "relative": {
             "qqq_pct": 1.271,
@@ -1673,7 +1711,7 @@
           "ticker": "IBM",
           "state": "resolved",
           "why": "",
-          "age_days": 37,
+          "age_days": 38,
           "return_pct": -1.26,
           "relative": {
             "qqq_pct": 1.271,
@@ -1687,7 +1725,7 @@
           "ticker": "NBIS",
           "state": "resolved",
           "why": "",
-          "age_days": 37,
+          "age_days": 38,
           "return_pct": 11.22,
           "relative": {
             "qqq_pct": 1.271,
@@ -1701,7 +1739,7 @@
           "ticker": "AMD",
           "state": "resolved",
           "why": "",
-          "age_days": 37,
+          "age_days": 38,
           "return_pct": 5.45,
           "relative": {
             "qqq_pct": 1.271,
@@ -1715,7 +1753,7 @@
           "ticker": "GOOGL",
           "state": "resolved",
           "why": "",
-          "age_days": 37,
+          "age_days": 38,
           "return_pct": 1.19,
           "relative": {
             "qqq_pct": 1.271,
@@ -1731,74 +1769,74 @@
         {
           "ticker": "SOFI",
           "state": "stale",
-          "why": "never measured, 37d old",
-          "age_days": 37
+          "why": "never measured, 38d old",
+          "age_days": 38
         },
         {
           "ticker": "RDDT",
           "state": "stale",
-          "why": "never measured, 37d old",
-          "age_days": 37
+          "why": "never measured, 38d old",
+          "age_days": 38
         },
         {
           "ticker": "NOW",
           "state": "stale",
-          "why": "never measured, 37d old",
-          "age_days": 37
+          "why": "never measured, 38d old",
+          "age_days": 38
         },
         {
           "ticker": "SNDK",
           "state": "stale",
-          "why": "never measured, 37d old",
-          "age_days": 37
+          "why": "never measured, 38d old",
+          "age_days": 38
         },
         {
           "ticker": "SMH",
           "state": "stale",
-          "why": "never measured, 37d old",
-          "age_days": 37
+          "why": "never measured, 38d old",
+          "age_days": 38
         },
         {
           "ticker": "QS",
           "state": "stale",
-          "why": "never measured, 37d old",
-          "age_days": 37
+          "why": "never measured, 38d old",
+          "age_days": 38
         },
         {
           "ticker": "CRWD",
           "state": "stale",
-          "why": "never measured, 37d old",
-          "age_days": 37
+          "why": "never measured, 38d old",
+          "age_days": 38
         },
         {
           "ticker": "CPAY",
           "state": "stale",
-          "why": "never measured, 37d old",
-          "age_days": 37
+          "why": "never measured, 38d old",
+          "age_days": 38
         },
         {
           "ticker": "MRNA",
           "state": "stale",
-          "why": "never measured, 37d old",
-          "age_days": 37
+          "why": "never measured, 38d old",
+          "age_days": 38
         },
         {
           "ticker": "DECK",
           "state": "stale",
-          "why": "never measured, 37d old",
-          "age_days": 37
+          "why": "never measured, 38d old",
+          "age_days": 38
         },
         {
           "ticker": "NEM",
           "state": "stale",
-          "why": "never measured, 37d old",
-          "age_days": 37
+          "why": "never measured, 38d old",
+          "age_days": 38
         },
         {
           "ticker": "OMC",
           "state": "stale",
-          "why": "never measured, 37d old",
-          "age_days": 37
+          "why": "never measured, 38d old",
+          "age_days": 38
         }
       ],
       "unpriceable": [
@@ -1806,37 +1844,37 @@
           "ticker": "ETH",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 37
+          "age_days": 38
         },
         {
           "ticker": "BTC",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 37
+          "age_days": 38
         },
         {
           "ticker": "HYPE",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 37
+          "age_days": 38
         },
         {
           "ticker": "ETH",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 32
+          "age_days": 33
         },
         {
           "ticker": "BTC",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 32
+          "age_days": 33
         },
         {
           "ticker": "HYPE",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 32
+          "age_days": 33
         }
       ],
       "failed": []
@@ -1999,7 +2037,7 @@
           "direction": "likely_negative",
           "materiality": 2
         },
-        "_state": "new",
+        "_state": "seen",
         "_radar": {
           "bucket": "priority",
           "reason": "",
@@ -2016,7 +2054,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 0.6330766259375
+          "age_days": 1.7721272212037036
         }
       },
       {
@@ -2059,7 +2097,7 @@
             "why": "14912 characters of announcement text"
           },
           "materiality": 4,
-          "age_days": 1.7292919037152779
+          "age_days": 2.868342498981481
         }
       },
       {
@@ -2173,11 +2211,42 @@
             "why": "7339 characters of announcement text"
           },
           "materiality": 2,
-          "age_days": 1.9149979222337963
+          "age_days": 3.0540485175
         }
       }
     ],
     "archive": [
+      {
+        "event_id": "cat_295fb5e790c564",
+        "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
+        "source": "SEC Press Releases",
+        "published": "2026-12-02T13:15:00-05:00",
+        "url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
+        "category": "regulatory",
+        "body_chars": 0,
+        "has_body": false,
+        "findings": {
+          "is_market_relevant": false,
+          "event_type": "regulatory_action",
+          "summary": "The SEC published guidance on proxy voting responsibilities for investment advisers. Only the headline was retrieved; no body text was available to confirm details.",
+          "companies": [],
+          "direction": "unclear",
+          "materiality": 1
+        },
+        "_state": "new",
+        "_radar": {
+          "bucket": "archive",
+          "reason": "no verified public company behind it",
+          "verified": [],
+          "evidence": {
+            "primary": false,
+            "grade": "headline only",
+            "why": "the announcement body was never retrieved; only the headline is known"
+          },
+          "materiality": 1,
+          "age_days": 0.8873124063888889
+        }
+      },
       {
         "event_id": "cat_6879954b9fca43",
         "title": "Tropical Disease Priority Review Voucher Program",
@@ -2206,7 +2275,7 @@
             "why": "7159 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 1.8524979222337963
+          "age_days": 2.9915485175
         }
       },
       {
@@ -2243,7 +2312,7 @@
             "why": "23249 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 1.8815025518634259
+          "age_days": 3.0205531471296294
         }
       },
       {
@@ -2275,7 +2344,7 @@
             "why": "2811 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 1.899025700011574
+          "age_days": 3.0380762952777776
         }
       },
       {
@@ -2308,7 +2377,7 @@
             "why": "10310 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 1.906039588900463
+          "age_days": 3.0450901841666664
         }
       },
       {
@@ -2351,7 +2420,7 @@
             "why": "12589 characters of announcement text"
           },
           "materiality": 4,
-          "age_days": 1.9135743111226853
+          "age_days": 3.0526249063888886
         }
       },
       {
@@ -2393,7 +2462,7 @@
             "why": "12545 characters of announcement text"
           },
           "materiality": 4,
-          "age_days": 1.9189331074189815
+          "age_days": 3.057983702685185
         }
       },
       {
@@ -2440,43 +2509,43 @@
             "why": "4785 characters of announcement text"
           },
           "materiality": 4,
-          "age_days": 2.3003451444560183
+          "age_days": 3.439395739722222
         }
       }
     ],
     "counts": {
       "upcoming": 0,
       "priority": 3,
-      "archive": 7
+      "archive": 8
     },
     "duplicates_collapsed": 0,
     "headline_only_promoted": 1,
     "primary_source_backed": 2,
     "archive_reasons": {
-      "no verified public company behind it": 7
+      "no verified public company behind it": 8
     },
     "note": "Promotion requires a company that resolves to a listed ticker. Archived events are kept, with the reason they were archived."
   },
   "health": {
     "last_attempt": {
-      "at": "2026-12-02T12:08:14.351283+00:00",
-      "display": "Dec 02, 7:08 AM EST",
+      "at": "2026-12-03T15:28:25.305186+00:00",
+      "display": "Dec 03, 10:28 AM EST",
       "trigger": "github-actions",
       "ok": null,
       "error": "",
-      "age_hours": 0.07096393444444445
+      "age_hours": 0.07180209333333333
     },
     "last_success": {
-      "at": "2026-12-01T13:26:06.359176+00:00",
-      "display": "Dec 01, 8:26 AM EST",
+      "at": "2026-12-02T12:08:14.351283+00:00",
+      "display": "Dec 02, 7:08 AM EST",
       "trigger": "github-actions",
-      "age_hours": 22.773183964166666,
+      "age_hours": 27.4081781775,
       "ingested": 0
     },
     "stale": true,
     "expected_hours": 6.0,
-    "overdue_hours": 16.8,
-    "stale_message": "No successful ingestion in 22.8h - 16.8h past the expected 6h schedule",
+    "overdue_hours": 21.4,
+    "stale_message": "No successful ingestion in 27.4h - 21.4h past the expected 6h schedule",
     "consecutive_failures": 0,
     "crashed_runs": 0,
     "sources": {
@@ -2488,10 +2557,10 @@
       "newest_ingested_display": "not recorded before this release"
     },
     "market_data": {
-      "attempted": "2026-12-02T12:11:31.623516+00:00",
-      "as_of": "2026-12-02T12:11:31.623516+00:00",
-      "as_of_display": "Dec 02, 7:11 AM EST",
-      "attempted_display": "Dec 02, 7:11 AM EST",
+      "attempted": "2026-12-03T15:31:44.880581+00:00",
+      "as_of": "2026-12-03T15:31:44.880581+00:00",
+      "as_of_display": "Dec 03, 10:31 AM EST",
+      "attempted_display": "Dec 03, 10:31 AM EST",
       "feed_healthy": true,
       "scanned": 2,
       "usable": 2,
@@ -2502,12 +2571,20 @@
     },
     "recent": [
       {
-        "started": "2026-12-02T12:08:14.351283+00:00",
-        "display": "Wed 7:08 AM EST",
+        "started": "2026-12-03T15:28:25.305186+00:00",
+        "display": "Thu 10:28 AM EST",
         "trigger": "github-actions",
         "ok": null,
         "error": "",
         "ingested": null
+      },
+      {
+        "started": "2026-12-02T12:08:14.351283+00:00",
+        "display": "Wed 7:08 AM EST",
+        "trigger": "github-actions",
+        "ok": true,
+        "error": "",
+        "ingested": 0
       },
       {
         "started": "2026-12-01T13:26:06.359176+00:00",
@@ -2556,14 +2633,6 @@
         "ok": true,
         "error": "",
         "ingested": 8
-      },
-      {
-        "started": "2026-11-29T02:51:38.529609+00:00",
-        "display": "Sat 9:51 PM EST",
-        "trigger": "github-actions",
-        "ok": true,
-        "error": "",
-        "ingested": 0
       }
     ],
     "alerting": {
@@ -2572,6 +2641,16 @@
       "may_send": false,
       "why": "local owns notifications, this is github-actions",
       "recent": [
+        {
+          "at": "2026-12-02T12:12:29.868294+00:00",
+          "runner": "github-actions",
+          "tier": "watchlist",
+          "ticker": "NVS",
+          "delivered": false,
+          "reason": "suppressed_not_owner",
+          "headline": "NVS — recall safety (materiality 4/5)",
+          "key": "cat:cat_43888d44220b67:cb9855c3"
+        },
         {
           "at": "2026-12-01T13:30:28.362207+00:00",
           "runner": "github-actions",
@@ -2621,16 +2700,6 @@
           "reason": "suppressed_not_owner",
           "headline": "MSFT — 2 channels did own work",
           "key": "watch:MSFT:09d5c7e3c0"
-        },
-        {
-          "at": "2026-11-05T23:59:00.092763+00:00",
-          "runner": "github-actions",
-          "tier": "watchlist",
-          "ticker": "AMD",
-          "delivered": false,
-          "reason": "suppressed_not_owner",
-          "headline": "AMD — 2 channels did own work",
-          "key": "watch:AMD:3877ae56d7"
         }
       ]
     },
