@@ -1,5 +1,62 @@
 [
   {
+    "event_id": "cat_af8357d81de8bb",
+    "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
+    "source": "SEC Press Releases",
+    "published": "2026-12-04T08:55:00-05:00",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+    "category": "regulatory",
+    "body_chars": 0,
+    "has_body": false,
+    "findings": {
+      "event_type": "enforcement",
+      "summary": "The SEC announced charges against Nasdaq for alleged failure to comply with a listing rule in its review of microcap IPO applications. Only the headline was retrieved; no body text was available.",
+      "companies": [
+        {
+          "company": "Nasdaq",
+          "ticker": "NDAQ",
+          "role": "subject"
+        }
+      ],
+      "direction": "likely_negative",
+      "materiality": 3,
+      "is_market_relevant": true,
+      "affected_sectors": [
+        "Financial Exchanges",
+        "Capital Markets"
+      ]
+    }
+  },
+  {
+    "event_id": "cat_9db9eafff63dc9",
+    "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+    "source": "SEC Press Releases",
+    "published": "2026-12-04T06:47:02-05:00",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+    "category": "regulatory",
+    "body_chars": 0,
+    "has_body": false,
+    "findings": {
+      "is_market_relevant": true,
+      "event_type": "enforcement",
+      "summary": "The SEC announced charges of fraud against Freedom Holding Corp. and its CEO Timur Turlov. Only the headline was retrieved; no body text describing the allegations was available.",
+      "companies": [
+        {
+          "company": "Freedom Holding Corp.",
+          "ticker": "",
+          "role": "subject"
+        },
+        {
+          "company": "Timur Turlov",
+          "ticker": "",
+          "role": "subject"
+        }
+      ],
+      "direction": "likely_negative",
+      "materiality": 4
+    }
+  },
+  {
     "event_id": "cat_295fb5e790c564",
     "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
     "source": "SEC Press Releases",
