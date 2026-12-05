@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T00:29:27.262336+00:00",
+  "generated_at": "2026-12-05T08:43:27.150622+00:00",
   "video_count": 0,
   "videos": [],
   "aggregate": {
@@ -507,7 +507,7 @@
       "180": 0
     },
     "price_feed_healthy": true,
-    "last_run": "2026-12-05T00:29:27.325955+00:00",
+    "last_run": "2026-12-05T08:43:27.218804+00:00",
     "warning": "",
     "note": "Statistical conclusions need a few hundred resolved signals. At the 7-day horizon there are 159."
   },
@@ -1331,8 +1331,8 @@
   "pending_count": 8,
   "data_quality": {
     "counts": {
-      "usable": 33,
-      "degraded": 9
+      "usable": 34,
+      "degraded": 8
     },
     "usable": [
       "META",
@@ -1352,6 +1352,7 @@
       "NCLH",
       "HOOD",
       "AMZN",
+      "CVX",
       "VZ",
       "XOM",
       "TTWO",
@@ -1385,10 +1386,6 @@
       {
         "ticker": "BE",
         "detail": "1 move(s) >=35% - possible unadjusted split"
-      },
-      {
-        "ticker": "CVX",
-        "detail": "1 bar(s) dropped: failed the OHLC invariant"
       },
       {
         "ticker": "ORCL",
@@ -1558,9 +1555,9 @@
         "provider": "yfinance"
       },
       "CVX": {
-        "status": "degraded",
-        "detail": "1 bar(s) dropped: failed the OHLC invariant",
-        "bars": 1254,
+        "status": "usable",
+        "detail": "complete",
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
@@ -1983,19 +1980,19 @@
           "ticker": "ETH",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 34
+          "age_days": 35
         },
         {
           "ticker": "BTC",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 34
+          "age_days": 35
         },
         {
           "ticker": "HYPE",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 34
+          "age_days": 35
         }
       ],
       "failed": []
@@ -2179,7 +2176,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 3,
-          "age_days": 0.44128109694444445
+          "age_days": 0.7843003000462964
         }
       },
       {
@@ -2222,7 +2219,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 3.145540356203704
+          "age_days": 3.488559559305555
         }
       },
       {
@@ -2265,7 +2262,7 @@
             "why": "14912 characters of announcement text"
           },
           "materiality": 4,
-          "age_days": 4.241755633981482
+          "age_days": 4.584774837083333
         }
       },
       {
@@ -2379,7 +2376,7 @@
             "why": "7339 characters of announcement text"
           },
           "materiality": 2,
-          "age_days": 4.4274616525
+          "age_days": 4.770480855601852
         }
       }
     ],
@@ -2423,7 +2420,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 4,
-          "age_days": 0.5301468376851852
+          "age_days": 0.8731660407870371
         }
       },
       {
@@ -2454,7 +2451,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 1,
-          "age_days": 2.2607255413888887
+          "age_days": 2.603744744490741
         }
       },
       {
@@ -2485,7 +2482,7 @@
             "why": "7159 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 4.3649616525
+          "age_days": 4.707980855601852
         }
       },
       {
@@ -2522,7 +2519,7 @@
             "why": "23249 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 4.39396628212963
+          "age_days": 4.736985485231481
         }
       },
       {
@@ -2554,7 +2551,7 @@
             "why": "2811 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 4.411489430277778
+          "age_days": 4.754508633379629
         }
       },
       {
@@ -2587,7 +2584,7 @@
             "why": "10310 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 4.418503319166667
+          "age_days": 4.7615225222685185
         }
       },
       {
@@ -2630,7 +2627,7 @@
             "why": "12589 characters of announcement text"
           },
           "materiality": 4,
-          "age_days": 4.426038041388889
+          "age_days": 4.769057244490741
         }
       },
       {
@@ -2672,7 +2669,7 @@
             "why": "12545 characters of announcement text"
           },
           "materiality": 4,
-          "age_days": 4.4313968376851856
+          "age_days": 4.774416040787036
         }
       },
       {
@@ -2719,7 +2716,7 @@
             "why": "4785 characters of announcement text"
           },
           "materiality": 4,
-          "age_days": 4.812808874722222
+          "age_days": 5.155828077824074
         }
       }
     ],
@@ -2738,24 +2735,24 @@
   },
   "health": {
     "last_attempt": {
-      "at": "2026-12-05T00:26:06.954098+00:00",
-      "display": "Dec 04, 7:26 PM EST",
+      "at": "2026-12-05T08:40:09.722577+00:00",
+      "display": "Dec 05, 3:40 AM EST",
       "trigger": "github-actions",
       "ok": null,
       "error": "",
-      "age_hours": 0.07214809194444445
+      "age_hours": 0.07050663444444444
     },
     "last_success": {
-      "at": "2026-12-04T17:36:34.046108+00:00",
-      "display": "Dec 04, 12:36 PM EST",
+      "at": "2026-12-05T00:26:06.954098+00:00",
+      "display": "Dec 04, 7:26 PM EST",
       "trigger": "github-actions",
-      "age_hours": 6.897955866944445,
+      "age_hours": 8.304608989722222,
       "ingested": 0
     },
     "stale": true,
     "expected_hours": 6.0,
-    "overdue_hours": 0.9,
-    "stale_message": "No successful ingestion in 6.9h - 0.9h past the expected 6h schedule",
+    "overdue_hours": 2.3,
+    "stale_message": "No successful ingestion in 8.3h - 2.3h past the expected 6h schedule",
     "consecutive_failures": 0,
     "crashed_runs": 0,
     "sources": {
@@ -2767,10 +2764,10 @@
       "newest_ingested_display": "not recorded before this release"
     },
     "market_data": {
-      "attempted": "2026-12-05T00:29:27.325955+00:00",
-      "as_of": "2026-12-05T00:29:27.325955+00:00",
-      "as_of_display": "Dec 04, 7:29 PM EST",
-      "attempted_display": "Dec 04, 7:29 PM EST",
+      "attempted": "2026-12-05T08:43:27.218804+00:00",
+      "as_of": "2026-12-05T08:43:27.218804+00:00",
+      "as_of_display": "Dec 05, 3:43 AM EST",
+      "attempted_display": "Dec 05, 3:43 AM EST",
       "feed_healthy": true,
       "scanned": 2,
       "usable": 2,
@@ -2781,12 +2778,20 @@
     },
     "recent": [
       {
-        "started": "2026-12-05T00:26:06.954098+00:00",
-        "display": "Fri 7:26 PM EST",
+        "started": "2026-12-05T08:40:09.722577+00:00",
+        "display": "Sat 3:40 AM EST",
         "trigger": "github-actions",
         "ok": null,
         "error": "",
         "ingested": null
+      },
+      {
+        "started": "2026-12-05T00:26:06.954098+00:00",
+        "display": "Fri 7:26 PM EST",
+        "trigger": "github-actions",
+        "ok": true,
+        "error": "",
+        "ingested": 0
       },
       {
         "started": "2026-12-04T17:36:34.046108+00:00",
@@ -2835,14 +2840,6 @@
         "ok": true,
         "error": "",
         "ingested": 0
-      },
-      {
-        "started": "2026-11-30T10:52:13.221700+00:00",
-        "display": "Mon 5:52 AM EST",
-        "trigger": "github-actions",
-        "ok": true,
-        "error": "",
-        "ingested": 0
       }
     ],
     "alerting": {
@@ -2851,6 +2848,16 @@
       "may_send": false,
       "why": "local owns notifications, this is github-actions",
       "recent": [
+        {
+          "at": "2026-12-05T00:30:26.709688+00:00",
+          "runner": "github-actions",
+          "tier": "watchlist",
+          "ticker": "NVS",
+          "delivered": false,
+          "reason": "suppressed_not_owner",
+          "headline": "NVS — recall safety (materiality 4/5)",
+          "key": "cat:cat_43888d44220b67:cb9855c3"
+        },
         {
           "at": "2026-12-04T17:40:56.842383+00:00",
           "runner": "github-actions",
@@ -2900,16 +2907,6 @@
           "reason": "suppressed_not_owner",
           "headline": "NVS — recall safety (materiality 4/5)",
           "key": "cat:cat_43888d44220b67:cb9855c3"
-        },
-        {
-          "at": "2026-11-06T04:35:10.401135+00:00",
-          "runner": "github-actions",
-          "tier": "digest",
-          "ticker": "AAPL, AMD, PLTR, LIFE, DDOG",
-          "delivered": false,
-          "reason": "suppressed_not_owner",
-          "headline": "22 ticker(s) tracked / 159 signal(s) resolved",
-          "key": "digest:all:32a26a267c"
         }
       ]
     },
