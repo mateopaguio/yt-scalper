@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:01:24.300368+00:00",
+  "generated_at": "2026-12-06T22:19:07.907704+00:00",
   "video_count": 0,
   "videos": [],
   "aggregate": {
@@ -507,7 +507,7 @@
       "180": 0
     },
     "price_feed_healthy": true,
-    "last_run": "2026-12-06T15:01:24.401555+00:00",
+    "last_run": "2026-12-06T22:19:08.025288+00:00",
     "warning": "",
     "note": "Statistical conclusions need a few hundred resolved signals. At the 7-day horizon there are 159."
   },
@@ -2176,7 +2176,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 3,
-          "age_days": 2.0467928868171295
+          "age_days": 2.350761167523148
         }
       },
       {
@@ -2219,7 +2219,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 4.751052146076389
+          "age_days": 5.0550204267824075
         }
       },
       {
@@ -2262,7 +2262,7 @@
             "why": "14912 characters of announcement text"
           },
           "materiality": 4,
-          "age_days": 5.847267423854166
+          "age_days": 6.151235704560185
         }
       },
       {
@@ -2376,7 +2376,7 @@
             "why": "7339 characters of announcement text"
           },
           "materiality": 2,
-          "age_days": 6.032973442372685
+          "age_days": 6.336941723078704
         }
       }
     ],
@@ -2420,7 +2420,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 4,
-          "age_days": 2.1356586275578704
+          "age_days": 2.4396269082638886
         }
       },
       {
@@ -2451,7 +2451,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 1,
-          "age_days": 3.8662373312615737
+          "age_days": 4.170205611967592
         }
       },
       {
@@ -2482,7 +2482,7 @@
             "why": "7159 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 5.970473442372685
+          "age_days": 6.274441723078704
         }
       },
       {
@@ -2519,7 +2519,7 @@
             "why": "23249 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 5.999478072002314
+          "age_days": 6.303446352708333
         }
       },
       {
@@ -2551,7 +2551,7 @@
             "why": "2811 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 6.017001220150463
+          "age_days": 6.3209695008564815
         }
       },
       {
@@ -2584,7 +2584,7 @@
             "why": "10310 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 6.024015109039351
+          "age_days": 6.32798338974537
         }
       },
       {
@@ -2627,7 +2627,7 @@
             "why": "12589 characters of announcement text"
           },
           "materiality": 4,
-          "age_days": 6.031549831261573
+          "age_days": 6.335518111967592
         }
       },
       {
@@ -2669,7 +2669,7 @@
             "why": "12545 characters of announcement text"
           },
           "materiality": 4,
-          "age_days": 6.03690862755787
+          "age_days": 6.340876908263889
         }
       },
       {
@@ -2716,7 +2716,7 @@
             "why": "4785 characters of announcement text"
           },
           "materiality": 4,
-          "age_days": 6.418320664594907
+          "age_days": 6.722288945300925
         }
       }
     ],
@@ -2735,24 +2735,24 @@
   },
   "health": {
     "last_attempt": {
-      "at": "2026-12-06T14:58:03.175674+00:00",
-      "display": "Dec 06, 9:58 AM EST",
+      "at": "2026-12-06T22:15:43.503257+00:00",
+      "display": "Dec 06, 5:15 PM EST",
       "trigger": "github-actions",
       "ok": null,
       "error": "",
-      "age_hours": 0.07214740777777777
+      "age_hours": 0.07285069527777777
     },
     "last_success": {
-      "at": "2026-12-06T05:07:47.836446+00:00",
-      "display": "Dec 06, 12:07 AM EST",
+      "at": "2026-12-06T14:58:03.175674+00:00",
+      "display": "Dec 06, 9:58 AM EST",
       "trigger": "github-actions",
-      "age_hours": 9.909741637777778,
+      "age_hours": 7.367386135,
       "ingested": 0
     },
     "stale": true,
     "expected_hours": 6.0,
-    "overdue_hours": 3.9,
-    "stale_message": "No successful ingestion in 9.9h - 3.9h past the expected 6h schedule",
+    "overdue_hours": 1.4,
+    "stale_message": "No successful ingestion in 7.4h - 1.4h past the expected 6h schedule",
     "consecutive_failures": 0,
     "crashed_runs": 0,
     "sources": {
@@ -2764,10 +2764,10 @@
       "newest_ingested_display": "not recorded before this release"
     },
     "market_data": {
-      "attempted": "2026-12-06T15:01:24.401555+00:00",
-      "as_of": "2026-12-06T15:01:24.401555+00:00",
-      "as_of_display": "Dec 06, 10:01 AM EST",
-      "attempted_display": "Dec 06, 10:01 AM EST",
+      "attempted": "2026-12-06T22:19:08.025288+00:00",
+      "as_of": "2026-12-06T22:19:08.025288+00:00",
+      "as_of_display": "Dec 06, 5:19 PM EST",
+      "attempted_display": "Dec 06, 5:19 PM EST",
       "feed_healthy": true,
       "scanned": 2,
       "usable": 2,
@@ -2778,12 +2778,20 @@
     },
     "recent": [
       {
-        "started": "2026-12-06T14:58:03.175674+00:00",
-        "display": "Sun 9:58 AM EST",
+        "started": "2026-12-06T22:15:43.503257+00:00",
+        "display": "Sun 5:15 PM EST",
         "trigger": "github-actions",
         "ok": null,
         "error": "",
         "ingested": null
+      },
+      {
+        "started": "2026-12-06T14:58:03.175674+00:00",
+        "display": "Sun 9:58 AM EST",
+        "trigger": "github-actions",
+        "ok": true,
+        "error": "",
+        "ingested": 0
       },
       {
         "started": "2026-12-06T05:07:47.836446+00:00",
@@ -2832,14 +2840,6 @@
         "ok": true,
         "error": "",
         "ingested": 0
-      },
-      {
-        "started": "2026-12-04T08:49:22.913610+00:00",
-        "display": "Fri 3:49 AM EST",
-        "trigger": "github-actions",
-        "ok": true,
-        "error": "",
-        "ingested": 0
       }
     ],
     "alerting": {
@@ -2848,6 +2848,16 @@
       "may_send": false,
       "why": "local owns notifications, this is github-actions",
       "recent": [
+        {
+          "at": "2026-12-06T15:02:22.946099+00:00",
+          "runner": "github-actions",
+          "tier": "watchlist",
+          "ticker": "NVS",
+          "delivered": false,
+          "reason": "suppressed_not_owner",
+          "headline": "NVS — recall safety (materiality 4/5)",
+          "key": "cat:cat_43888d44220b67:cb9855c3"
+        },
         {
           "at": "2026-12-06T05:12:00.309307+00:00",
           "runner": "github-actions",
@@ -2890,16 +2900,6 @@
         },
         {
           "at": "2026-12-05T00:30:26.709688+00:00",
-          "runner": "github-actions",
-          "tier": "watchlist",
-          "ticker": "NVS",
-          "delivered": false,
-          "reason": "suppressed_not_owner",
-          "headline": "NVS — recall safety (materiality 4/5)",
-          "key": "cat:cat_43888d44220b67:cb9855c3"
-        },
-        {
-          "at": "2026-12-04T17:40:56.842383+00:00",
           "runner": "github-actions",
           "tier": "watchlist",
           "ticker": "NVS",
