@@ -1,5 +1,50 @@
 [
   {
+    "event_id": "cat_dfee031c8b38dc",
+    "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
+    "source": "SEC Press Releases",
+    "published": "2026-12-07T12:58:00-05:00",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
+    "category": "regulatory",
+    "body_chars": 0,
+    "has_body": false,
+    "findings": {
+      "affected_sectors": [
+        "financial services"
+      ],
+      "companies": [],
+      "direction": "unclear",
+      "event_type": "enforcement",
+      "is_market_relevant": false,
+      "materiality": 1,
+      "summary": "The SEC announced charges against a recently extradited Russian national over an alleged $40 million fake certificate of deposit investment scheme. The announcement names no public companies, and only the headline was retrieved."
+    }
+  },
+  {
+    "event_id": "cat_0d9496c758b29f",
+    "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
+    "source": "SEC Press Releases",
+    "published": "2026-12-07T12:09:00-05:00",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
+    "category": "regulatory",
+    "body_chars": 0,
+    "has_body": false,
+    "findings": {
+      "event_type": "enforcement",
+      "summary": "The SEC announced charges against the co-founders, a former CFO, and Uncle Nearest, a Tennessee-based whiskey company, alleging fraudulent inflation of millions of dollars of revenue to attract private investors. Only the headline was retrieved; no body text was available.",
+      "companies": [
+        {
+          "company": "Uncle Nearest",
+          "ticker": "",
+          "role": "subject"
+        }
+      ],
+      "direction": "likely_negative",
+      "materiality": 3,
+      "is_market_relevant": true
+    }
+  },
+  {
     "event_id": "cat_af8357d81de8bb",
     "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
     "source": "SEC Press Releases",
