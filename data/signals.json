@@ -1,6 +1,6 @@
 {
- "last_run": "2026-12-08T03:58:31.758047+00:00",
- "outcomes_last_run": "2026-12-08T03:58:31.860029+00:00",
+ "last_run": "2026-12-08T15:07:35.028833+00:00",
+ "outcomes_last_run": "2026-12-08T15:07:35.097818+00:00",
  "signals": [
   {
    "basis_counts": {
@@ -76,8 +76,8 @@
    "last_seen": "2026-10-26T15:14:54.805934+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 630.56,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -12.6,
@@ -90,7 +90,13 @@
       "vs_spy": -2.201
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": 4.9,
+      "spy_pct": -5.554,
+      "vs_qqq": 13.948,
+      "vs_spy": 10.454
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": -0.09,
@@ -107,7 +113,11 @@
       "return_pct": -1.64
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 661.455,
+      "date": "2026-12-08",
+      "return_pct": 4.9
+     },
      "7": {
       "close": 630.0,
       "date": "2026-11-04",
@@ -115,7 +125,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [
     "Couch Investor"
@@ -398,8 +408,8 @@
    "last_seen": "2026-10-30T13:26:16.791768+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 216.0,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -42.4,
@@ -412,7 +422,13 @@
       "vs_spy": 0.339
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": -39.34,
+      "spy_pct": -5.554,
+      "vs_qqq": -30.292,
+      "vs_spy": -33.786
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": -7.35,
@@ -429,7 +445,11 @@
       "return_pct": 0.9
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 131.03,
+      "date": "2026-12-08",
+      "return_pct": -39.34
+     },
      "7": {
       "close": 200.13,
       "date": "2026-11-04",
@@ -437,7 +457,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -729,11 +749,11 @@
    "last_seen": "2026-10-27T08:11:59.020461+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 391.62,
     "entry_date": "2026-10-26",
-    "max_drawdown_pct": -15.65,
+    "max_drawdown_pct": -15.92,
     "relative": {
      "1": {
       "qqq_pct": 1.271,
@@ -743,7 +763,13 @@
       "vs_spy": 3.479
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": -8.81,
+      "spy_pct": -5.554,
+      "vs_qqq": 0.238,
+      "vs_spy": -3.256
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": -1.64,
@@ -760,7 +786,11 @@
       "return_pct": 4.04
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 357.13,
+      "date": "2026-12-08",
+      "return_pct": -8.81
+     },
      "7": {
       "close": 385.19,
       "date": "2026-11-04",
@@ -768,7 +798,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -1019,8 +1049,8 @@
    "last_seen": "2026-10-28T08:28:03.628259+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 55.19,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -38.2,
@@ -1033,7 +1063,13 @@
       "vs_spy": 7.379
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": -17.36,
+      "spy_pct": -5.554,
+      "vs_qqq": -8.312,
+      "vs_spy": -11.806
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": -12.27,
@@ -1050,7 +1086,11 @@
       "return_pct": 7.94
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 45.61,
+      "date": "2026-12-08",
+      "return_pct": -17.36
+     },
      "7": {
       "close": 48.42,
       "date": "2026-11-04",
@@ -1058,7 +1098,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -1217,8 +1257,8 @@
    "last_seen": "2026-10-29T01:22:27.353757+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 343.91,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -4.88,
@@ -1231,7 +1271,13 @@
       "vs_spy": 0.369
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": 2.2,
+      "spy_pct": -5.554,
+      "vs_qqq": 11.248,
+      "vs_spy": 7.754
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": 1.63,
@@ -1248,7 +1294,11 @@
       "return_pct": 0.93
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 351.465,
+      "date": "2026-12-08",
+      "return_pct": 2.2
+     },
      "7": {
       "close": 349.51,
       "date": "2026-11-04",
@@ -1256,7 +1306,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -1480,8 +1530,8 @@
    "last_seen": "2026-10-30T07:16:20.939604+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 237.5,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -27.96,
@@ -1494,7 +1544,13 @@
       "vs_spy": 0.849
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": -20.28,
+      "spy_pct": -5.554,
+      "vs_qqq": -11.232,
+      "vs_spy": -14.726
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": -6.77,
@@ -1511,7 +1567,11 @@
       "return_pct": 1.41
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 189.335,
+      "date": "2026-12-08",
+      "return_pct": -20.28
+     },
      "7": {
       "close": 221.43,
       "date": "2026-11-04",
@@ -1519,7 +1579,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -1667,8 +1727,8 @@
    "last_seen": "2026-10-29T09:27:52.230264+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 63.9,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -14.55,
@@ -1681,7 +1741,13 @@
       "vs_spy": -2.721
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": -6.01,
+      "spy_pct": -5.554,
+      "vs_qqq": 3.038,
+      "vs_spy": -0.456
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": 3.9,
@@ -1698,7 +1764,11 @@
       "return_pct": -2.16
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 60.06,
+      "date": "2026-12-08",
+      "return_pct": -6.01
+     },
      "7": {
       "close": 66.39,
       "date": "2026-11-04",
@@ -1706,7 +1776,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -1852,8 +1922,8 @@
    "last_seen": "2026-10-27T01:15:05.688902+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 532.6,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -19.04,
@@ -1866,7 +1936,13 @@
       "vs_spy": -0.801
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": -11.94,
+      "spy_pct": -5.554,
+      "vs_qqq": -2.892,
+      "vs_spy": -6.386
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": 4.36,
@@ -1883,7 +1959,11 @@
       "return_pct": -0.24
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 468.985,
+      "date": "2026-12-08",
+      "return_pct": -11.94
+     },
      "7": {
       "close": 555.8,
       "date": "2026-11-04",
@@ -1891,7 +1971,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -2036,8 +2116,8 @@
    "last_seen": "2026-10-30T07:16:20.939801+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 253.44,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -13.32,
@@ -2050,7 +2130,13 @@
       "vs_spy": -1.821
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": 8.7,
+      "spy_pct": -5.554,
+      "vs_qqq": 17.748,
+      "vs_spy": 14.254
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": 0.35,
@@ -2067,7 +2153,11 @@
       "return_pct": -1.26
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 275.5,
+      "date": "2026-12-08",
+      "return_pct": 8.7
+     },
      "7": {
       "close": 254.32,
       "date": "2026-11-04",
@@ -2075,7 +2165,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -2207,8 +2297,8 @@
    "last_seen": "2026-10-26T15:14:54.806012+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 153.27,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -55.41,
@@ -2221,7 +2311,13 @@
       "vs_spy": 10.659
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": -40.25,
+      "spy_pct": -5.554,
+      "vs_qqq": -31.202,
+      "vs_spy": -34.696
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": -7.67,
@@ -2238,7 +2334,11 @@
       "return_pct": 11.22
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 91.575,
+      "date": "2026-12-08",
+      "return_pct": -40.25
+     },
      "7": {
       "close": 141.52,
       "date": "2026-11-04",
@@ -2246,7 +2346,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -2378,8 +2478,8 @@
    "last_seen": "2026-10-29T01:22:27.353776+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 531.28,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -30.63,
@@ -2392,7 +2492,13 @@
       "vs_spy": 4.889
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": -21.06,
+      "spy_pct": -5.554,
+      "vs_qqq": -12.012,
+      "vs_spy": -15.506
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": -8.0,
@@ -2409,7 +2515,11 @@
       "return_pct": 5.45
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 419.405,
+      "date": "2026-12-08",
+      "return_pct": -21.06
+     },
      "7": {
       "close": 488.78,
       "date": "2026-11-04",
@@ -2417,7 +2527,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -2551,8 +2661,8 @@
    "last_seen": "2026-10-28T17:08:58.531127+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 316.8,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -18.34,
@@ -2565,7 +2675,13 @@
       "vs_spy": 0.629
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": -9.31,
+      "spy_pct": -5.554,
+      "vs_qqq": -0.262,
+      "vs_spy": -3.756
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": -8.8,
@@ -2582,7 +2698,11 @@
       "return_pct": 1.19
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 287.31,
+      "date": "2026-12-08",
+      "return_pct": -9.31
+     },
      "7": {
       "close": 288.93,
       "date": "2026-11-04",
@@ -2590,7 +2710,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -2720,11 +2840,11 @@
    "last_seen": "2026-10-29T01:22:27.353851+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 20.85,
     "entry_date": "2026-10-26",
-    "max_drawdown_pct": -2.28,
+    "max_drawdown_pct": -4.18,
     "relative": {
      "1": {
       "qqq_pct": 1.271,
@@ -2734,7 +2854,13 @@
       "vs_spy": -0.131
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": 6.66,
+      "spy_pct": -5.554,
+      "vs_qqq": 15.708,
+      "vs_spy": 12.214
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": 4.7,
@@ -2751,7 +2877,11 @@
       "return_pct": 0.43
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 22.2392,
+      "date": "2026-12-08",
+      "return_pct": 6.66
+     },
      "7": {
       "close": 21.83,
       "date": "2026-11-04",
@@ -2759,7 +2889,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [
     "Bloomberg Television",
@@ -2907,8 +3037,8 @@
    "last_seen": "2026-10-29T01:22:27.353867+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 146.93,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -5.59,
@@ -2921,7 +3051,13 @@
       "vs_spy": -0.631
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": 14.21,
+      "spy_pct": -5.554,
+      "vs_qqq": 23.258,
+      "vs_spy": 19.764
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": 8.33,
@@ -2938,7 +3074,11 @@
       "return_pct": -0.07
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 167.805,
+      "date": "2026-12-08",
+      "return_pct": 14.21
+     },
      "7": {
       "close": 159.17,
       "date": "2026-11-04",
@@ -2946,7 +3086,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [
     "Bloomberg Television",
@@ -3095,8 +3235,8 @@
    "last_seen": "2026-10-29T01:22:27.353890+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 356.13,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -34.13,
@@ -3109,7 +3249,13 @@
       "vs_spy": 6.389
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": -16.16,
+      "spy_pct": -5.554,
+      "vs_qqq": -7.112,
+      "vs_spy": -10.606
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": -9.07,
@@ -3126,7 +3272,11 @@
       "return_pct": 6.95
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 298.59,
+      "date": "2026-12-08",
+      "return_pct": -16.16
+     },
      "7": {
       "close": 323.83,
       "date": "2026-11-04",
@@ -3134,7 +3284,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -3278,8 +3428,8 @@
    "last_seen": "2026-10-29T01:22:27.353902+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 315.05,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -9.29,
@@ -3292,7 +3442,13 @@
       "vs_spy": -1.241
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": -2.78,
+      "spy_pct": -5.554,
+      "vs_qqq": 6.268,
+      "vs_spy": 2.774
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": 5.57,
@@ -3309,7 +3465,11 @@
       "return_pct": -0.68
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 306.3,
+      "date": "2026-12-08",
+      "return_pct": -2.78
+     },
      "7": {
       "close": 332.59,
       "date": "2026-11-04",
@@ -3317,7 +3477,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -3448,8 +3608,8 @@
    "last_seen": "2026-10-29T01:22:27.353913+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 203.92,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -37.57,
@@ -3462,7 +3622,13 @@
       "vs_spy": 6.589
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": -8.28,
+      "spy_pct": -5.554,
+      "vs_qqq": 0.768,
+      "vs_spy": -2.726
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": -1.73,
@@ -3479,7 +3645,11 @@
       "return_pct": 7.15
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 187.035,
+      "date": "2026-12-08",
+      "return_pct": -8.28
+     },
      "7": {
       "close": 200.4,
       "date": "2026-11-04",
@@ -3487,7 +3657,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -3604,11 +3774,11 @@
    "last_seen": "2026-10-29T09:27:52.230349+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 66.13,
     "entry_date": "2026-10-26",
-    "max_drawdown_pct": -10.82,
+    "max_drawdown_pct": -12.1,
     "relative": {
      "1": {
       "qqq_pct": 1.271,
@@ -3618,7 +3788,13 @@
       "vs_spy": -1.091
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": -5.4,
+      "spy_pct": -5.554,
+      "vs_qqq": 3.648,
+      "vs_spy": 0.154
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": 5.66,
@@ -3635,7 +3811,11 @@
       "return_pct": -0.53
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 62.56,
+      "date": "2026-12-08",
+      "return_pct": -5.4
+     },
      "7": {
       "close": 69.87,
       "date": "2026-11-04",
@@ -3643,7 +3823,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [
     "Couch Investor"
@@ -3765,8 +3945,8 @@
    "last_seen": "2026-10-29T01:22:27.353946+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 15.25,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -15.04,
@@ -3779,7 +3959,13 @@
       "vs_spy": 2.719
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": 19.54,
+      "spy_pct": -5.554,
+      "vs_qqq": 28.588,
+      "vs_spy": 25.094
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": 21.97,
@@ -3796,7 +3982,11 @@
       "return_pct": 3.28
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 18.23,
+      "date": "2026-12-08",
+      "return_pct": 19.54
+     },
      "7": {
       "close": 18.6,
       "date": "2026-11-04",
@@ -3804,7 +3994,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -3922,8 +4112,8 @@
    "last_seen": "2026-10-28T08:28:03.628403+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 92.84,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -34.25,
@@ -3936,7 +4126,13 @@
       "vs_spy": 1.289
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": -25.84,
+      "spy_pct": -5.554,
+      "vs_qqq": -16.792,
+      "vs_spy": -20.286
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": -5.85,
@@ -3953,7 +4149,11 @@
       "return_pct": 1.85
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 68.85,
+      "date": "2026-12-08",
+      "return_pct": -25.84
+     },
      "7": {
       "close": 87.41,
       "date": "2026-11-04",
@@ -3961,7 +4161,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -4079,8 +4279,8 @@
    "last_seen": "2026-10-26T22:26:42.878901+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 249.09,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -9.76,
@@ -4093,7 +4293,13 @@
       "vs_spy": 1.049
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": 3.61,
+      "spy_pct": -5.554,
+      "vs_qqq": 12.658,
+      "vs_spy": 9.164
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": 6.8,
@@ -4110,7 +4316,11 @@
       "return_pct": 1.61
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 258.09,
+      "date": "2026-12-08",
+      "return_pct": 3.61
+     },
      "7": {
       "close": 266.03,
       "date": "2026-11-04",
@@ -4118,7 +4328,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -4235,8 +4445,8 @@
    "last_seen": "2026-10-27T01:15:05.689041+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 232.01,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -12.58,
@@ -4249,7 +4459,13 @@
       "vs_spy": -2.191
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": -8.65,
+      "spy_pct": -5.554,
+      "vs_qqq": 0.398,
+      "vs_spy": -3.096
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": -6.49,
@@ -4266,7 +4482,11 @@
       "return_pct": -1.63
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 211.94,
+      "date": "2026-12-08",
+      "return_pct": -8.65
+     },
      "7": {
       "close": 216.96,
       "date": "2026-11-04",
@@ -4274,7 +4494,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [
     "Schwab Network"
@@ -4397,8 +4617,8 @@
    "last_seen": "2026-10-29T01:22:27.353840+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 126.06,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -34.41,
@@ -4411,7 +4631,13 @@
       "vs_spy": 2.989
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": -23.76,
+      "spy_pct": -5.554,
+      "vs_qqq": -14.712,
+      "vs_spy": -18.206
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": -1.85,
@@ -4428,7 +4654,11 @@
       "return_pct": 3.55
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 96.105,
+      "date": "2026-12-08",
+      "return_pct": -23.76
+     },
      "7": {
       "close": 123.73,
       "date": "2026-11-04",
@@ -4436,7 +4666,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -4553,8 +4783,8 @@
    "last_seen": "2026-10-26T15:14:54.806040+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 43.1,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -1.85,
@@ -4567,7 +4797,13 @@
       "vs_spy": 1.369
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": 13.26,
+      "spy_pct": -5.554,
+      "vs_qqq": 22.308,
+      "vs_spy": 18.814
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": 7.12,
@@ -4584,7 +4820,11 @@
       "return_pct": 1.93
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 48.8161,
+      "date": "2026-12-08",
+      "return_pct": 13.26
+     },
      "7": {
       "close": 46.17,
       "date": "2026-11-04",
@@ -4592,7 +4832,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [
     "CNBC Television"
@@ -4714,8 +4954,8 @@
    "last_seen": "2026-10-27T01:15:05.689001+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 184.54,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -16.21,
@@ -4728,7 +4968,13 @@
       "vs_spy": -3.071
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": -12.01,
+      "spy_pct": -5.554,
+      "vs_qqq": -2.962,
+      "vs_spy": -6.456
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": -8.27,
@@ -4745,7 +4991,11 @@
       "return_pct": -2.51
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 162.37,
+      "date": "2026-12-08",
+      "return_pct": -12.01
+     },
      "7": {
       "close": 169.27,
       "date": "2026-11-04",
@@ -4753,7 +5003,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -4870,8 +5120,8 @@
    "last_seen": "2026-10-26T22:26:42.878988+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 203.35,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -11.84,
@@ -4884,7 +5134,13 @@
       "vs_spy": -1.581
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": 15.46,
+      "spy_pct": -5.554,
+      "vs_qqq": 24.508,
+      "vs_spy": 21.014
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": 2.73,
@@ -4901,7 +5157,11 @@
       "return_pct": -1.02
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 234.79,
+      "date": "2026-12-08",
+      "return_pct": 15.46
+     },
      "7": {
       "close": 208.9,
       "date": "2026-11-04",
@@ -4909,7 +5169,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -5026,8 +5286,8 @@
    "last_seen": "2026-10-29T01:22:27.354058+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 644.21,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -34.76,
@@ -5040,7 +5300,13 @@
       "vs_spy": 3.109
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": -21.14,
+      "spy_pct": -5.554,
+      "vs_qqq": -12.092,
+      "vs_spy": -15.586
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": -13.53,
@@ -5057,7 +5323,11 @@
       "return_pct": 3.67
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 508.0,
+      "date": "2026-12-08",
+      "return_pct": -21.14
+     },
      "7": {
       "close": 557.06,
       "date": "2026-11-04",
@@ -5065,7 +5335,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -5182,8 +5452,8 @@
    "last_seen": "2026-10-29T21:17:00.821214+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 102.69,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -6.2,
@@ -5196,7 +5466,13 @@
       "vs_spy": -0.221
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": 5.43,
+      "spy_pct": -5.554,
+      "vs_qqq": 14.478,
+      "vs_spy": 10.984
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": 6.83,
@@ -5213,7 +5489,11 @@
       "return_pct": 0.34
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 108.27,
+      "date": "2026-12-08",
+      "return_pct": 5.43
+     },
      "7": {
       "close": 109.7,
       "date": "2026-11-04",
@@ -5221,7 +5501,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -5325,8 +5605,8 @@
    "last_seen": "2026-10-29T18:27:48.631487+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 1279.14,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -6.68,
@@ -5339,7 +5619,13 @@
       "vs_spy": -0.341
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": 12.39,
+      "spy_pct": -5.554,
+      "vs_qqq": 21.438,
+      "vs_spy": 17.944
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": 10.85,
@@ -5356,7 +5642,11 @@
       "return_pct": 0.22
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 1437.62,
+      "date": "2026-12-08",
+      "return_pct": 12.39
+     },
      "7": {
       "close": 1417.99,
       "date": "2026-11-04",
@@ -5364,7 +5654,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -5468,8 +5758,8 @@
    "last_seen": "2026-10-31T22:18:21.049848+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 92.7,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -5.53,
@@ -5482,7 +5772,13 @@
       "vs_spy": -2.201
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": 4.05,
+      "spy_pct": -5.554,
+      "vs_qqq": 13.098,
+      "vs_spy": 9.604
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": 3.34,
@@ -5499,7 +5795,11 @@
       "return_pct": -1.64
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 96.45,
+      "date": "2026-12-08",
+      "return_pct": 4.05
+     },
      "7": {
       "close": 95.8,
       "date": "2026-11-04",
@@ -5507,7 +5807,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -5611,8 +5911,8 @@
    "last_seen": "2026-10-29T01:22:27.353922+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 149.21,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -24.23,
@@ -5625,7 +5925,13 @@
       "vs_spy": 2.419
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": -6.19,
+      "spy_pct": -5.554,
+      "vs_qqq": 2.858,
+      "vs_spy": -0.636
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": 0.39,
@@ -5642,7 +5948,11 @@
       "return_pct": 2.98
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 139.97,
+      "date": "2026-12-08",
+      "return_pct": -6.19
+     },
      "7": {
       "close": 149.79,
       "date": "2026-11-04",
@@ -5650,7 +5960,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -5754,8 +6064,8 @@
    "last_seen": "2026-10-29T21:17:00.821295+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 692.13,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -28.45,
@@ -5768,7 +6078,13 @@
       "vs_spy": 2.499
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": -19.46,
+      "spy_pct": -5.554,
+      "vs_qqq": -10.412,
+      "vs_spy": -13.906
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": -14.57,
@@ -5785,7 +6101,11 @@
       "return_pct": 3.06
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 557.415,
+      "date": "2026-12-08",
+      "return_pct": -19.46
+     },
      "7": {
       "close": 591.3,
       "date": "2026-11-04",
@@ -5793,7 +6113,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -5897,8 +6217,8 @@
    "last_seen": "2026-10-31T22:18:21.049863+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 404.16,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -7.95,
@@ -5911,7 +6231,13 @@
       "vs_spy": -1.131
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": 7.84,
+      "spy_pct": -5.554,
+      "vs_qqq": 16.888,
+      "vs_spy": 13.394
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": 8.02,
@@ -5928,7 +6254,11 @@
       "return_pct": -0.57
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 435.85,
+      "date": "2026-12-08",
+      "return_pct": 7.84
+     },
      "7": {
       "close": 436.57,
       "date": "2026-11-04",
@@ -5936,7 +6266,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -6040,8 +6370,8 @@
    "last_seen": "2026-10-31T22:18:21.049881+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 450.65,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -8.74,
@@ -6054,7 +6384,13 @@
       "vs_spy": -0.941
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": 5.54,
+      "spy_pct": -5.554,
+      "vs_qqq": 14.588,
+      "vs_spy": 11.094
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": 6.89,
@@ -6071,7 +6407,11 @@
       "return_pct": -0.38
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 475.62,
+      "date": "2026-12-08",
+      "return_pct": 5.54
+     },
      "7": {
       "close": 481.69,
       "date": "2026-11-04",
@@ -6079,7 +6419,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -6183,8 +6523,8 @@
    "last_seen": "2026-10-31T22:18:21.049895+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 301.12,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -5.23,
@@ -6197,7 +6537,13 @@
       "vs_spy": -3.221
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": 7.06,
+      "spy_pct": -5.554,
+      "vs_qqq": 16.108,
+      "vs_spy": 12.614
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": 0.8,
@@ -6214,7 +6560,11 @@
       "return_pct": -2.66
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 322.365,
+      "date": "2026-12-08",
+      "return_pct": 7.06
+     },
      "7": {
       "close": 303.54,
       "date": "2026-11-04",
@@ -6222,7 +6572,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -6326,8 +6676,8 @@
    "last_seen": "2026-10-26T18:45:21.900436+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 199.78,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -32.4,
@@ -6340,7 +6690,13 @@
       "vs_spy": 3.829
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": -13.23,
+      "spy_pct": -5.554,
+      "vs_qqq": -4.182,
+      "vs_spy": -7.676
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": 2.89,
@@ -6357,7 +6713,11 @@
       "return_pct": 4.39
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 173.35,
+      "date": "2026-12-08",
+      "return_pct": -13.23
+     },
      "7": {
       "close": 205.55,
       "date": "2026-11-04",
@@ -6365,7 +6725,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -6469,8 +6829,8 @@
    "last_seen": "2026-10-31T22:18:21.049914+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 330.0,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -5.85,
@@ -6483,7 +6843,13 @@
       "vs_spy": -1.961
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": 8.9,
+      "spy_pct": -5.554,
+      "vs_qqq": 17.948,
+      "vs_spy": 14.454
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": 7.27,
@@ -6500,7 +6866,11 @@
       "return_pct": -1.4
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 359.36,
+      "date": "2026-12-08",
+      "return_pct": 8.9
+     },
      "7": {
       "close": 354.0,
       "date": "2026-11-04",
@@ -6508,7 +6878,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -6612,8 +6982,8 @@
    "last_seen": "2026-10-31T22:18:21.049929+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 55.63,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -24.78,
@@ -6626,7 +6996,13 @@
       "vs_spy": 4.099
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": -12.28,
+      "spy_pct": -5.554,
+      "vs_qqq": -3.232,
+      "vs_spy": -6.726
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": -4.62,
@@ -6643,7 +7019,11 @@
       "return_pct": 4.66
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 48.8,
+      "date": "2026-12-08",
+      "return_pct": -12.28
+     },
      "7": {
       "close": 53.06,
       "date": "2026-11-04",
@@ -6651,7 +7031,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -6755,8 +7135,8 @@
    "last_seen": "2026-10-29T09:27:52.230389+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 8.64,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -26.1,
@@ -6769,7 +7149,13 @@
       "vs_spy": 2.329
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": -9.66,
+      "spy_pct": -5.554,
+      "vs_qqq": -0.612,
+      "vs_spy": -4.106
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": -4.4,
@@ -6786,7 +7172,11 @@
       "return_pct": 2.89
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 7.805,
+      "date": "2026-12-08",
+      "return_pct": -9.66
+     },
      "7": {
       "close": 8.26,
       "date": "2026-11-04",
@@ -6794,7 +7184,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -6893,11 +7283,11 @@
    "last_seen": "2026-11-01T15:42:23.973338+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 8.24,
     "entry_date": "2026-10-26",
-    "max_drawdown_pct": -40.37,
+    "max_drawdown_pct": -42.13,
     "relative": {
      "1": {
       "qqq_pct": 1.271,
@@ -6907,7 +7297,13 @@
       "vs_spy": 5.389
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": -12.14,
+      "spy_pct": -5.554,
+      "vs_qqq": -3.092,
+      "vs_spy": -6.586
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": 38.47,
@@ -6924,7 +7320,11 @@
       "return_pct": 5.95
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 7.24,
+      "date": "2026-12-08",
+      "return_pct": -12.14
+     },
      "7": {
       "close": 11.41,
       "date": "2026-11-04",
@@ -6932,7 +7332,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T09:12:01.560675+00:00",
@@ -13227,8 +13627,8 @@
    "last_seen": "2026-10-31T14:11:58.092708+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 630.56,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -12.6,
@@ -13241,7 +13641,13 @@
       "vs_spy": -2.201
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": 4.9,
+      "spy_pct": -5.554,
+      "vs_qqq": 13.948,
+      "vs_spy": 10.454
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": -0.09,
@@ -13258,7 +13664,11 @@
       "return_pct": -1.64
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 661.455,
+      "date": "2026-12-08",
+      "return_pct": 4.9
+     },
      "7": {
       "close": 630.0,
       "date": "2026-11-04",
@@ -13266,7 +13676,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [
     "Couch Investor"
@@ -13558,8 +13968,8 @@
    "last_seen": "2026-10-26T18:45:21.900378+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 153.27,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -55.41,
@@ -13572,7 +13982,13 @@
       "vs_spy": 10.659
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": -40.25,
+      "spy_pct": -5.554,
+      "vs_qqq": -31.202,
+      "vs_spy": -34.696
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": -7.67,
@@ -13589,7 +14005,11 @@
       "return_pct": 11.22
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 91.575,
+      "date": "2026-12-08",
+      "return_pct": -40.25
+     },
      "7": {
       "close": 141.52,
       "date": "2026-11-04",
@@ -13597,7 +14017,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T15:14:54.805900+00:00",
@@ -13743,8 +14163,8 @@
    "last_seen": "2026-10-29T01:22:27.353810+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 43.1,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -1.85,
@@ -13757,7 +14177,13 @@
       "vs_spy": 1.369
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": 13.26,
+      "spy_pct": -5.554,
+      "vs_qqq": 22.308,
+      "vs_spy": 18.814
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": 7.12,
@@ -13774,7 +14200,11 @@
       "return_pct": 1.93
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 48.8161,
+      "date": "2026-12-08",
+      "return_pct": 13.26
+     },
      "7": {
       "close": 46.17,
       "date": "2026-11-04",
@@ -13782,7 +14212,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [
     "CNBC Television"
@@ -14235,8 +14665,8 @@
    "last_seen": "2026-10-28T08:28:03.628295+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 153.27,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -55.41,
@@ -14249,7 +14679,13 @@
       "vs_spy": 10.659
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": -40.25,
+      "spy_pct": -5.554,
+      "vs_qqq": -31.202,
+      "vs_spy": -34.696
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": -7.67,
@@ -14266,7 +14702,11 @@
       "return_pct": 11.22
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 91.575,
+      "date": "2026-12-08",
+      "return_pct": -40.25
+     },
      "7": {
       "close": 141.52,
       "date": "2026-11-04",
@@ -14274,7 +14714,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T18:45:21.900344+00:00",
@@ -14432,8 +14872,8 @@
    "last_seen": "2026-10-28T18:20:39.589332+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 199.78,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -32.4,
@@ -14446,7 +14886,13 @@
       "vs_spy": 3.829
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": -13.23,
+      "spy_pct": -5.554,
+      "vs_qqq": -4.182,
+      "vs_spy": -7.676
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": 2.89,
@@ -14463,7 +14909,11 @@
       "return_pct": 4.39
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 173.35,
+      "date": "2026-12-08",
+      "return_pct": -13.23
+     },
      "7": {
       "close": 205.55,
       "date": "2026-11-04",
@@ -14471,7 +14921,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T18:45:21.900344+00:00",
@@ -14707,8 +15157,8 @@
    "last_seen": "2026-10-27T01:15:05.688963+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 249.09,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -9.76,
@@ -14721,7 +15171,13 @@
       "vs_spy": 1.049
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": 3.61,
+      "spy_pct": -5.554,
+      "vs_qqq": 12.658,
+      "vs_spy": 9.164
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": 6.8,
@@ -14738,7 +15194,11 @@
       "return_pct": 1.61
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 258.09,
+      "date": "2026-12-08",
+      "return_pct": 3.61
+     },
      "7": {
       "close": 266.03,
       "date": "2026-11-04",
@@ -14746,7 +15206,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T22:26:42.878835+00:00",
@@ -14993,8 +15453,8 @@
    "last_seen": "2026-10-29T01:22:27.354046+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 29,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 30,
     "entry_close": 203.35,
     "entry_date": "2026-10-26",
     "max_drawdown_pct": -11.84,
@@ -15007,7 +15467,13 @@
       "vs_spy": -1.581
      },
      "180": null,
-     "30": null,
+     "30": {
+      "qqq_pct": -9.048,
+      "raw_pct": 15.46,
+      "spy_pct": -5.554,
+      "vs_qqq": 24.508,
+      "vs_spy": 21.014
+     },
      "7": {
       "qqq_pct": -2.843,
       "raw_pct": 2.73,
@@ -15024,7 +15490,11 @@
       "return_pct": -1.02
      },
      "180": null,
-     "30": null,
+     "30": {
+      "close": 234.79,
+      "date": "2026-12-08",
+      "return_pct": 15.46
+     },
      "7": {
       "close": 208.9,
       "date": "2026-11-04",
@@ -15032,7 +15502,7 @@
      },
      "90": null
     },
-    "trading_days_available": 29
+    "trading_days_available": 30
    },
    "reprint_channels": [],
    "run_id": "2026-10-26T22:26:42.878835+00:00",
@@ -15270,8 +15740,8 @@
    "last_seen": "2026-10-28T08:28:03.628317+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 28,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 29,
     "entry_close": 531.33,
     "entry_date": "2026-10-27",
     "max_drawdown_pct": -19.04,
@@ -15309,7 +15779,7 @@
      },
      "90": null
     },
-    "trading_days_available": 28
+    "trading_days_available": 29
    },
    "reprint_channels": [],
    "run_id": "2026-10-27T01:15:05.688852+00:00",
@@ -15469,8 +15939,8 @@
    "last_seen": "2026-10-28T08:28:03.628337+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 28,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 29,
     "entry_close": 253.1,
     "entry_date": "2026-10-27",
     "max_drawdown_pct": -9.76,
@@ -15508,7 +15978,7 @@
      },
      "90": null
     },
-    "trading_days_available": 28
+    "trading_days_available": 29
    },
    "reprint_channels": [],
    "run_id": "2026-10-27T01:15:05.688852+00:00",
@@ -15784,8 +16254,8 @@
    "last_seen": "2026-10-29T01:22:27.353878+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 28,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 29,
     "entry_close": 179.91,
     "entry_date": "2026-10-27",
     "max_drawdown_pct": -16.21,
@@ -15823,7 +16293,7 @@
      },
      "90": null
     },
-    "trading_days_available": 28
+    "trading_days_available": 29
    },
    "reprint_channels": [],
    "run_id": "2026-10-27T01:15:05.688852+00:00",
@@ -16074,8 +16544,8 @@
    "last_seen": "2026-10-29T01:22:27.354018+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 28,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 29,
     "entry_close": 228.23,
     "entry_date": "2026-10-27",
     "max_drawdown_pct": -12.58,
@@ -16113,7 +16583,7 @@
      },
      "90": null
     },
-    "trading_days_available": 28
+    "trading_days_available": 29
    },
    "reprint_channels": [
     "Schwab Network"
@@ -17686,11 +18156,11 @@
    "last_seen": "2026-10-29T01:22:27.353668+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 28,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 29,
     "entry_close": 407.46,
     "entry_date": "2026-10-27",
-    "max_drawdown_pct": -15.65,
+    "max_drawdown_pct": -15.92,
     "relative": {
      "1": {
       "qqq_pct": 0.605,
@@ -17725,7 +18195,7 @@
      },
      "90": null
     },
-    "trading_days_available": 28
+    "trading_days_available": 29
    },
    "reprint_channels": [],
    "run_id": "2026-10-27T08:11:59.020404+00:00",
@@ -19130,8 +19600,8 @@
    "last_seen": "2026-10-29T01:22:27.353693+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 27,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 28,
     "entry_close": 63.93,
     "entry_date": "2026-10-28",
     "max_drawdown_pct": -38.2,
@@ -19169,7 +19639,7 @@
      },
      "90": null
     },
-    "trading_days_available": 27
+    "trading_days_available": 28
    },
    "reprint_channels": [],
    "run_id": "2026-10-28T08:28:03.628201+00:00",
@@ -19370,8 +19840,8 @@
    "last_seen": "2026-10-29T01:22:27.353711+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 27,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 28,
     "entry_close": 182.34,
     "entry_date": "2026-10-28",
     "max_drawdown_pct": -55.41,
@@ -19409,7 +19879,7 @@
      },
      "90": null
     },
-    "trading_days_available": 27
+    "trading_days_available": 28
    },
    "reprint_channels": [],
    "run_id": "2026-10-28T08:28:03.628201+00:00",
@@ -19584,8 +20054,8 @@
    "last_seen": "2026-10-29T01:22:27.353622+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 27,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 28,
     "entry_close": 531.01,
     "entry_date": "2026-10-28",
     "max_drawdown_pct": -19.04,
@@ -19623,7 +20093,7 @@
      },
      "90": null
     },
-    "trading_days_available": 27
+    "trading_days_available": 28
    },
    "reprint_channels": [],
    "run_id": "2026-10-28T08:28:03.628201+00:00",
@@ -19797,8 +20267,8 @@
    "last_seen": "2026-10-29T12:40:30.563428+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 27,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 28,
     "entry_close": 254.6,
     "entry_date": "2026-10-28",
     "max_drawdown_pct": -9.76,
@@ -19836,7 +20306,7 @@
      },
      "90": null
     },
-    "trading_days_available": 27
+    "trading_days_available": 28
    },
    "reprint_channels": [],
    "run_id": "2026-10-28T08:28:03.628201+00:00",
@@ -19994,8 +20464,8 @@
    "last_seen": "2026-10-29T01:22:27.353826+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 27,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 28,
     "entry_close": 91.43,
     "entry_date": "2026-10-28",
     "max_drawdown_pct": -32.12,
@@ -20033,7 +20503,7 @@
      },
      "90": null
     },
-    "trading_days_available": 27
+    "trading_days_available": 28
    },
    "reprint_channels": [],
    "run_id": "2026-10-28T08:28:03.628201+00:00",
@@ -21320,8 +21790,8 @@
    "last_seen": "2026-10-28T18:20:39.589306+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 27,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 28,
     "entry_close": 324.89,
     "entry_date": "2026-10-28",
     "max_drawdown_pct": -18.34,
@@ -21359,7 +21829,7 @@
      },
      "90": null
     },
-    "trading_days_available": 27
+    "trading_days_available": 28
    },
    "reprint_channels": [],
    "run_id": "2026-10-28T17:08:58.531022+00:00",
@@ -21506,8 +21976,8 @@
    "last_seen": "2026-10-29T01:22:27.353733+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 27,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 28,
     "entry_close": 324.89,
     "entry_date": "2026-10-28",
     "max_drawdown_pct": -18.34,
@@ -21545,7 +22015,7 @@
      },
      "90": null
     },
-    "trading_days_available": 27
+    "trading_days_available": 28
    },
    "reprint_channels": [],
    "run_id": "2026-10-28T18:20:39.589232+00:00",
@@ -21704,8 +22174,8 @@
    "last_seen": "2026-10-31T22:18:21.049510+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 27,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 28,
     "entry_close": 242.94,
     "entry_date": "2026-10-28",
     "max_drawdown_pct": -32.4,
@@ -21743,7 +22213,7 @@
      },
      "90": null
     },
-    "trading_days_available": 27
+    "trading_days_available": 28
    },
    "reprint_channels": [],
    "run_id": "2026-10-28T18:20:39.589232+00:00",
@@ -22302,8 +22772,8 @@
    "last_seen": "2026-10-30T00:03:48.671312+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 26,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 27,
     "entry_close": 530.14,
     "entry_date": "2026-10-29",
     "max_drawdown_pct": -19.04,
@@ -22341,7 +22811,7 @@
      },
      "90": null
     },
-    "trading_days_available": 26
+    "trading_days_available": 27
    },
    "reprint_channels": [],
    "run_id": "2026-10-29T01:22:27.353568+00:00",
@@ -22569,11 +23039,11 @@
    "last_seen": "2026-10-31T14:11:58.092792+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 26,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 27,
     "entry_close": 403.3,
     "entry_date": "2026-10-29",
-    "max_drawdown_pct": -14.89,
+    "max_drawdown_pct": -15.92,
     "relative": {
      "1": {
       "qqq_pct": -3.474,
@@ -22608,7 +23078,7 @@
      },
      "90": null
     },
-    "trading_days_available": 26
+    "trading_days_available": 27
    },
    "reprint_channels": [],
    "run_id": "2026-10-29T01:22:27.353568+00:00",
@@ -22875,8 +23345,8 @@
    "last_seen": "2026-10-31T01:21:40.139748+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 26,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 27,
     "entry_close": 60.74,
     "entry_date": "2026-10-29",
     "max_drawdown_pct": -34.98,
@@ -22914,7 +23384,7 @@
      },
      "90": null
     },
-    "trading_days_available": 26
+    "trading_days_available": 27
    },
    "reprint_channels": [],
    "run_id": "2026-10-29T01:22:27.353568+00:00",
@@ -23129,8 +23599,8 @@
    "last_seen": "2026-10-30T21:21:08.459089+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 26,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 27,
     "entry_close": 171.99,
     "entry_date": "2026-10-29",
     "max_drawdown_pct": -52.72,
@@ -23168,7 +23638,7 @@
      },
      "90": null
     },
-    "trading_days_available": 26
+    "trading_days_available": 27
    },
    "reprint_channels": [],
    "run_id": "2026-10-29T01:22:27.353568+00:00",
@@ -23356,8 +23826,8 @@
    "last_seen": "2026-10-29T12:40:30.563361+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 26,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 27,
     "entry_close": 283.82,
     "entry_date": "2026-10-29",
     "max_drawdown_pct": -11.19,
@@ -23395,7 +23865,7 @@
      },
      "90": null
     },
-    "trading_days_available": 26
+    "trading_days_available": 27
    },
    "reprint_channels": [],
    "run_id": "2026-10-29T01:22:27.353568+00:00",
@@ -23581,8 +24051,8 @@
    "last_seen": "2026-10-30T13:26:16.791892+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 26,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 27,
     "entry_close": 348.91,
     "entry_date": "2026-10-29",
     "max_drawdown_pct": -4.88,
@@ -23620,7 +24090,7 @@
      },
      "90": null
     },
-    "trading_days_available": 26
+    "trading_days_available": 27
    },
    "reprint_channels": [],
    "run_id": "2026-10-29T01:22:27.353568+00:00",
@@ -23858,8 +24328,8 @@
    "last_seen": "2026-10-30T00:03:48.671429+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 26,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 27,
     "entry_close": 566.42,
     "entry_date": "2026-10-29",
     "max_drawdown_pct": -30.63,
@@ -23897,7 +24367,7 @@
      },
      "90": null
     },
-    "trading_days_available": 26
+    "trading_days_available": 27
    },
    "reprint_channels": [],
    "run_id": "2026-10-29T01:22:27.353568+00:00",
@@ -24173,8 +24643,8 @@
    "last_seen": "2026-10-30T16:28:09.342894+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 26,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 27,
     "entry_close": 43.66,
     "entry_date": "2026-10-29",
     "max_drawdown_pct": -1.85,
@@ -24212,7 +24682,7 @@
      },
      "90": null
     },
-    "trading_days_available": 26
+    "trading_days_available": 27
    },
    "reprint_channels": [
     "CNBC Television"
@@ -24373,8 +24843,8 @@
    "last_seen": "2026-10-29T12:40:30.563454+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 26,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 27,
     "entry_close": 91.59,
     "entry_date": "2026-10-29",
     "max_drawdown_pct": -32.12,
@@ -24412,7 +24882,7 @@
      },
      "90": null
     },
-    "trading_days_available": 26
+    "trading_days_available": 27
    },
    "reprint_channels": [],
    "run_id": "2026-10-29T01:22:27.353568+00:00",
@@ -24558,8 +25028,8 @@
    "last_seen": "2026-10-30T00:03:48.671410+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 26,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 27,
     "entry_close": 139.56,
     "entry_date": "2026-10-29",
     "max_drawdown_pct": -32.07,
@@ -24597,7 +25067,7 @@
      },
      "90": null
     },
-    "trading_days_available": 26
+    "trading_days_available": 27
    },
    "reprint_channels": [],
    "run_id": "2026-10-29T01:22:27.353568+00:00",
@@ -24723,11 +25193,11 @@
    "last_seen": "2026-10-30T16:28:09.343060+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 26,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 27,
     "entry_close": 20.92,
     "entry_date": "2026-10-29",
-    "max_drawdown_pct": -2.28,
+    "max_drawdown_pct": -4.18,
     "relative": {
      "1": {
       "qqq_pct": -3.474,
@@ -24762,7 +25232,7 @@
      },
      "90": null
     },
-    "trading_days_available": 26
+    "trading_days_available": 27
    },
    "reprint_channels": [
     "Bloomberg Television",
@@ -24911,8 +25381,8 @@
    "last_seen": "2026-10-29T12:40:30.563473+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 26,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 27,
     "entry_close": 147.29,
     "entry_date": "2026-10-29",
     "max_drawdown_pct": -5.59,
@@ -24950,7 +25420,7 @@
      },
      "90": null
     },
-    "trading_days_available": 26
+    "trading_days_available": 27
    },
    "reprint_channels": [
     "Bloomberg Television",
@@ -25101,8 +25571,8 @@
    "last_seen": "2026-10-30T21:21:08.459322+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 26,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 27,
     "entry_close": 183.29,
     "entry_date": "2026-10-29",
     "max_drawdown_pct": -16.21,
@@ -25140,7 +25610,7 @@
      },
      "90": null
     },
-    "trading_days_available": 26
+    "trading_days_available": 27
    },
    "reprint_channels": [],
    "run_id": "2026-10-29T01:22:27.353568+00:00",
@@ -25272,8 +25742,8 @@
    "last_seen": "2026-10-30T13:24:21.672592+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 26,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 27,
     "entry_close": 395.41,
     "entry_date": "2026-10-29",
     "max_drawdown_pct": -33.96,
@@ -25311,7 +25781,7 @@
      },
      "90": null
     },
-    "trading_days_available": 26
+    "trading_days_available": 27
    },
    "reprint_channels": [],
    "run_id": "2026-10-29T01:22:27.353568+00:00",
@@ -25451,8 +25921,8 @@
    "last_seen": "2026-10-30T13:26:16.791978+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 26,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 27,
     "entry_close": 323.71,
     "entry_date": "2026-10-29",
     "max_drawdown_pct": -9.29,
@@ -25490,7 +25960,7 @@
      },
      "90": null
     },
-    "trading_days_available": 26
+    "trading_days_available": 27
    },
    "reprint_channels": [],
    "run_id": "2026-10-29T01:22:27.353568+00:00",
@@ -25622,8 +26092,8 @@
    "last_seen": "2026-10-30T13:24:21.672683+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 26,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 27,
     "entry_close": 222.3,
     "entry_date": "2026-10-29",
     "max_drawdown_pct": -35.95,
@@ -25661,7 +26131,7 @@
      },
      "90": null
     },
-    "trading_days_available": 26
+    "trading_days_available": 27
    },
    "reprint_channels": [],
    "run_id": "2026-10-29T01:22:27.353568+00:00",
@@ -25779,8 +26249,8 @@
    "last_seen": "2026-10-31T22:18:21.049629+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 26,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 27,
     "entry_close": 167.43,
     "entry_date": "2026-10-29",
     "max_drawdown_pct": -24.23,
@@ -25818,7 +26288,7 @@
      },
      "90": null
     },
-    "trading_days_available": 26
+    "trading_days_available": 27
    },
    "reprint_channels": [
     "Investor's Business Daily"
@@ -26057,8 +26527,8 @@
    "last_seen": "2026-10-30T16:28:09.343335+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 26,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 27,
     "entry_close": 18.22,
     "entry_date": "2026-10-29",
     "max_drawdown_pct": -15.04,
@@ -26096,7 +26566,7 @@
      },
      "90": null
     },
-    "trading_days_available": 26
+    "trading_days_available": 27
    },
    "reprint_channels": [],
    "run_id": "2026-10-29T01:22:27.353568+00:00",
@@ -26798,8 +27268,8 @@
    "last_seen": "2026-10-30T21:21:08.459830+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 26,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 27,
     "entry_close": 231.46,
     "entry_date": "2026-10-29",
     "max_drawdown_pct": -12.58,
@@ -26837,7 +27307,7 @@
      },
      "90": null
     },
-    "trading_days_available": 26
+    "trading_days_available": 27
    },
    "reprint_channels": [
     "Schwab Network"
@@ -27207,8 +27677,8 @@
    "last_seen": "2026-10-31T01:21:40.140260+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 26,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 27,
     "entry_close": 193.39,
     "entry_date": "2026-10-29",
     "max_drawdown_pct": -11.84,
@@ -27246,7 +27716,7 @@
      },
      "90": null
     },
-    "trading_days_available": 26
+    "trading_days_available": 27
    },
    "reprint_channels": [],
    "run_id": "2026-10-29T01:22:27.353568+00:00",
@@ -27372,8 +27842,8 @@
    "last_seen": "2026-10-30T16:28:09.343076+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 26,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 27,
     "entry_close": 700.47,
     "entry_date": "2026-10-29",
     "max_drawdown_pct": -34.76,
@@ -27411,7 +27881,7 @@
      },
      "90": null
     },
-    "trading_days_available": 26
+    "trading_days_available": 27
    },
    "reprint_channels": [],
    "run_id": "2026-10-29T01:22:27.353568+00:00",
@@ -30703,8 +31173,8 @@
    "last_seen": "2026-10-30T21:21:08.459375+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 26,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 27,
     "entry_close": 62.05,
     "entry_date": "2026-10-29",
     "max_drawdown_pct": -14.55,
@@ -30742,7 +31212,7 @@
      },
      "90": null
     },
-    "trading_days_available": 26
+    "trading_days_available": 27
    },
    "reprint_channels": [],
    "run_id": "2026-10-29T09:27:52.230182+00:00",
@@ -31148,11 +31618,11 @@
    "last_seen": "2026-10-31T22:18:21.049564+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 26,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 27,
     "entry_close": 65.74,
     "entry_date": "2026-10-29",
-    "max_drawdown_pct": -10.82,
+    "max_drawdown_pct": -12.1,
     "relative": {
      "1": {
       "qqq_pct": -3.474,
@@ -31187,7 +31657,7 @@
      },
      "90": null
     },
-    "trading_days_available": 26
+    "trading_days_available": 27
    },
    "reprint_channels": [
     "Couch Investor"
@@ -31437,8 +31907,8 @@
    "last_seen": "2026-10-31T22:18:21.049613+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 26,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 27,
     "entry_close": 9.31,
     "entry_date": "2026-10-29",
     "max_drawdown_pct": -26.1,
@@ -31476,7 +31946,7 @@
      },
      "90": null
     },
-    "trading_days_available": 26
+    "trading_days_available": 27
    },
    "reprint_channels": [],
    "run_id": "2026-10-29T09:27:52.230182+00:00",
@@ -32284,8 +32754,8 @@
    "last_seen": "2026-10-30T21:21:08.458995+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 26,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 27,
     "entry_close": 283.82,
     "entry_date": "2026-10-29",
     "max_drawdown_pct": -11.19,
@@ -32323,7 +32793,7 @@
      },
      "90": null
     },
-    "trading_days_available": 26
+    "trading_days_available": 27
    },
    "reprint_channels": [
     "Yahoo Finance"
@@ -32552,8 +33022,8 @@
    "last_seen": "2026-10-29T18:27:48.631406+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 26,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 27,
     "entry_close": 243.79,
     "entry_date": "2026-10-29",
     "max_drawdown_pct": -9.76,
@@ -32591,7 +33061,7 @@
      },
      "90": null
     },
-    "trading_days_available": 26
+    "trading_days_available": 27
    },
    "reprint_channels": [],
    "run_id": "2026-10-29T12:40:30.563270+00:00",
@@ -32764,8 +33234,8 @@
    "last_seen": "2026-10-31T22:18:21.049442+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 26,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 27,
     "entry_close": 91.59,
     "entry_date": "2026-10-29",
     "max_drawdown_pct": -32.12,
@@ -32803,7 +33273,7 @@
      },
      "90": null
     },
-    "trading_days_available": 26
+    "trading_days_available": 27
    },
    "reprint_channels": [],
    "run_id": "2026-10-29T12:40:30.563270+00:00",
@@ -32961,8 +33431,8 @@
    "last_seen": "2026-10-30T16:28:09.342945+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 26,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 27,
     "entry_close": 147.29,
     "entry_date": "2026-10-29",
     "max_drawdown_pct": -5.59,
@@ -33000,7 +33470,7 @@
      },
      "90": null
     },
-    "trading_days_available": 26
+    "trading_days_available": 27
    },
    "reprint_channels": [
     "Bloomberg Television",
@@ -33367,8 +33837,8 @@
    "last_seen": "2026-10-31T22:18:21.049256+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 26,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 27,
     "entry_close": 243.79,
     "entry_date": "2026-10-29",
     "max_drawdown_pct": -9.76,
@@ -33406,7 +33876,7 @@
      },
      "90": null
     },
-    "trading_days_available": 26
+    "trading_days_available": 27
    },
    "reprint_channels": [],
    "run_id": "2026-10-29T18:27:48.631316+00:00",
@@ -33590,8 +34060,8 @@
    "last_seen": "2026-10-29T22:18:45.468554+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 26,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 27,
     "entry_close": 1373.7,
     "entry_date": "2026-10-29",
     "max_drawdown_pct": -6.68,
@@ -33629,7 +34099,7 @@
      },
      "90": null
     },
-    "trading_days_available": 26
+    "trading_days_available": 27
    },
    "reprint_channels": [],
    "run_id": "2026-10-29T18:27:48.631316+00:00",
@@ -34013,8 +34483,8 @@
    "last_seen": "2026-10-30T04:17:54.749476+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 26,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 27,
     "entry_close": 105.51,
     "entry_date": "2026-10-29",
     "max_drawdown_pct": -6.2,
@@ -34052,7 +34522,7 @@
      },
      "90": null
     },
-    "trading_days_available": 26
+    "trading_days_available": 27
    },
    "reprint_channels": [],
    "run_id": "2026-10-29T21:17:00.820957+00:00",
@@ -34416,8 +34886,8 @@
    "last_seen": "2026-10-31T22:18:21.049660+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 26,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 27,
     "entry_close": 647.39,
     "entry_date": "2026-10-29",
     "max_drawdown_pct": -21.15,
@@ -34455,7 +34925,7 @@
      },
      "90": null
     },
-    "trading_days_available": 26
+    "trading_days_available": 27
    },
    "reprint_channels": [],
    "run_id": "2026-10-29T21:17:00.820957+00:00",
@@ -34820,8 +35290,8 @@
    "last_seen": "2026-10-30T00:03:48.671452+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 26,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 27,
     "entry_close": 1373.7,
     "entry_date": "2026-10-29",
     "max_drawdown_pct": -6.68,
@@ -34859,7 +35329,7 @@
      },
      "90": null
     },
-    "trading_days_available": 26
+    "trading_days_available": 27
    },
    "reprint_channels": [],
    "run_id": "2026-10-29T22:18:45.468392+00:00",
@@ -35446,8 +35916,8 @@
    "last_seen": "2026-11-05T18:29:22.461644+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 25,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 26,
     "entry_close": 521.91,
     "entry_date": "2026-10-30",
     "max_drawdown_pct": -19.04,
@@ -35485,7 +35955,7 @@
      },
      "90": null
     },
-    "trading_days_available": 25
+    "trading_days_available": 26
    },
    "reprint_channels": [
     "Schwab Network"
@@ -35991,8 +36461,8 @@
    "last_seen": "2026-10-30T21:21:08.459210+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 25,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 26,
     "entry_close": 130.67,
     "entry_date": "2026-10-30",
     "max_drawdown_pct": -27.45,
@@ -36030,7 +36500,7 @@
      },
      "90": null
     },
-    "trading_days_available": 25
+    "trading_days_available": 26
    },
    "reprint_channels": [],
    "run_id": "2026-10-30T00:03:48.671247+00:00",
@@ -36204,8 +36674,8 @@
    "last_seen": "2026-10-30T07:16:20.939463+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 25,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 26,
     "entry_close": 504.8,
     "entry_date": "2026-10-30",
     "max_drawdown_pct": -30.63,
@@ -36243,7 +36713,7 @@
      },
      "90": null
     },
-    "trading_days_available": 25
+    "trading_days_available": 26
    },
    "reprint_channels": [],
    "run_id": "2026-10-30T00:03:48.671247+00:00",
@@ -36403,8 +36873,8 @@
    "last_seen": "2026-10-30T07:16:20.939517+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 25,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 26,
     "entry_close": 1417.54,
     "entry_date": "2026-10-30",
     "max_drawdown_pct": -6.68,
@@ -36442,7 +36912,7 @@
      },
      "90": null
     },
-    "trading_days_available": 25
+    "trading_days_available": 26
    },
    "reprint_channels": [],
    "run_id": "2026-10-30T00:03:48.671247+00:00",
@@ -39104,8 +39574,8 @@
    "last_seen": "2026-10-31T22:18:21.049421+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 25,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 26,
     "entry_close": 103.67,
     "entry_date": "2026-10-30",
     "max_drawdown_pct": -6.2,
@@ -39143,7 +39613,7 @@
      },
      "90": null
     },
-    "trading_days_available": 25
+    "trading_days_available": 26
    },
    "reprint_channels": [],
    "run_id": "2026-10-30T04:17:54.749312+00:00",
@@ -39708,8 +40178,8 @@
    "last_seen": "2026-10-30T13:26:16.791877+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 25,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 26,
     "entry_close": 504.8,
     "entry_date": "2026-10-30",
     "max_drawdown_pct": -30.63,
@@ -39747,7 +40217,7 @@
      },
      "90": null
     },
-    "trading_days_available": 25
+    "trading_days_available": 26
    },
    "reprint_channels": [],
    "run_id": "2026-10-30T07:16:20.939363+00:00",
@@ -39921,8 +40391,8 @@
    "last_seen": "2026-10-31T22:18:21.049348+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 25,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 26,
     "entry_close": 1417.54,
     "entry_date": "2026-10-30",
     "max_drawdown_pct": -6.68,
@@ -39960,7 +40430,7 @@
      },
      "90": null
     },
-    "trading_days_available": 25
+    "trading_days_available": 26
    },
    "reprint_channels": [],
    "run_id": "2026-10-30T07:16:20.939363+00:00",
@@ -40262,8 +40732,8 @@
    "last_seen": "2026-10-31T01:21:40.139998+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 25,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 26,
     "entry_close": 239.11,
     "entry_date": "2026-10-30",
     "max_drawdown_pct": -23.35,
@@ -40301,7 +40771,7 @@
      },
      "90": null
     },
-    "trading_days_available": 25
+    "trading_days_available": 26
    },
    "reprint_channels": [],
    "run_id": "2026-10-30T07:16:20.939363+00:00",
@@ -40416,8 +40886,8 @@
    "last_seen": "2026-10-30T09:28:29.651820+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 25,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 26,
     "entry_close": 257.81,
     "entry_date": "2026-10-30",
     "max_drawdown_pct": -13.16,
@@ -40455,7 +40925,7 @@
      },
      "90": null
     },
-    "trading_days_available": 25
+    "trading_days_available": 26
    },
    "reprint_channels": [],
    "run_id": "2026-10-30T07:16:20.939363+00:00",
@@ -40560,8 +41030,8 @@
    "last_seen": "2026-10-30T21:21:08.459501+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 25,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 26,
     "entry_close": 366.11,
     "entry_date": "2026-10-30",
     "max_drawdown_pct": -28.68,
@@ -40599,7 +41069,7 @@
      },
      "90": null
     },
-    "trading_days_available": 25
+    "trading_days_available": 26
    },
    "reprint_channels": [],
    "run_id": "2026-10-30T13:24:21.672354+00:00",
@@ -40725,8 +41195,8 @@
    "last_seen": "2026-10-30T16:28:09.343163+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 25,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 26,
     "entry_close": 203.17,
     "entry_date": "2026-10-30",
     "max_drawdown_pct": -33.47,
@@ -40764,7 +41234,7 @@
      },
      "90": null
     },
-    "trading_days_available": 25
+    "trading_days_available": 26
    },
    "reprint_channels": [],
    "run_id": "2026-10-30T13:24:21.672354+00:00",
@@ -40878,8 +41348,8 @@
    "last_seen": "2026-10-31T14:11:58.092645+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 25,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 26,
     "entry_close": 204.64,
     "entry_date": "2026-10-30",
     "max_drawdown_pct": -39.27,
@@ -40917,7 +41387,7 @@
      },
      "90": null
     },
-    "trading_days_available": 25
+    "trading_days_available": 26
    },
    "reprint_channels": [],
    "run_id": "2026-10-30T13:26:16.791688+00:00",
@@ -41685,8 +42155,8 @@
    "last_seen": "2026-10-30T21:21:08.459137+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 25,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 26,
     "entry_close": 504.8,
     "entry_date": "2026-10-30",
     "max_drawdown_pct": -30.63,
@@ -41724,7 +42194,7 @@
      },
      "90": null
     },
-    "trading_days_available": 25
+    "trading_days_available": 26
    },
    "reprint_channels": [],
    "run_id": "2026-10-30T13:26:16.791688+00:00",
@@ -41924,8 +42394,8 @@
    "last_seen": "2026-10-30T21:21:08.459185+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 25,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 26,
     "entry_close": 344.63,
     "entry_date": "2026-10-30",
     "max_drawdown_pct": -3.85,
@@ -41963,7 +42433,7 @@
      },
      "90": null
     },
-    "trading_days_available": 25
+    "trading_days_available": 26
    },
    "reprint_channels": [],
    "run_id": "2026-10-30T13:26:16.791688+00:00",
@@ -43702,8 +44172,8 @@
    "last_seen": "2026-11-02T00:08:38.132908+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 25,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 26,
     "entry_close": 44.73,
     "entry_date": "2026-10-30",
     "max_drawdown_pct": -1.85,
@@ -43741,7 +44211,7 @@
      },
      "90": null
     },
-    "trading_days_available": 25
+    "trading_days_available": 26
    },
    "reprint_channels": [],
    "run_id": "2026-10-30T16:28:09.342727+00:00",
@@ -43872,8 +44342,8 @@
    "last_seen": "2026-10-30T21:21:08.459423+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 25,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 26,
     "entry_close": 156.44,
     "entry_date": "2026-10-30",
     "max_drawdown_pct": -5.59,
@@ -43911,7 +44381,7 @@
      },
      "90": null
     },
-    "trading_days_available": 25
+    "trading_days_available": 26
    },
    "reprint_channels": [
     "Bloomberg Television",
@@ -44274,8 +44744,8 @@
    "last_seen": "2026-10-30T16:28:09.343338+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 25,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 26,
     "entry_close": 17.57,
     "entry_date": "2026-10-30",
     "max_drawdown_pct": -15.04,
@@ -44313,7 +44783,7 @@
      },
      "90": null
     },
-    "trading_days_available": 25
+    "trading_days_available": 26
    },
    "reprint_channels": [],
    "run_id": "2026-10-30T16:28:09.342727+00:00",
@@ -44423,8 +44893,8 @@
    "last_seen": "2026-10-31T22:18:21.049210+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 25,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 26,
     "entry_close": 279.84,
     "entry_date": "2026-10-30",
     "max_drawdown_pct": -11.19,
@@ -44462,7 +44932,7 @@
      },
      "90": null
     },
-    "trading_days_available": 25
+    "trading_days_available": 26
    },
    "reprint_channels": [
     "CNBC Television",
@@ -44797,8 +45267,8 @@
    "last_seen": "2026-10-31T22:18:21.049326+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 25,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 26,
     "entry_close": 154.14,
     "entry_date": "2026-10-30",
     "max_drawdown_pct": -47.44,
@@ -44836,7 +45306,7 @@
      },
      "90": null
     },
-    "trading_days_available": 25
+    "trading_days_available": 26
    },
    "reprint_channels": [],
    "run_id": "2026-10-30T21:21:08.458870+00:00",
@@ -45010,8 +45480,8 @@
    "last_seen": "2026-10-31T22:18:21.049373+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 25,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 26,
     "entry_close": 504.8,
     "entry_date": "2026-10-30",
     "max_drawdown_pct": -30.63,
@@ -45049,7 +45519,7 @@
      },
      "90": null
     },
-    "trading_days_available": 25
+    "trading_days_available": 26
    },
    "reprint_channels": [],
    "run_id": "2026-10-30T21:21:08.458870+00:00",
@@ -45235,8 +45705,8 @@
    "last_seen": "2026-10-31T01:21:40.139831+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 25,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 26,
     "entry_close": 344.63,
     "entry_date": "2026-10-30",
     "max_drawdown_pct": -3.85,
@@ -45274,7 +45744,7 @@
      },
      "90": null
     },
-    "trading_days_available": 25
+    "trading_days_available": 26
    },
    "reprint_channels": [],
    "run_id": "2026-10-30T21:21:08.458870+00:00",
@@ -45421,8 +45891,8 @@
    "last_seen": "2026-11-04T01:50:14.156516+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 25,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 26,
     "entry_close": 130.67,
     "entry_date": "2026-10-30",
     "max_drawdown_pct": -27.45,
@@ -45460,7 +45930,7 @@
      },
      "90": null
     },
-    "trading_days_available": 25
+    "trading_days_available": 26
    },
    "reprint_channels": [],
    "run_id": "2026-10-30T21:21:08.458870+00:00",
@@ -45721,8 +46191,8 @@
    "last_seen": "2026-10-31T22:18:21.049728+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 25,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 26,
     "entry_close": 187.25,
     "entry_date": "2026-10-30",
     "max_drawdown_pct": -16.21,
@@ -45760,7 +46230,7 @@
      },
      "90": null
     },
-    "trading_days_available": 25
+    "trading_days_available": 26
    },
    "reprint_channels": [],
    "run_id": "2026-10-30T21:21:08.458870+00:00",
@@ -46021,8 +46491,8 @@
    "last_seen": "2026-10-31T22:18:21.049749+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 25,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 26,
     "entry_close": 62.08,
     "entry_date": "2026-10-30",
     "max_drawdown_pct": -14.55,
@@ -46060,7 +46530,7 @@
      },
      "90": null
     },
-    "trading_days_available": 25
+    "trading_days_available": 26
    },
    "reprint_channels": [],
    "run_id": "2026-10-30T21:21:08.458870+00:00",
@@ -46191,8 +46661,8 @@
    "last_seen": "2026-11-05T03:03:43.351030+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 25,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 26,
     "entry_close": 156.44,
     "entry_date": "2026-10-30",
     "max_drawdown_pct": -5.59,
@@ -46230,7 +46700,7 @@
      },
      "90": null
     },
-    "trading_days_available": 25
+    "trading_days_available": 26
    },
    "reprint_channels": [],
    "run_id": "2026-10-30T21:21:08.458870+00:00",
@@ -46335,8 +46805,8 @@
    "last_seen": "2026-10-31T22:18:21.049944+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 25,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 26,
     "entry_close": 366.11,
     "entry_date": "2026-10-30",
     "max_drawdown_pct": -28.68,
@@ -46374,7 +46844,7 @@
      },
      "90": null
     },
-    "trading_days_available": 25
+    "trading_days_available": 26
    },
    "reprint_channels": [],
    "run_id": "2026-10-30T21:21:08.458870+00:00",
@@ -46696,8 +47166,8 @@
    "last_seen": "2026-11-02T00:08:38.133752+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 25,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 26,
     "entry_close": 235.52,
     "entry_date": "2026-10-30",
     "max_drawdown_pct": -12.58,
@@ -46735,7 +47205,7 @@
      },
      "90": null
     },
-    "trading_days_available": 25
+    "trading_days_available": 26
    },
    "reprint_channels": [],
    "run_id": "2026-10-30T21:21:08.458870+00:00",
@@ -46847,8 +47317,8 @@
    "last_seen": "2026-10-31T22:18:21.049295+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 50.15,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -34.98,
@@ -46886,7 +47356,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [],
    "run_id": "2026-10-31T01:21:40.139630+00:00",
@@ -47098,8 +47568,8 @@
    "last_seen": "2026-10-31T14:11:58.092817+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 338.32,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -3.85,
@@ -47137,7 +47607,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [],
    "run_id": "2026-10-31T01:21:40.139630+00:00",
@@ -47281,8 +47751,8 @@
    "last_seen": "2026-11-02T00:08:38.133293+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 227.56,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -22.3,
@@ -47320,7 +47790,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [],
    "run_id": "2026-10-31T01:21:40.139630+00:00",
@@ -47821,8 +48291,8 @@
    "last_seen": "2026-11-02T00:08:38.133569+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 192.1,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -11.84,
@@ -47860,7 +48330,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [],
    "run_id": "2026-10-31T01:21:40.139630+00:00",
@@ -48273,8 +48743,8 @@
    "last_seen": "2026-10-31T22:18:21.049009+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 202.06,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -39.27,
@@ -48312,7 +48782,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [],
    "run_id": "2026-10-31T14:11:58.092572+00:00",
@@ -48552,8 +49022,8 @@
    "last_seen": "2026-10-31T22:18:21.049099+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 606.73,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -12.6,
@@ -48591,7 +49061,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [
     "Couch Investor"
@@ -48831,11 +49301,11 @@
    "last_seen": "2026-10-31T22:18:21.049472+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 403.82,
     "entry_date": "2026-11-02",
-    "max_drawdown_pct": -14.89,
+    "max_drawdown_pct": -15.92,
     "relative": {
      "1": {
       "qqq_pct": 0.615,
@@ -48870,7 +49340,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [],
    "run_id": "2026-10-31T14:11:58.092572+00:00",
@@ -49029,8 +49499,8 @@
    "last_seen": "2026-10-31T22:18:21.049532+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 338.32,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -3.85,
@@ -49068,7 +49538,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [],
    "run_id": "2026-10-31T14:11:58.092572+00:00",
@@ -49206,8 +49676,8 @@
    "last_seen": "2026-11-01T15:42:23.972860+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 202.06,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -39.27,
@@ -49245,7 +49715,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [],
    "run_id": "2026-10-31T22:18:21.048906+00:00",
@@ -49485,8 +49955,8 @@
    "last_seen": "2026-11-01T20:04:14.276535+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 606.73,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -12.6,
@@ -49524,7 +49994,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [
     "Couch Investor"
@@ -50190,8 +50660,8 @@
    "last_seen": "2026-11-01T15:42:23.973039+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 278.99,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -11.19,
@@ -50229,7 +50699,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [
     "CNBC Television",
@@ -50564,8 +51034,8 @@
    "last_seen": "2026-11-01T15:42:23.973009+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 245.63,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -9.76,
@@ -50603,7 +51073,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [],
    "run_id": "2026-10-31T22:18:21.048906+00:00",
@@ -50869,8 +51339,8 @@
    "last_seen": "2026-11-01T15:42:23.973085+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 50.15,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -34.98,
@@ -50908,7 +51378,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [],
    "run_id": "2026-10-31T22:18:21.048906+00:00",
@@ -51122,8 +51592,8 @@
    "last_seen": "2026-11-01T15:42:23.973106+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 141.39,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -47.44,
@@ -51161,7 +51631,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [],
    "run_id": "2026-10-31T22:18:21.048906+00:00",
@@ -51335,8 +51805,8 @@
    "last_seen": "2026-11-01T20:04:14.276630+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 1410.99,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -6.68,
@@ -51374,7 +51844,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [],
    "run_id": "2026-10-31T22:18:21.048906+00:00",
@@ -51535,8 +52005,8 @@
    "last_seen": "2026-11-02T00:08:38.132926+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 466.84,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -30.63,
@@ -51574,7 +52044,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [],
    "run_id": "2026-10-31T22:18:21.048906+00:00",
@@ -51904,8 +52374,8 @@
    "last_seen": "2026-11-01T20:04:14.276675+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 104.4,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -6.2,
@@ -51943,7 +52413,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [],
    "run_id": "2026-10-31T22:18:21.048906+00:00",
@@ -52090,8 +52560,8 @@
    "last_seen": "2026-11-02T00:08:38.132887+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 83.84,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -28.88,
@@ -52129,7 +52599,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [],
    "run_id": "2026-10-31T22:18:21.048906+00:00",
@@ -52289,11 +52759,11 @@
    "last_seen": "2026-11-01T20:04:14.276720+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 403.82,
     "entry_date": "2026-11-02",
-    "max_drawdown_pct": -14.89,
+    "max_drawdown_pct": -15.92,
     "relative": {
      "1": {
       "qqq_pct": 0.615,
@@ -52328,7 +52798,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [],
    "run_id": "2026-10-31T22:18:21.048906+00:00",
@@ -52617,8 +53087,8 @@
    "last_seen": "2026-11-01T20:04:14.276757+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 224.24,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -29.55,
@@ -52656,7 +53126,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [],
    "run_id": "2026-10-31T22:18:21.048906+00:00",
@@ -52802,8 +53272,8 @@
    "last_seen": "2026-11-01T15:42:23.973177+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 338.32,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -3.85,
@@ -52841,7 +53311,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [],
    "run_id": "2026-10-31T22:18:21.048906+00:00",
@@ -52973,11 +53443,11 @@
    "last_seen": "2026-11-01T20:04:14.277125+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 66.71,
     "entry_date": "2026-11-02",
-    "max_drawdown_pct": -10.82,
+    "max_drawdown_pct": -12.1,
     "relative": {
      "1": {
       "qqq_pct": 0.615,
@@ -53012,7 +53482,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [
     "Couch Investor"
@@ -53262,8 +53732,8 @@
    "last_seen": "2026-11-01T20:04:14.276842+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 8.3,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -18.87,
@@ -53301,7 +53771,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [],
    "run_id": "2026-10-31T22:18:21.048906+00:00",
@@ -53419,8 +53889,8 @@
    "last_seen": "2026-11-01T20:04:14.276949+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 153.11,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -21.2,
@@ -53458,7 +53928,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [
     "Investor's Business Daily"
@@ -53581,8 +54051,8 @@
    "last_seen": "2026-11-01T20:04:14.277096+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 613.62,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -18.19,
@@ -53620,7 +54090,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [],
    "run_id": "2026-10-31T22:18:21.048906+00:00",
@@ -53971,8 +54441,8 @@
    "last_seen": "2026-11-01T15:42:23.973602+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 179.67,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -12.67,
@@ -54010,7 +54480,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [],
    "run_id": "2026-10-31T22:18:21.048906+00:00",
@@ -54129,8 +54599,8 @@
    "last_seen": "2026-11-01T15:42:23.973637+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 62.34,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -14.55,
@@ -54168,7 +54638,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [],
    "run_id": "2026-10-31T22:18:21.048906+00:00",
@@ -54294,8 +54764,8 @@
    "last_seen": "2026-11-01T15:42:23.973317+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 95.83,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -5.53,
@@ -54333,7 +54803,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [],
    "run_id": "2026-10-31T22:18:21.048906+00:00",
@@ -54433,8 +54903,8 @@
    "last_seen": "2026-11-01T15:42:23.973320+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 425.51,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -7.95,
@@ -54472,7 +54942,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [],
    "run_id": "2026-10-31T22:18:21.048906+00:00",
@@ -54572,8 +55042,8 @@
    "last_seen": "2026-11-01T15:42:23.973324+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 475.17,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -8.74,
@@ -54611,7 +55081,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [],
    "run_id": "2026-10-31T22:18:21.048906+00:00",
@@ -54711,8 +55181,8 @@
    "last_seen": "2026-11-01T15:42:23.973326+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 298.78,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -3.91,
@@ -54750,7 +55220,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [],
    "run_id": "2026-10-31T22:18:21.048906+00:00",
@@ -54850,8 +55320,8 @@
    "last_seen": "2026-11-01T15:42:23.973329+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 337.84,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -5.85,
@@ -54889,7 +55359,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [],
    "run_id": "2026-10-31T22:18:21.048906+00:00",
@@ -54989,8 +55459,8 @@
    "last_seen": "2026-11-01T15:42:23.973332+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 56.41,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -23.66,
@@ -55028,7 +55498,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [],
    "run_id": "2026-10-31T22:18:21.048906+00:00",
@@ -55128,8 +55598,8 @@
    "last_seen": "2026-11-01T15:42:23.973335+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 338.59,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -24.83,
@@ -55167,7 +55637,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [],
    "run_id": "2026-10-31T22:18:21.048906+00:00",
@@ -56159,8 +56629,8 @@
    "last_seen": "2026-11-02T07:04:30.551598+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 202.06,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -39.27,
@@ -56198,7 +56668,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [],
    "run_id": "2026-11-01T15:42:23.972776+00:00",
@@ -56807,8 +57277,8 @@
    "last_seen": "2026-11-02T00:08:38.132702+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 245.63,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -9.76,
@@ -56846,7 +57316,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [],
    "run_id": "2026-11-01T15:42:23.972776+00:00",
@@ -57085,8 +57555,8 @@
    "last_seen": "2026-11-04T01:50:14.156443+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 278.99,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -11.19,
@@ -57124,7 +57594,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [
     "CNBC Television",
@@ -57445,8 +57915,8 @@
    "last_seen": "2026-11-02T00:08:38.132814+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 50.15,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -34.98,
@@ -57484,7 +57954,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [],
    "run_id": "2026-11-01T15:42:23.972776+00:00",
@@ -57671,8 +58141,8 @@
    "last_seen": "2026-11-02T00:08:38.132842+00:00",
    "outcome": {
     "benchmark_note": "vs_spy / vs_qqq are the return MINUS the benchmark over the same window from the same entry rule. A positive raw return with a negative vs_spy underperformed the index.",
-    "checked_at": "2026-12-08T03:58:31.860029+00:00",
-    "drawdown_window_days": 24,
+    "checked_at": "2026-12-08T15:07:35.097818+00:00",
+    "drawdown_window_days": 25,
     "entry_close": 141.39,
     "entry_date": "2026-11-02",
     "max_drawdown_pct": -47.44,
@@ -57710,7 +58180,7 @@
      },
      "90": null
     },
-    "trading_days_available": 24
+    "trading_days_available": 25
    },
    "reprint_channels": [],
    "run_id": "2026-11-01T15:42:23.972776+00:00",

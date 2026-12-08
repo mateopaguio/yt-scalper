@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T03:58:31.744286+00:00",
+  "generated_at": "2026-12-08T15:07:35.019139+00:00",
   "video_count": 0,
   "videos": [],
   "aggregate": {
@@ -68,6 +68,28 @@
   },
   "catalysts": [
     {
+      "event_id": "cat_b75bee7d6af1ec",
+      "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
+      "source": "SEC Press Releases",
+      "published": "2026-12-08T07:10:05-05:00",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+      "category": "regulatory",
+      "body_chars": 0,
+      "has_body": false,
+      "findings": {
+        "affected_sectors": [
+          "financial services"
+        ],
+        "companies": [],
+        "direction": "unclear",
+        "event_type": "enforcement",
+        "is_market_relevant": true,
+        "materiality": 2,
+        "summary": "The SEC announced charges against 26 individuals and 8 foreign and U.S.-based entities in a cross-border enforcement effort. No body text was retrieved, so the named parties and specific conduct are not known from this item."
+      },
+      "_state": "new"
+    },
+    {
       "event_id": "cat_dfee031c8b38dc",
       "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
       "source": "SEC Press Releases",
@@ -87,7 +109,7 @@
         "materiality": 1,
         "summary": "The SEC announced charges against a recently extradited Russian national over an alleged $40 million fake certificate of deposit investment scheme. The announcement names no public companies, and only the headline was retrieved."
       },
-      "_state": "new"
+      "_state": "seen"
     },
     {
       "event_id": "cat_0d9496c758b29f",
@@ -112,7 +134,7 @@
         "materiality": 3,
         "is_market_relevant": true
       },
-      "_state": "new"
+      "_state": "seen"
     },
     {
       "event_id": "cat_af8357d81de8bb",
@@ -257,12 +279,12 @@
     "resolved_by_horizon": {
       "1": 159,
       "7": 159,
-      "30": 0,
+      "30": 47,
       "90": 0,
       "180": 0
     },
     "price_feed_healthy": true,
-    "last_run": "2026-12-08T03:58:31.860029+00:00",
+    "last_run": "2026-12-08T15:07:35.097818+00:00",
     "warning": "",
     "note": "Statistical conclusions need a few hundred resolved signals. At the 7-day horizon there are 159."
   },
@@ -276,8 +298,8 @@
     "diagnostics": [
       {
         "ticker": "SPY",
-        "bars": 1254,
-        "range": "2021-12-08 .. 2026-12-07",
+        "bars": 1255,
+        "range": "2021-12-08 .. 2026-12-08",
         "missing_fields": [],
         "usable": true,
         "last_fired": {
@@ -288,8 +310,8 @@
       },
       {
         "ticker": "QQQ",
-        "bars": 1254,
-        "range": "2021-12-08 .. 2026-12-07",
+        "bars": 1255,
+        "range": "2021-12-08 .. 2026-12-08",
         "missing_fields": [],
         "usable": true,
         "last_fired": {
@@ -334,6 +356,31 @@
   "catalyst_changes": {
     "new": [
       {
+        "event_id": "cat_b75bee7d6af1ec",
+        "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
+        "source": "SEC Press Releases",
+        "published": "2026-12-08T07:10:05-05:00",
+        "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+        "category": "regulatory",
+        "body_chars": 0,
+        "has_body": false,
+        "findings": {
+          "affected_sectors": [
+            "financial services"
+          ],
+          "companies": [],
+          "direction": "unclear",
+          "event_type": "enforcement",
+          "is_market_relevant": true,
+          "materiality": 2,
+          "summary": "The SEC announced charges against 26 individuals and 8 foreign and U.S.-based entities in a cross-border enforcement effort. No body text was retrieved, so the named parties and specific conduct are not known from this item."
+        },
+        "_state": "new"
+      }
+    ],
+    "updated": [],
+    "unchanged": [
+      {
         "event_id": "cat_dfee031c8b38dc",
         "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
         "source": "SEC Press Releases",
@@ -353,7 +400,7 @@
           "materiality": 1,
           "summary": "The SEC announced charges against a recently extradited Russian national over an alleged $40 million fake certificate of deposit investment scheme. The announcement names no public companies, and only the headline was retrieved."
         },
-        "_state": "new"
+        "_state": "seen"
       },
       {
         "event_id": "cat_0d9496c758b29f",
@@ -378,11 +425,8 @@
           "materiality": 3,
           "is_market_relevant": true
         },
-        "_state": "new"
-      }
-    ],
-    "updated": [],
-    "unchanged": [
+        "_state": "seen"
+      },
       {
         "event_id": "cat_af8357d81de8bb",
         "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
@@ -488,11 +532,11 @@
       }
     ],
     "counts": {
-      "new": 2,
+      "new": 1,
       "updated": 0,
-      "unchanged": 4
+      "unchanged": 6
     },
-    "known_events": 170,
+    "known_events": 172,
     "note": "Freshness is measured against our own record, not against a publication date. An event is new because we have never stored it, not because it was published recently."
   },
   "funnel": {
@@ -873,7 +917,7 @@
       },
       {
         "ticker": "ORCL",
-        "detail": "1 move(s) >=35% - possible unadjusted split"
+        "detail": "1 bar(s) dropped: failed the OHLC invariant; 1 move(s) >=35% - possible unadjusted split"
       },
       {
         "ticker": "VRT",
@@ -894,160 +938,160 @@
       "META": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NVDA": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "TSLA": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CRWV": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 426,
+        "bars": 427,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "AAPL": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "LRCX": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NFLX": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "MSFT": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "IBM": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NBIS": {
         "status": "degraded",
         "detail": "2 move(s) >=35% - possible unadjusted split",
-        "bars": 534,
+        "bars": 535,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "AMD": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "GOOGL": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "T": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "TMUS": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "WDC": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "AXP": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "BE": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "UBER": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NCLH": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "HOOD": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "AMZN": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CVX": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "ORCL": {
         "status": "degraded",
-        "detail": "1 move(s) >=35% - possible unadjusted split",
+        "detail": "1 bar(s) dropped: failed the OHLC invariant; 1 move(s) >=35% - possible unadjusted split",
         "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
@@ -1055,133 +1099,133 @@
       "VZ": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "XOM": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "TTWO": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "STX": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "SBUX": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "LLY": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "KO": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "KLAC": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CAT": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "V": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "SPGI": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "ADP": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "VRT": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "COR": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CGNX": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NOK": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CHPT": {
         "status": "degraded",
         "detail": "2 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "QQQ": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "SPY": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       }
@@ -1201,7 +1245,7 @@
           "ticker": "META",
           "state": "resolved",
           "why": "",
-          "age_days": 42,
+          "age_days": 43,
           "return_pct": -1.64,
           "relative": {
             "qqq_pct": 1.271,
@@ -1215,7 +1259,7 @@
           "ticker": "NVDA",
           "state": "resolved",
           "why": "",
-          "age_days": 42,
+          "age_days": 43,
           "return_pct": 0.9,
           "relative": {
             "qqq_pct": 1.271,
@@ -1229,7 +1273,7 @@
           "ticker": "TSLA",
           "state": "resolved",
           "why": "",
-          "age_days": 42,
+          "age_days": 43,
           "return_pct": 4.04,
           "relative": {
             "qqq_pct": 1.271,
@@ -1243,7 +1287,7 @@
           "ticker": "CRWV",
           "state": "resolved",
           "why": "",
-          "age_days": 42,
+          "age_days": 43,
           "return_pct": 7.94,
           "relative": {
             "qqq_pct": 1.271,
@@ -1257,7 +1301,7 @@
           "ticker": "AAPL",
           "state": "resolved",
           "why": "",
-          "age_days": 42,
+          "age_days": 43,
           "return_pct": 0.93,
           "relative": {
             "qqq_pct": 1.271,
@@ -1271,7 +1315,7 @@
           "ticker": "LRCX",
           "state": "resolved",
           "why": "",
-          "age_days": 42,
+          "age_days": 43,
           "return_pct": 1.41,
           "relative": {
             "qqq_pct": 1.271,
@@ -1285,7 +1329,7 @@
           "ticker": "NFLX",
           "state": "resolved",
           "why": "",
-          "age_days": 42,
+          "age_days": 43,
           "return_pct": -2.16,
           "relative": {
             "qqq_pct": 1.271,
@@ -1299,7 +1343,7 @@
           "ticker": "MSFT",
           "state": "resolved",
           "why": "",
-          "age_days": 42,
+          "age_days": 43,
           "return_pct": -0.24,
           "relative": {
             "qqq_pct": 1.271,
@@ -1313,7 +1357,7 @@
           "ticker": "IBM",
           "state": "resolved",
           "why": "",
-          "age_days": 42,
+          "age_days": 43,
           "return_pct": -1.26,
           "relative": {
             "qqq_pct": 1.271,
@@ -1327,7 +1371,7 @@
           "ticker": "NBIS",
           "state": "resolved",
           "why": "",
-          "age_days": 42,
+          "age_days": 43,
           "return_pct": 11.22,
           "relative": {
             "qqq_pct": 1.271,
@@ -1341,7 +1385,7 @@
           "ticker": "AMD",
           "state": "resolved",
           "why": "",
-          "age_days": 42,
+          "age_days": 43,
           "return_pct": 5.45,
           "relative": {
             "qqq_pct": 1.271,
@@ -1355,7 +1399,7 @@
           "ticker": "GOOGL",
           "state": "resolved",
           "why": "",
-          "age_days": 42,
+          "age_days": 43,
           "return_pct": 1.19,
           "relative": {
             "qqq_pct": 1.271,
@@ -1371,74 +1415,74 @@
         {
           "ticker": "SOFI",
           "state": "stale",
-          "why": "never measured, 42d old",
-          "age_days": 42
+          "why": "never measured, 43d old",
+          "age_days": 43
         },
         {
           "ticker": "RDDT",
           "state": "stale",
-          "why": "never measured, 42d old",
-          "age_days": 42
+          "why": "never measured, 43d old",
+          "age_days": 43
         },
         {
           "ticker": "NOW",
           "state": "stale",
-          "why": "never measured, 42d old",
-          "age_days": 42
+          "why": "never measured, 43d old",
+          "age_days": 43
         },
         {
           "ticker": "SNDK",
           "state": "stale",
-          "why": "never measured, 42d old",
-          "age_days": 42
+          "why": "never measured, 43d old",
+          "age_days": 43
         },
         {
           "ticker": "SMH",
           "state": "stale",
-          "why": "never measured, 42d old",
-          "age_days": 42
+          "why": "never measured, 43d old",
+          "age_days": 43
         },
         {
           "ticker": "QS",
           "state": "stale",
-          "why": "never measured, 42d old",
-          "age_days": 42
+          "why": "never measured, 43d old",
+          "age_days": 43
         },
         {
           "ticker": "CRWD",
           "state": "stale",
-          "why": "never measured, 42d old",
-          "age_days": 42
+          "why": "never measured, 43d old",
+          "age_days": 43
         },
         {
           "ticker": "CPAY",
           "state": "stale",
-          "why": "never measured, 42d old",
-          "age_days": 42
+          "why": "never measured, 43d old",
+          "age_days": 43
         },
         {
           "ticker": "MRNA",
           "state": "stale",
-          "why": "never measured, 42d old",
-          "age_days": 42
+          "why": "never measured, 43d old",
+          "age_days": 43
         },
         {
           "ticker": "DECK",
           "state": "stale",
-          "why": "never measured, 42d old",
-          "age_days": 42
+          "why": "never measured, 43d old",
+          "age_days": 43
         },
         {
           "ticker": "NEM",
           "state": "stale",
-          "why": "never measured, 42d old",
-          "age_days": 42
+          "why": "never measured, 43d old",
+          "age_days": 43
         },
         {
           "ticker": "OMC",
           "state": "stale",
-          "why": "never measured, 42d old",
-          "age_days": 42
+          "why": "never measured, 43d old",
+          "age_days": 43
         }
       ],
       "unpriceable": [
@@ -1446,19 +1490,19 @@
           "ticker": "ETH",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 42
+          "age_days": 43
         },
         {
           "ticker": "BTC",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 42
+          "age_days": 43
         },
         {
           "ticker": "HYPE",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 42
+          "age_days": 43
         },
         {
           "ticker": "ETH",
@@ -1660,7 +1704,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 3,
-          "age_days": 3.5865339597222223
+          "age_days": 4.051044313923611
         }
       },
       {
@@ -1703,11 +1747,45 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 6.290793218981481
+          "age_days": 6.755303573182871
         }
       }
     ],
     "archive": [
+      {
+        "event_id": "cat_b75bee7d6af1ec",
+        "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
+        "source": "SEC Press Releases",
+        "published": "2026-12-08T07:10:05-05:00",
+        "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+        "category": "regulatory",
+        "body_chars": 0,
+        "has_body": false,
+        "findings": {
+          "affected_sectors": [
+            "financial services"
+          ],
+          "companies": [],
+          "direction": "unclear",
+          "event_type": "enforcement",
+          "is_market_relevant": true,
+          "materiality": 2,
+          "summary": "The SEC announced charges against 26 individuals and 8 foreign and U.S.-based entities in a cross-border enforcement effort. No body text was retrieved, so the named parties and specific conduct are not known from this item."
+        },
+        "_state": "new",
+        "_radar": {
+          "bucket": "archive",
+          "reason": "no verified public company behind it",
+          "verified": [],
+          "evidence": {
+            "primary": false,
+            "grade": "headline only",
+            "why": "the announcement body was never retrieved; only the headline is known"
+          },
+          "materiality": 2,
+          "age_days": 0.12390311021990741
+        }
+      },
       {
         "event_id": "cat_dfee031c8b38dc",
         "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
@@ -1728,7 +1806,7 @@
           "materiality": 1,
           "summary": "The SEC announced charges against a recently extradited Russian national over an alleged $40 million fake certificate of deposit investment scheme. The announcement names no public companies, and only the headline was retrieved."
         },
-        "_state": "new",
+        "_state": "seen",
         "_radar": {
           "bucket": "archive",
           "reason": "no verified public company behind it",
@@ -1739,7 +1817,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 1,
-          "age_days": 0.4177839597222222
+          "age_days": 0.882294313923611
         }
       },
       {
@@ -1765,7 +1843,7 @@
           "materiality": 3,
           "is_market_relevant": true
         },
-        "_state": "new",
+        "_state": "seen",
         "_radar": {
           "bucket": "archive",
           "reason": "no verified public company behind it",
@@ -1776,7 +1854,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 3,
-          "age_days": 0.4518117375
+          "age_days": 0.9163220917013888
         }
       },
       {
@@ -1818,7 +1896,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 4,
-          "age_days": 3.6753997004629633
+          "age_days": 4.139910054664352
         }
       },
       {
@@ -1849,43 +1927,43 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 1,
-          "age_days": 5.4059784041666665
+          "age_days": 5.870488758368055
         }
       }
     ],
     "counts": {
       "upcoming": 0,
       "priority": 2,
-      "archive": 4
+      "archive": 5
     },
     "duplicates_collapsed": 0,
     "headline_only_promoted": 2,
     "primary_source_backed": 0,
     "archive_reasons": {
-      "no verified public company behind it": 4
+      "no verified public company behind it": 5
     },
     "note": "Promotion requires a company that resolves to a listed ticker. Archived events are kept, with the reason they were archived."
   },
   "health": {
     "last_attempt": {
-      "at": "2026-12-08T03:55:05.838436+00:00",
-      "display": "Dec 07, 10:55 PM EST",
+      "at": "2026-12-08T15:04:24.743458+00:00",
+      "display": "Dec 08, 10:04 AM EST",
       "trigger": "github-actions",
       "ok": null,
       "error": "",
-      "age_hours": 0.07519343861111111
+      "age_hours": 0.06819050972222222
     },
     "last_success": {
-      "at": "2026-12-07T14:32:25.810159+00:00",
-      "display": "Dec 07, 9:32 AM EST",
+      "at": "2026-12-08T03:55:05.838436+00:00",
+      "display": "Dec 07, 10:55 PM EST",
       "trigger": "github-actions",
-      "age_hours": 13.45297907111111,
+      "age_hours": 11.223441904722222,
       "ingested": 0
     },
     "stale": true,
     "expected_hours": 6.0,
-    "overdue_hours": 7.5,
-    "stale_message": "No successful ingestion in 13.5h - 7.5h past the expected 6h schedule",
+    "overdue_hours": 5.2,
+    "stale_message": "No successful ingestion in 11.2h - 5.2h past the expected 6h schedule",
     "consecutive_failures": 0,
     "crashed_runs": 0,
     "sources": {
@@ -1897,10 +1975,10 @@
       "newest_ingested_display": "not recorded before this release"
     },
     "market_data": {
-      "attempted": "2026-12-08T03:58:31.860029+00:00",
-      "as_of": "2026-12-08T03:58:31.860029+00:00",
-      "as_of_display": "Dec 07, 10:58 PM EST",
-      "attempted_display": "Dec 07, 10:58 PM EST",
+      "attempted": "2026-12-08T15:07:35.097818+00:00",
+      "as_of": "2026-12-08T15:07:35.097818+00:00",
+      "as_of_display": "Dec 08, 10:07 AM EST",
+      "attempted_display": "Dec 08, 10:07 AM EST",
       "feed_healthy": true,
       "scanned": 2,
       "usable": 2,
@@ -1911,12 +1989,20 @@
     },
     "recent": [
       {
-        "started": "2026-12-08T03:55:05.838436+00:00",
-        "display": "Mon 10:55 PM EST",
+        "started": "2026-12-08T15:04:24.743458+00:00",
+        "display": "Tue 10:04 AM EST",
         "trigger": "github-actions",
         "ok": null,
         "error": "",
         "ingested": null
+      },
+      {
+        "started": "2026-12-08T03:55:05.838436+00:00",
+        "display": "Mon 10:55 PM EST",
+        "trigger": "github-actions",
+        "ok": true,
+        "error": "",
+        "ingested": 0
       },
       {
         "started": "2026-12-07T14:32:25.810159+00:00",
@@ -1961,14 +2047,6 @@
       {
         "started": "2026-12-05T23:40:33.330675+00:00",
         "display": "Sat 6:40 PM EST",
-        "trigger": "github-actions",
-        "ok": true,
-        "error": "",
-        "ingested": 0
-      },
-      {
-        "started": "2026-12-05T17:39:13.950723+00:00",
-        "display": "Sat 12:39 PM EST",
         "trigger": "github-actions",
         "ok": true,
         "error": "",
