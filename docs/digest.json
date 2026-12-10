@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T05:02:24.958886+00:00",
+  "generated_at": "2026-12-10T20:42:37.460157+00:00",
   "video_count": 0,
   "videos": [],
   "aggregate": {
@@ -68,6 +68,30 @@
   },
   "catalysts": [
     {
+      "event_id": "cat_2dfd4f648525da",
+      "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
+      "source": "SEC Press Releases",
+      "published": "2026-12-10T09:57:00-05:00",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+      "category": "regulatory",
+      "body_chars": 0,
+      "has_body": false,
+      "findings": {
+        "affected_sectors": [
+          "asset management",
+          "broker-dealers",
+          "financial services"
+        ],
+        "companies": [],
+        "direction": "unclear",
+        "event_type": "regulatory_action",
+        "is_market_relevant": true,
+        "materiality": 2,
+        "summary": "The SEC proposed amendments to modernize the investment adviser recordkeeping rule and address off-channel communications by investment advisers, broker-dealers, and other registrants. Only the headline was retrieved, so the specific provisions are not known."
+      },
+      "_state": "new"
+    },
+    {
       "event_id": "cat_7d236629684d16",
       "title": "Federal Reserve issues FOMC statement",
       "source": "Fed Monetary Policy",
@@ -91,7 +115,7 @@
         "scheduled_date": "",
         "summary": "The FOMC voted 12-0 to raise the federal funds target range by 1/4 percentage point to 4 to 4-1/4 percent and said it will continue maintaining ample reserves. The statement described strong economic activity and elevated inflation."
       },
-      "_state": "new"
+      "_state": "seen"
     },
     {
       "event_id": "cat_df5e436ca74d4a",
@@ -114,7 +138,7 @@
           "broad market"
         ]
       },
-      "_state": "new"
+      "_state": "seen"
     },
     {
       "event_id": "cat_2b178669f755af",
@@ -892,12 +916,12 @@
     "resolved_by_horizon": {
       "1": 159,
       "7": 159,
-      "30": 52,
+      "30": 60,
       "90": 0,
       "180": 0
     },
     "price_feed_healthy": true,
-    "last_run": "2026-12-10T05:02:25.023404+00:00",
+    "last_run": "2026-12-10T20:42:37.547095+00:00",
     "warning": "",
     "note": "Statistical conclusions need a few hundred resolved signals. At the 7-day horizon there are 159."
   },
@@ -911,8 +935,8 @@
     "diagnostics": [
       {
         "ticker": "SPY",
-        "bars": 1254,
-        "range": "2021-12-10 .. 2026-12-09",
+        "bars": 1255,
+        "range": "2021-12-10 .. 2026-12-10",
         "missing_fields": [],
         "usable": true,
         "last_fired": {
@@ -923,8 +947,8 @@
       },
       {
         "ticker": "QQQ",
-        "bars": 1254,
-        "range": "2021-12-10 .. 2026-12-09",
+        "bars": 1255,
+        "range": "2021-12-10 .. 2026-12-10",
         "missing_fields": [],
         "usable": true,
         "last_fired": {
@@ -969,6 +993,33 @@
   "catalyst_changes": {
     "new": [
       {
+        "event_id": "cat_2dfd4f648525da",
+        "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
+        "source": "SEC Press Releases",
+        "published": "2026-12-10T09:57:00-05:00",
+        "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+        "category": "regulatory",
+        "body_chars": 0,
+        "has_body": false,
+        "findings": {
+          "affected_sectors": [
+            "asset management",
+            "broker-dealers",
+            "financial services"
+          ],
+          "companies": [],
+          "direction": "unclear",
+          "event_type": "regulatory_action",
+          "is_market_relevant": true,
+          "materiality": 2,
+          "summary": "The SEC proposed amendments to modernize the investment adviser recordkeeping rule and address off-channel communications by investment advisers, broker-dealers, and other registrants. Only the headline was retrieved, so the specific provisions are not known."
+        },
+        "_state": "new"
+      }
+    ],
+    "updated": [],
+    "unchanged": [
+      {
         "event_id": "cat_7d236629684d16",
         "title": "Federal Reserve issues FOMC statement",
         "source": "Fed Monetary Policy",
@@ -992,7 +1043,7 @@
           "scheduled_date": "",
           "summary": "The FOMC voted 12-0 to raise the federal funds target range by 1/4 percentage point to 4 to 4-1/4 percent and said it will continue maintaining ample reserves. The statement described strong economic activity and elevated inflation."
         },
-        "_state": "new"
+        "_state": "seen"
       },
       {
         "event_id": "cat_df5e436ca74d4a",
@@ -1015,11 +1066,8 @@
             "broad market"
           ]
         },
-        "_state": "new"
-      }
-    ],
-    "updated": [],
-    "unchanged": [
+        "_state": "seen"
+      },
       {
         "event_id": "cat_2b178669f755af",
         "title": "Ageless Center of Regenerative & Wellness Medicine Inc. DBA Stem Cell Center of Georgia LLC DBA Ageless Wellness Center - 703400 - 10/28/2026",
@@ -1758,11 +1806,11 @@
       }
     ],
     "counts": {
-      "new": 2,
+      "new": 1,
       "updated": 0,
-      "unchanged": 30
+      "unchanged": 32
     },
-    "known_events": 197,
+    "known_events": 199,
     "note": "Freshness is measured against our own record, not against a publication date. An event is new because we have never stored it, not because it was published recently."
   },
   "funnel": {
@@ -2163,294 +2211,294 @@
       "META": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NVDA": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "TSLA": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CRWV": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 428,
+        "bars": 429,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "AAPL": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "LRCX": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NFLX": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "MSFT": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "IBM": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NBIS": {
         "status": "degraded",
         "detail": "2 move(s) >=35% - possible unadjusted split",
-        "bars": 536,
+        "bars": 537,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "AMD": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "GOOGL": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "T": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "TMUS": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "WDC": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "AXP": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "BE": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "UBER": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NCLH": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "HOOD": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "AMZN": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CVX": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "ORCL": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "VZ": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "XOM": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "TTWO": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "STX": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "SBUX": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "LLY": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "KO": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "KLAC": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CAT": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "V": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "SPGI": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "ADP": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "VRT": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "COR": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CGNX": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NOK": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CHPT": {
         "status": "degraded",
         "detail": "2 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "QQQ": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "SPY": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       }
@@ -2470,7 +2518,7 @@
           "ticker": "META",
           "state": "resolved",
           "why": "",
-          "age_days": 44,
+          "age_days": 45,
           "return_pct": -1.64,
           "relative": {
             "qqq_pct": 1.271,
@@ -2484,7 +2532,7 @@
           "ticker": "NVDA",
           "state": "resolved",
           "why": "",
-          "age_days": 44,
+          "age_days": 45,
           "return_pct": 0.9,
           "relative": {
             "qqq_pct": 1.271,
@@ -2498,7 +2546,7 @@
           "ticker": "TSLA",
           "state": "resolved",
           "why": "",
-          "age_days": 44,
+          "age_days": 45,
           "return_pct": 4.04,
           "relative": {
             "qqq_pct": 1.271,
@@ -2512,7 +2560,7 @@
           "ticker": "CRWV",
           "state": "resolved",
           "why": "",
-          "age_days": 44,
+          "age_days": 45,
           "return_pct": 7.94,
           "relative": {
             "qqq_pct": 1.271,
@@ -2526,7 +2574,7 @@
           "ticker": "AAPL",
           "state": "resolved",
           "why": "",
-          "age_days": 44,
+          "age_days": 45,
           "return_pct": 0.93,
           "relative": {
             "qqq_pct": 1.271,
@@ -2540,7 +2588,7 @@
           "ticker": "LRCX",
           "state": "resolved",
           "why": "",
-          "age_days": 44,
+          "age_days": 45,
           "return_pct": 1.41,
           "relative": {
             "qqq_pct": 1.271,
@@ -2554,7 +2602,7 @@
           "ticker": "NFLX",
           "state": "resolved",
           "why": "",
-          "age_days": 44,
+          "age_days": 45,
           "return_pct": -2.16,
           "relative": {
             "qqq_pct": 1.271,
@@ -2568,7 +2616,7 @@
           "ticker": "MSFT",
           "state": "resolved",
           "why": "",
-          "age_days": 44,
+          "age_days": 45,
           "return_pct": -0.24,
           "relative": {
             "qqq_pct": 1.271,
@@ -2582,7 +2630,7 @@
           "ticker": "IBM",
           "state": "resolved",
           "why": "",
-          "age_days": 44,
+          "age_days": 45,
           "return_pct": -1.26,
           "relative": {
             "qqq_pct": 1.271,
@@ -2596,7 +2644,7 @@
           "ticker": "NBIS",
           "state": "resolved",
           "why": "",
-          "age_days": 44,
+          "age_days": 45,
           "return_pct": 11.22,
           "relative": {
             "qqq_pct": 1.271,
@@ -2610,7 +2658,7 @@
           "ticker": "AMD",
           "state": "resolved",
           "why": "",
-          "age_days": 44,
+          "age_days": 45,
           "return_pct": 5.45,
           "relative": {
             "qqq_pct": 1.271,
@@ -2624,7 +2672,7 @@
           "ticker": "GOOGL",
           "state": "resolved",
           "why": "",
-          "age_days": 44,
+          "age_days": 45,
           "return_pct": 1.19,
           "relative": {
             "qqq_pct": 1.271,
@@ -2640,74 +2688,74 @@
         {
           "ticker": "SOFI",
           "state": "stale",
-          "why": "never measured, 44d old",
-          "age_days": 44
+          "why": "never measured, 45d old",
+          "age_days": 45
         },
         {
           "ticker": "RDDT",
           "state": "stale",
-          "why": "never measured, 44d old",
-          "age_days": 44
+          "why": "never measured, 45d old",
+          "age_days": 45
         },
         {
           "ticker": "NOW",
           "state": "stale",
-          "why": "never measured, 44d old",
-          "age_days": 44
+          "why": "never measured, 45d old",
+          "age_days": 45
         },
         {
           "ticker": "SNDK",
           "state": "stale",
-          "why": "never measured, 44d old",
-          "age_days": 44
+          "why": "never measured, 45d old",
+          "age_days": 45
         },
         {
           "ticker": "SMH",
           "state": "stale",
-          "why": "never measured, 44d old",
-          "age_days": 44
+          "why": "never measured, 45d old",
+          "age_days": 45
         },
         {
           "ticker": "QS",
           "state": "stale",
-          "why": "never measured, 44d old",
-          "age_days": 44
+          "why": "never measured, 45d old",
+          "age_days": 45
         },
         {
           "ticker": "CRWD",
           "state": "stale",
-          "why": "never measured, 44d old",
-          "age_days": 44
+          "why": "never measured, 45d old",
+          "age_days": 45
         },
         {
           "ticker": "CPAY",
           "state": "stale",
-          "why": "never measured, 44d old",
-          "age_days": 44
+          "why": "never measured, 45d old",
+          "age_days": 45
         },
         {
           "ticker": "MRNA",
           "state": "stale",
-          "why": "never measured, 44d old",
-          "age_days": 44
+          "why": "never measured, 45d old",
+          "age_days": 45
         },
         {
           "ticker": "DECK",
           "state": "stale",
-          "why": "never measured, 44d old",
-          "age_days": 44
+          "why": "never measured, 45d old",
+          "age_days": 45
         },
         {
           "ticker": "NEM",
           "state": "stale",
-          "why": "never measured, 44d old",
-          "age_days": 44
+          "why": "never measured, 45d old",
+          "age_days": 45
         },
         {
           "ticker": "OMC",
           "state": "stale",
-          "why": "never measured, 44d old",
-          "age_days": 44
+          "why": "never measured, 45d old",
+          "age_days": 45
         }
       ],
       "unpriceable": [
@@ -2715,19 +2763,19 @@
           "ticker": "ETH",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 44
+          "age_days": 45
         },
         {
           "ticker": "BTC",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 44
+          "age_days": 45
         },
         {
           "ticker": "HYPE",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 44
+          "age_days": 45
         },
         {
           "ticker": "ETH",
@@ -2929,11 +2977,47 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 3,
-          "age_days": 5.630804167245371
+          "age_days": 6.283774874189815
         }
       }
     ],
     "archive": [
+      {
+        "event_id": "cat_2dfd4f648525da",
+        "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
+        "source": "SEC Press Releases",
+        "published": "2026-12-10T09:57:00-05:00",
+        "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+        "category": "regulatory",
+        "body_chars": 0,
+        "has_body": false,
+        "findings": {
+          "affected_sectors": [
+            "asset management",
+            "broker-dealers",
+            "financial services"
+          ],
+          "companies": [],
+          "direction": "unclear",
+          "event_type": "regulatory_action",
+          "is_market_relevant": true,
+          "materiality": 2,
+          "summary": "The SEC proposed amendments to modernize the investment adviser recordkeeping rule and address off-channel communications by investment advisers, broker-dealers, and other registrants. Only the headline was retrieved, so the specific provisions are not known."
+        },
+        "_state": "new",
+        "_radar": {
+          "bucket": "archive",
+          "reason": "no verified public company behind it",
+          "verified": [],
+          "evidence": {
+            "primary": false,
+            "grade": "headline only",
+            "why": "the announcement body was never retrieved; only the headline is known"
+          },
+          "materiality": 2,
+          "age_days": 0.24071931863425927
+        }
+      },
       {
         "event_id": "cat_7d236629684d16",
         "title": "Federal Reserve issues FOMC statement",
@@ -2958,7 +3042,7 @@
           "scheduled_date": "",
           "summary": "The FOMC voted 12-0 to raise the federal funds target range by 1/4 percentage point to 4 to 4-1/4 percent and said it will continue maintaining ample reserves. The statement described strong economic activity and elevated inflation."
         },
-        "_state": "new",
+        "_state": "seen",
         "_radar": {
           "bucket": "archive",
           "reason": "no verified public company behind it",
@@ -2969,7 +3053,7 @@
             "why": "1017 characters of announcement text"
           },
           "materiality": 5,
-          "age_days": 0.4189986116898148
+          "age_days": 1.0719693186342594
         }
       },
       {
@@ -2993,7 +3077,7 @@
             "broad market"
           ]
         },
-        "_state": "new",
+        "_state": "seen",
         "_radar": {
           "bucket": "archive",
           "reason": "no verified public company behind it",
@@ -3004,7 +3088,7 @@
             "why": "418 characters of announcement text"
           },
           "materiality": 3,
-          "age_days": 0.4189986116898148
+          "age_days": 1.0719693186342594
         }
       },
       {
@@ -3047,7 +3131,7 @@
             "why": "11406 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 1.613373611689815
+          "age_days": 2.266344318634259
         }
       },
       {
@@ -3083,7 +3167,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 1.6227833339120372
+          "age_days": 2.2757540408564814
         }
       },
       {
@@ -3117,7 +3201,7 @@
             "why": "19692 characters of announcement text"
           },
           "materiality": 3,
-          "age_days": 1.6729222228009262
+          "age_days": 2.3258929297453705
         }
       },
       {
@@ -3151,7 +3235,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 1.703662963541667
+          "age_days": 2.356633670486111
         }
       },
       {
@@ -3199,7 +3283,7 @@
             "why": "4530 characters of announcement text"
           },
           "materiality": 2,
-          "age_days": 2.0023319450231485
+          "age_days": 2.6553026519675926
         }
       },
       {
@@ -3237,7 +3321,7 @@
             }
           ],
           "materiality": 1,
-          "age_days": 2.379646759837963
+          "age_days": 3.0326174667824075
         }
       },
       {
@@ -3268,7 +3352,7 @@
             "why": "1179 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 2.386602778356482
+          "age_days": 3.0395734853009255
         }
       },
       {
@@ -3305,7 +3389,7 @@
             "why": "296 characters of announcement text"
           },
           "materiality": 2,
-          "age_days": 2.391463889467593
+          "age_days": 3.044434596412037
         }
       },
       {
@@ -3336,7 +3420,7 @@
             "why": "40061 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 2.3991027783564816
+          "age_days": 3.0520734853009257
         }
       },
       {
@@ -3368,7 +3452,7 @@
             "why": "1436 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 2.408940741319445
+          "age_days": 3.0619114482638885
         }
       },
       {
@@ -3405,7 +3489,7 @@
             "why": "62547 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 2.4095888894675928
+          "age_days": 3.062559596412037
         }
       },
       {
@@ -3446,7 +3530,7 @@
             "why": "2384 characters of announcement text"
           },
           "materiality": 2,
-          "age_days": 2.411950000578704
+          "age_days": 3.064920707523148
         }
       },
       {
@@ -3483,7 +3567,7 @@
             "why": "5819 characters of announcement text"
           },
           "materiality": 2,
-          "age_days": 2.413639815393519
+          "age_days": 3.0666105223379625
         }
       },
       {
@@ -3521,7 +3605,7 @@
             "why": "7749 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 2.440109722800926
+          "age_days": 3.09308042974537
         }
       },
       {
@@ -3559,7 +3643,7 @@
             "why": "1824 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 2.4436861116898148
+          "age_days": 3.096656818634259
         }
       },
       {
@@ -3590,7 +3674,7 @@
             "why": "1897 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 2.4531884265046298
+          "age_days": 3.106159133449074
         }
       },
       {
@@ -3624,7 +3708,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 1,
-          "age_days": 2.4620541672453706
+          "age_days": 3.1150248741898143
         }
       },
       {
@@ -3661,7 +3745,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 3,
-          "age_days": 2.4960819450231484
+          "age_days": 3.149052651967592
         }
       },
       {
@@ -3692,7 +3776,7 @@
             "why": "10654 characters of announcement text"
           },
           "materiality": 2,
-          "age_days": 2.5662787042824076
+          "age_days": 3.2192494112268517
         }
       },
       {
@@ -3723,7 +3807,7 @@
             "why": "334 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 2.651961574652778
+          "age_days": 3.304932281597222
         }
       },
       {
@@ -3761,7 +3845,7 @@
             "why": "8147 characters of announcement text"
           },
           "materiality": 3,
-          "age_days": 3.0023319450231485
+          "age_days": 3.655302651967592
         }
       },
       {
@@ -3809,7 +3893,7 @@
             "why": "5809 characters of announcement text"
           },
           "materiality": 2,
-          "age_days": 3.0023319450231485
+          "age_days": 3.655302651967592
         }
       },
       {
@@ -3844,7 +3928,7 @@
             "why": "1262 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 3.0648898153935185
+          "age_days": 3.7178605223379626
         }
       },
       {
@@ -3881,7 +3965,7 @@
             "why": "5803 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 3.0685703709490744
+          "age_days": 3.721541077893518
         }
       },
       {
@@ -3917,7 +4001,7 @@
             "why": "21511 characters of announcement text"
           },
           "materiality": 2,
-          "age_days": 3.072575000578704
+          "age_days": 3.725545707523148
         }
       },
       {
@@ -3949,7 +4033,7 @@
             "why": "8366 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 3.0757694450231483
+          "age_days": 3.7287401519675925
         }
       },
       {
@@ -3991,44 +4075,44 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 4,
-          "age_days": 5.719669907986111
+          "age_days": 6.372640614930556
         }
       }
     ],
     "counts": {
       "upcoming": 0,
       "priority": 1,
-      "archive": 29
+      "archive": 30
     },
     "duplicates_collapsed": 2,
     "headline_only_promoted": 1,
     "primary_source_backed": 0,
     "archive_reasons": {
-      "no verified public company behind it": 28,
+      "no verified public company behind it": 29,
       "not market relevant": 1
     },
     "note": "Promotion requires a company that resolves to a listed ticker. Archived events are kept, with the reason they were archived."
   },
   "health": {
     "last_attempt": {
-      "at": "2026-12-10T04:58:56.897547+00:00",
-      "display": "Dec 09, 11:58 PM EST",
+      "at": "2026-12-10T20:39:13.988818+00:00",
+      "display": "Dec 10, 3:39 PM EST",
       "trigger": "github-actions",
       "ok": null,
       "error": "",
-      "age_hours": 0.07349538916666666
+      "age_hours": 0.07337811611111111
     },
     "last_success": {
-      "at": "2026-12-09T14:00:09.371070+00:00",
-      "display": "Dec 09, 9:00 AM EST",
+      "at": "2026-12-10T04:58:56.897547+00:00",
+      "display": "Dec 09, 11:58 PM EST",
       "trigger": "github-actions",
-      "age_hours": 15.053363855,
+      "age_hours": 15.744792358055555,
       "ingested": 0
     },
     "stale": true,
     "expected_hours": 6.0,
-    "overdue_hours": 9.1,
-    "stale_message": "No successful ingestion in 15.1h - 9.1h past the expected 6h schedule",
+    "overdue_hours": 9.7,
+    "stale_message": "No successful ingestion in 15.7h - 9.7h past the expected 6h schedule",
     "consecutive_failures": 0,
     "crashed_runs": 0,
     "sources": {
@@ -4040,10 +4124,10 @@
       "newest_ingested_display": "not recorded before this release"
     },
     "market_data": {
-      "attempted": "2026-12-10T05:02:25.023404+00:00",
-      "as_of": "2026-12-10T05:02:25.023404+00:00",
-      "as_of_display": "Dec 10, 12:02 AM EST",
-      "attempted_display": "Dec 10, 12:02 AM EST",
+      "attempted": "2026-12-10T20:42:37.547095+00:00",
+      "as_of": "2026-12-10T20:42:37.547095+00:00",
+      "as_of_display": "Dec 10, 3:42 PM EST",
+      "attempted_display": "Dec 10, 3:42 PM EST",
       "feed_healthy": true,
       "scanned": 2,
       "usable": 2,
@@ -4054,12 +4138,20 @@
     },
     "recent": [
       {
-        "started": "2026-12-10T04:58:56.897547+00:00",
-        "display": "Wed 11:58 PM EST",
+        "started": "2026-12-10T20:39:13.988818+00:00",
+        "display": "Thu 3:39 PM EST",
         "trigger": "github-actions",
         "ok": null,
         "error": "",
         "ingested": null
+      },
+      {
+        "started": "2026-12-10T04:58:56.897547+00:00",
+        "display": "Wed 11:58 PM EST",
+        "trigger": "github-actions",
+        "ok": true,
+        "error": "",
+        "ingested": 0
       },
       {
         "started": "2026-12-09T14:00:09.371070+00:00",
@@ -4104,14 +4196,6 @@
       {
         "started": "2026-12-07T03:55:48.980368+00:00",
         "display": "Sun 10:55 PM EST",
-        "trigger": "github-actions",
-        "ok": true,
-        "error": "",
-        "ingested": 0
-      },
-      {
-        "started": "2026-12-06T22:15:43.503257+00:00",
-        "display": "Sun 5:15 PM EST",
         "trigger": "github-actions",
         "ok": true,
         "error": "",
