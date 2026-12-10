@@ -1,5 +1,52 @@
 [
   {
+    "event_id": "cat_7d236629684d16",
+    "title": "Federal Reserve issues FOMC statement",
+    "source": "Fed Monetary Policy",
+    "published": "2026-12-09T19:00:00+00:00",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "category": "macro",
+    "body_chars": 1017,
+    "has_body": true,
+    "findings": {
+      "affected_sectors": [
+        "financials",
+        "banking",
+        "rates",
+        "broad market"
+      ],
+      "companies": [],
+      "direction": "unclear",
+      "event_type": "macro_rates",
+      "is_market_relevant": true,
+      "materiality": 5,
+      "scheduled_date": "",
+      "summary": "The FOMC voted 12-0 to raise the federal funds target range by 1/4 percentage point to 4 to 4-1/4 percent and said it will continue maintaining ample reserves. The statement described strong economic activity and elevated inflation."
+    }
+  },
+  {
+    "event_id": "cat_df5e436ca74d4a",
+    "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+    "source": "Fed Monetary Policy",
+    "published": "2026-12-09T19:00:00+00:00",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+    "category": "macro",
+    "body_chars": 418,
+    "has_body": true,
+    "findings": {
+      "event_type": "macro_rates",
+      "summary": "The Federal Reserve Board and FOMC released the Summary of Economic Projections from the December 8-9 FOMC meeting, with tables and charts attached. The notice itself contains no projection figures.",
+      "companies": [],
+      "direction": "unclear",
+      "materiality": 3,
+      "is_market_relevant": true,
+      "affected_sectors": [
+        "financials",
+        "broad market"
+      ]
+    }
+  },
+  {
     "event_id": "cat_2b178669f755af",
     "title": "Ageless Center of Regenerative & Wellness Medicine Inc. DBA Stem Cell Center of Georgia LLC DBA Ageless Wellness Center - 703400 - 10/28/2026",
     "source": "FDA Biologics and Vaccines",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:03:38.541434+00:00",
+  "generated_at": "2026-12-10T05:02:24.958886+00:00",
   "video_count": 0,
   "videos": [],
   "aggregate": {
@@ -67,6 +67,55 @@
     }
   },
   "catalysts": [
+    {
+      "event_id": "cat_7d236629684d16",
+      "title": "Federal Reserve issues FOMC statement",
+      "source": "Fed Monetary Policy",
+      "published": "2026-12-09T19:00:00+00:00",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "category": "macro",
+      "body_chars": 1017,
+      "has_body": true,
+      "findings": {
+        "affected_sectors": [
+          "financials",
+          "banking",
+          "rates",
+          "broad market"
+        ],
+        "companies": [],
+        "direction": "unclear",
+        "event_type": "macro_rates",
+        "is_market_relevant": true,
+        "materiality": 5,
+        "scheduled_date": "",
+        "summary": "The FOMC voted 12-0 to raise the federal funds target range by 1/4 percentage point to 4 to 4-1/4 percent and said it will continue maintaining ample reserves. The statement described strong economic activity and elevated inflation."
+      },
+      "_state": "new"
+    },
+    {
+      "event_id": "cat_df5e436ca74d4a",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "source": "Fed Monetary Policy",
+      "published": "2026-12-09T19:00:00+00:00",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "category": "macro",
+      "body_chars": 418,
+      "has_body": true,
+      "findings": {
+        "event_type": "macro_rates",
+        "summary": "The Federal Reserve Board and FOMC released the Summary of Economic Projections from the December 8-9 FOMC meeting, with tables and charts attached. The notice itself contains no projection figures.",
+        "companies": [],
+        "direction": "unclear",
+        "materiality": 3,
+        "is_market_relevant": true,
+        "affected_sectors": [
+          "financials",
+          "broad market"
+        ]
+      },
+      "_state": "new"
+    },
     {
       "event_id": "cat_2b178669f755af",
       "title": "Ageless Center of Regenerative & Wellness Medicine Inc. DBA Stem Cell Center of Georgia LLC DBA Ageless Wellness Center - 703400 - 10/28/2026",
@@ -843,12 +892,12 @@
     "resolved_by_horizon": {
       "1": 159,
       "7": 159,
-      "30": 47,
+      "30": 52,
       "90": 0,
       "180": 0
     },
     "price_feed_healthy": true,
-    "last_run": "2026-12-09T14:03:38.611802+00:00",
+    "last_run": "2026-12-10T05:02:25.023404+00:00",
     "warning": "",
     "note": "Statistical conclusions need a few hundred resolved signals. At the 7-day horizon there are 159."
   },
@@ -863,7 +912,7 @@
       {
         "ticker": "SPY",
         "bars": 1254,
-        "range": "2021-12-09 .. 2026-12-08",
+        "range": "2021-12-10 .. 2026-12-09",
         "missing_fields": [],
         "usable": true,
         "last_fired": {
@@ -875,7 +924,7 @@
       {
         "ticker": "QQQ",
         "bars": 1254,
-        "range": "2021-12-09 .. 2026-12-08",
+        "range": "2021-12-10 .. 2026-12-09",
         "missing_fields": [],
         "usable": true,
         "last_fired": {
@@ -918,7 +967,57 @@
     "caveat": "Research priority order, not a trade signal. No component has been validated against realised outcomes yet."
   },
   "catalyst_changes": {
-    "new": [],
+    "new": [
+      {
+        "event_id": "cat_7d236629684d16",
+        "title": "Federal Reserve issues FOMC statement",
+        "source": "Fed Monetary Policy",
+        "published": "2026-12-09T19:00:00+00:00",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "category": "macro",
+        "body_chars": 1017,
+        "has_body": true,
+        "findings": {
+          "affected_sectors": [
+            "financials",
+            "banking",
+            "rates",
+            "broad market"
+          ],
+          "companies": [],
+          "direction": "unclear",
+          "event_type": "macro_rates",
+          "is_market_relevant": true,
+          "materiality": 5,
+          "scheduled_date": "",
+          "summary": "The FOMC voted 12-0 to raise the federal funds target range by 1/4 percentage point to 4 to 4-1/4 percent and said it will continue maintaining ample reserves. The statement described strong economic activity and elevated inflation."
+        },
+        "_state": "new"
+      },
+      {
+        "event_id": "cat_df5e436ca74d4a",
+        "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+        "source": "Fed Monetary Policy",
+        "published": "2026-12-09T19:00:00+00:00",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+        "category": "macro",
+        "body_chars": 418,
+        "has_body": true,
+        "findings": {
+          "event_type": "macro_rates",
+          "summary": "The Federal Reserve Board and FOMC released the Summary of Economic Projections from the December 8-9 FOMC meeting, with tables and charts attached. The notice itself contains no projection figures.",
+          "companies": [],
+          "direction": "unclear",
+          "materiality": 3,
+          "is_market_relevant": true,
+          "affected_sectors": [
+            "financials",
+            "broad market"
+          ]
+        },
+        "_state": "new"
+      }
+    ],
     "updated": [],
     "unchanged": [
       {
@@ -1659,7 +1758,7 @@
       }
     ],
     "counts": {
-      "new": 0,
+      "new": 2,
       "updated": 0,
       "unchanged": 30
     },
@@ -2085,7 +2184,7 @@
       "CRWV": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 427,
+        "bars": 428,
         "feed": "yfinance",
         "provider": "yfinance"
       },
@@ -2127,7 +2226,7 @@
       "NBIS": {
         "status": "degraded",
         "detail": "2 move(s) >=35% - possible unadjusted split",
-        "bars": 535,
+        "bars": 536,
         "feed": "yfinance",
         "provider": "yfinance"
       },
@@ -2634,19 +2733,19 @@
           "ticker": "ETH",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 39
+          "age_days": 40
         },
         {
           "ticker": "BTC",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 39
+          "age_days": 40
         },
         {
           "ticker": "HYPE",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 39
+          "age_days": 40
         }
       ],
       "failed": []
@@ -2830,11 +2929,84 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 3,
-          "age_days": 5.006661469305556
+          "age_days": 5.630804167245371
         }
       }
     ],
     "archive": [
+      {
+        "event_id": "cat_7d236629684d16",
+        "title": "Federal Reserve issues FOMC statement",
+        "source": "Fed Monetary Policy",
+        "published": "2026-12-09T19:00:00+00:00",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "category": "macro",
+        "body_chars": 1017,
+        "has_body": true,
+        "findings": {
+          "affected_sectors": [
+            "financials",
+            "banking",
+            "rates",
+            "broad market"
+          ],
+          "companies": [],
+          "direction": "unclear",
+          "event_type": "macro_rates",
+          "is_market_relevant": true,
+          "materiality": 5,
+          "scheduled_date": "",
+          "summary": "The FOMC voted 12-0 to raise the federal funds target range by 1/4 percentage point to 4 to 4-1/4 percent and said it will continue maintaining ample reserves. The statement described strong economic activity and elevated inflation."
+        },
+        "_state": "new",
+        "_radar": {
+          "bucket": "archive",
+          "reason": "no verified public company behind it",
+          "verified": [],
+          "evidence": {
+            "primary": true,
+            "grade": "body read",
+            "why": "1017 characters of announcement text"
+          },
+          "materiality": 5,
+          "age_days": 0.4189986116898148
+        }
+      },
+      {
+        "event_id": "cat_df5e436ca74d4a",
+        "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+        "source": "Fed Monetary Policy",
+        "published": "2026-12-09T19:00:00+00:00",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+        "category": "macro",
+        "body_chars": 418,
+        "has_body": true,
+        "findings": {
+          "event_type": "macro_rates",
+          "summary": "The Federal Reserve Board and FOMC released the Summary of Economic Projections from the December 8-9 FOMC meeting, with tables and charts attached. The notice itself contains no projection figures.",
+          "companies": [],
+          "direction": "unclear",
+          "materiality": 3,
+          "is_market_relevant": true,
+          "affected_sectors": [
+            "financials",
+            "broad market"
+          ]
+        },
+        "_state": "new",
+        "_radar": {
+          "bucket": "archive",
+          "reason": "no verified public company behind it",
+          "verified": [],
+          "evidence": {
+            "primary": true,
+            "grade": "body read",
+            "why": "418 characters of announcement text"
+          },
+          "materiality": 3,
+          "age_days": 0.4189986116898148
+        }
+      },
       {
         "event_id": "cat_2b178669f755af",
         "title": "Ageless Center of Regenerative & Wellness Medicine Inc. DBA Stem Cell Center of Georgia LLC DBA Ageless Wellness Center - 703400 - 10/28/2026",
@@ -2875,7 +3047,7 @@
             "why": "11406 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 0.98923091375
+          "age_days": 1.613373611689815
         }
       },
       {
@@ -2911,7 +3083,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 0.9986406359722223
+          "age_days": 1.6227833339120372
         }
       },
       {
@@ -2945,7 +3117,7 @@
             "why": "19692 characters of announcement text"
           },
           "materiality": 3,
-          "age_days": 1.0487795248611111
+          "age_days": 1.6729222228009262
         }
       },
       {
@@ -2979,7 +3151,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 1.0795202656018519
+          "age_days": 1.703662963541667
         }
       },
       {
@@ -3027,7 +3199,7 @@
             "why": "4530 characters of announcement text"
           },
           "materiality": 2,
-          "age_days": 1.3781892470833335
+          "age_days": 2.0023319450231485
         }
       },
       {
@@ -3065,7 +3237,7 @@
             }
           ],
           "materiality": 1,
-          "age_days": 1.7555040618981481
+          "age_days": 2.379646759837963
         }
       },
       {
@@ -3096,7 +3268,7 @@
             "why": "1179 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 1.7624600804166666
+          "age_days": 2.386602778356482
         }
       },
       {
@@ -3133,7 +3305,7 @@
             "why": "296 characters of announcement text"
           },
           "materiality": 2,
-          "age_days": 1.7673211915277776
+          "age_days": 2.391463889467593
         }
       },
       {
@@ -3164,7 +3336,7 @@
             "why": "40061 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 1.7749600804166665
+          "age_days": 2.3991027783564816
         }
       },
       {
@@ -3196,7 +3368,7 @@
             "why": "1436 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 1.7847980433796296
+          "age_days": 2.408940741319445
         }
       },
       {
@@ -3233,7 +3405,7 @@
             "why": "62547 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 1.7854461915277777
+          "age_days": 2.4095888894675928
         }
       },
       {
@@ -3274,7 +3446,7 @@
             "why": "2384 characters of announcement text"
           },
           "materiality": 2,
-          "age_days": 1.7878073026388888
+          "age_days": 2.411950000578704
         }
       },
       {
@@ -3311,7 +3483,7 @@
             "why": "5819 characters of announcement text"
           },
           "materiality": 2,
-          "age_days": 1.7894971174537035
+          "age_days": 2.413639815393519
         }
       },
       {
@@ -3349,7 +3521,7 @@
             "why": "7749 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 1.815967024861111
+          "age_days": 2.440109722800926
         }
       },
       {
@@ -3387,7 +3559,7 @@
             "why": "1824 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 1.81954341375
+          "age_days": 2.4436861116898148
         }
       },
       {
@@ -3418,7 +3590,7 @@
             "why": "1897 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 1.8290457285648147
+          "age_days": 2.4531884265046298
         }
       },
       {
@@ -3452,7 +3624,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 1,
-          "age_days": 1.8379114693055554
+          "age_days": 2.4620541672453706
         }
       },
       {
@@ -3489,7 +3661,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 3,
-          "age_days": 1.8719392470833331
+          "age_days": 2.4960819450231484
         }
       },
       {
@@ -3520,7 +3692,7 @@
             "why": "10654 characters of announcement text"
           },
           "materiality": 2,
-          "age_days": 1.9421360063425925
+          "age_days": 2.5662787042824076
         }
       },
       {
@@ -3551,7 +3723,7 @@
             "why": "334 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 2.027818876712963
+          "age_days": 2.651961574652778
         }
       },
       {
@@ -3589,7 +3761,7 @@
             "why": "8147 characters of announcement text"
           },
           "materiality": 3,
-          "age_days": 2.3781892470833332
+          "age_days": 3.0023319450231485
         }
       },
       {
@@ -3637,7 +3809,7 @@
             "why": "5809 characters of announcement text"
           },
           "materiality": 2,
-          "age_days": 2.3781892470833332
+          "age_days": 3.0023319450231485
         }
       },
       {
@@ -3672,7 +3844,7 @@
             "why": "1262 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 2.4407471174537037
+          "age_days": 3.0648898153935185
         }
       },
       {
@@ -3709,7 +3881,7 @@
             "why": "5803 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 2.444427673009259
+          "age_days": 3.0685703709490744
         }
       },
       {
@@ -3745,7 +3917,7 @@
             "why": "21511 characters of announcement text"
           },
           "materiality": 2,
-          "age_days": 2.4484323026388886
+          "age_days": 3.072575000578704
         }
       },
       {
@@ -3777,7 +3949,7 @@
             "why": "8366 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 2.451626747083333
+          "age_days": 3.0757694450231483
         }
       },
       {
@@ -3819,44 +3991,44 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 4,
-          "age_days": 5.0955272100462965
+          "age_days": 5.719669907986111
         }
       }
     ],
     "counts": {
       "upcoming": 0,
       "priority": 1,
-      "archive": 27
+      "archive": 29
     },
     "duplicates_collapsed": 2,
     "headline_only_promoted": 1,
     "primary_source_backed": 0,
     "archive_reasons": {
-      "no verified public company behind it": 26,
+      "no verified public company behind it": 28,
       "not market relevant": 1
     },
     "note": "Promotion requires a company that resolves to a listed ticker. Archived events are kept, with the reason they were archived."
   },
   "health": {
     "last_attempt": {
-      "at": "2026-12-09T14:00:09.371070+00:00",
-      "display": "Dec 09, 9:00 AM EST",
+      "at": "2026-12-10T04:58:56.897547+00:00",
+      "display": "Dec 09, 11:58 PM EST",
       "trigger": "github-actions",
       "ok": null,
       "error": "",
-      "age_hours": 0.0739390675
+      "age_hours": 0.07349538916666666
     },
     "last_success": {
-      "at": "2026-12-09T01:33:56.701907+00:00",
-      "display": "Dec 08, 8:33 PM EST",
+      "at": "2026-12-09T14:00:09.371070+00:00",
+      "display": "Dec 09, 9:00 AM EST",
       "trigger": "github-actions",
-      "age_hours": 12.510791612777778,
+      "age_hours": 15.053363855,
       "ingested": 0
     },
     "stale": true,
     "expected_hours": 6.0,
-    "overdue_hours": 6.5,
-    "stale_message": "No successful ingestion in 12.5h - 6.5h past the expected 6h schedule",
+    "overdue_hours": 9.1,
+    "stale_message": "No successful ingestion in 15.1h - 9.1h past the expected 6h schedule",
     "consecutive_failures": 0,
     "crashed_runs": 0,
     "sources": {
@@ -3868,10 +4040,10 @@
       "newest_ingested_display": "not recorded before this release"
     },
     "market_data": {
-      "attempted": "2026-12-09T14:03:38.611802+00:00",
-      "as_of": "2026-12-09T14:03:38.611802+00:00",
-      "as_of_display": "Dec 09, 9:03 AM EST",
-      "attempted_display": "Dec 09, 9:03 AM EST",
+      "attempted": "2026-12-10T05:02:25.023404+00:00",
+      "as_of": "2026-12-10T05:02:25.023404+00:00",
+      "as_of_display": "Dec 10, 12:02 AM EST",
+      "attempted_display": "Dec 10, 12:02 AM EST",
       "feed_healthy": true,
       "scanned": 2,
       "usable": 2,
@@ -3882,12 +4054,20 @@
     },
     "recent": [
       {
-        "started": "2026-12-09T14:00:09.371070+00:00",
-        "display": "Wed 9:00 AM EST",
+        "started": "2026-12-10T04:58:56.897547+00:00",
+        "display": "Wed 11:58 PM EST",
         "trigger": "github-actions",
         "ok": null,
         "error": "",
         "ingested": null
+      },
+      {
+        "started": "2026-12-09T14:00:09.371070+00:00",
+        "display": "Wed 9:00 AM EST",
+        "trigger": "github-actions",
+        "ok": true,
+        "error": "",
+        "ingested": 0
       },
       {
         "started": "2026-12-09T01:33:56.701907+00:00",
@@ -3932,14 +4112,6 @@
       {
         "started": "2026-12-06T22:15:43.503257+00:00",
         "display": "Sun 5:15 PM EST",
-        "trigger": "github-actions",
-        "ok": true,
-        "error": "",
-        "ingested": 0
-      },
-      {
-        "started": "2026-12-06T14:58:03.175674+00:00",
-        "display": "Sun 9:58 AM EST",
         "trigger": "github-actions",
         "ok": true,
         "error": "",
