@@ -1,5 +1,82 @@
 [
   {
+    "event_id": "cat_642ff535958a34",
+    "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
+    "source": "SEC Press Releases",
+    "published": "2026-12-11T14:00:00-05:00",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+    "category": "regulatory",
+    "body_chars": 0,
+    "has_body": false,
+    "findings": {
+      "event_type": "regulatory_action",
+      "summary": "The SEC proposed amendments to reduce reporting burdens and streamline rules for securities loans and short positions, per the headline only; no body text was retrieved.",
+      "companies": [],
+      "direction": "unclear",
+      "materiality": 2,
+      "is_market_relevant": true,
+      "affected_sectors": [
+        "financials",
+        "broker-dealers",
+        "asset management"
+      ]
+    }
+  },
+  {
+    "event_id": "cat_9c4c224a3a14c3",
+    "title": "SEC Seeks Candidates for Membership on the Investor Advisory Committee",
+    "source": "SEC Press Releases",
+    "published": "2026-12-11T12:39:07-05:00",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
+    "category": "regulatory",
+    "body_chars": 0,
+    "has_body": false,
+    "findings": {
+      "is_market_relevant": false,
+      "event_type": "other",
+      "summary": "The SEC announced it is seeking candidates for membership on its Investor Advisory Committee. No body text was retrieved, so no further details are available.",
+      "companies": [],
+      "direction": "unclear",
+      "materiality": 1
+    }
+  },
+  {
+    "event_id": "cat_945176581ec888",
+    "title": "SEC Appoints Steven D. Laughton to Second Term on PCAOB",
+    "source": "SEC Press Releases",
+    "published": "2026-12-11T11:18:00-05:00",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob",
+    "category": "regulatory",
+    "body_chars": 0,
+    "has_body": false,
+    "findings": {
+      "summary": "The SEC announced the appointment of Steven D. Laughton to a second term on the Public Company Accounting Oversight Board (PCAOB). Only the headline was retrieved; no body text was available.",
+      "companies": [],
+      "direction": "unclear",
+      "materiality": 1,
+      "event_type": "leadership_change",
+      "is_market_relevant": false
+    }
+  },
+  {
+    "event_id": "cat_7541aff91f9ba4",
+    "title": "SEC Publishes Staff Report on Capital-Raising Dynamics",
+    "source": "SEC Press Releases",
+    "published": "2026-12-11T10:20:46-05:00",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics",
+    "category": "regulatory",
+    "body_chars": 0,
+    "has_body": false,
+    "findings": {
+      "is_market_relevant": false,
+      "event_type": "other",
+      "summary": "The SEC published a staff report on capital-raising dynamics. Only the headline was retrieved; no body text describes its contents.",
+      "companies": [],
+      "direction": "unclear",
+      "materiality": 1
+    }
+  },
+  {
     "event_id": "cat_2dfd4f648525da",
     "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
     "source": "SEC Press Releases",
