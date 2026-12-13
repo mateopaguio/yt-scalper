@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T19:13:57.796470+00:00",
+  "generated_at": "2026-12-13T08:23:48.492454+00:00",
   "video_count": 0,
   "videos": [],
   "aggregate": {
@@ -943,7 +943,7 @@
       "180": 0
     },
     "price_feed_healthy": true,
-    "last_run": "2026-12-12T19:13:57.907175+00:00",
+    "last_run": "2026-12-13T08:23:48.591051+00:00",
     "warning": "",
     "note": "Statistical conclusions need a few hundred resolved signals. At the 7-day horizon there are 159."
   },
@@ -2822,19 +2822,19 @@
           "ticker": "ETH",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 42
+          "age_days": 43
         },
         {
           "ticker": "BTC",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 42
+          "age_days": 43
         },
         {
           "ticker": "HYPE",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 42
+          "age_days": 43
         }
       ],
       "failed": []
@@ -3008,7 +3008,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 1.0103713048726852
+          "age_days": 1.5588489721990741
         }
       },
       {
@@ -3039,7 +3039,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 1,
-          "age_days": 1.0665402863541666
+          "age_days": 1.6150179536805556
         }
       },
       {
@@ -3070,7 +3070,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 1,
-          "age_days": 1.1228713048726853
+          "age_days": 1.6713489721990742
         }
       },
       {
@@ -3101,7 +3101,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 1,
-          "age_days": 1.1626166752430556
+          "age_days": 1.7110943425694445
         }
       },
       {
@@ -3137,7 +3137,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 2.179121304872685
+          "age_days": 2.727598972199074
         }
       },
       {
@@ -3175,7 +3175,7 @@
             "why": "1017 characters of announcement text"
           },
           "materiality": 5,
-          "age_days": 3.0103713048726854
+          "age_days": 3.558848972199074
         }
       },
       {
@@ -3210,7 +3210,7 @@
             "why": "418 characters of announcement text"
           },
           "materiality": 3,
-          "age_days": 3.0103713048726854
+          "age_days": 3.558848972199074
         }
       },
       {
@@ -3253,7 +3253,7 @@
             "why": "11406 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 4.204746304872685
+          "age_days": 4.753223972199073
         }
       },
       {
@@ -3289,7 +3289,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 4.214156027094908
+          "age_days": 4.762633694421296
         }
       },
       {
@@ -3323,7 +3323,7 @@
             "why": "19692 characters of announcement text"
           },
           "materiality": 3,
-          "age_days": 4.264294915983797
+          "age_days": 4.812772583310185
         }
       },
       {
@@ -3357,7 +3357,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 4.295035656724537
+          "age_days": 4.843513324050925
         }
       },
       {
@@ -3405,7 +3405,7 @@
             "why": "4530 characters of announcement text"
           },
           "materiality": 2,
-          "age_days": 4.5937046382060185
+          "age_days": 5.142182305532407
         }
       },
       {
@@ -3443,7 +3443,7 @@
             }
           ],
           "materiality": 1,
-          "age_days": 4.971019453020833
+          "age_days": 5.519497120347222
         }
       },
       {
@@ -3474,7 +3474,7 @@
             "why": "1179 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 4.977975471539352
+          "age_days": 5.52645313886574
         }
       },
       {
@@ -3511,7 +3511,7 @@
             "why": "296 characters of announcement text"
           },
           "materiality": 2,
-          "age_days": 4.982836582650463
+          "age_days": 5.531314249976852
         }
       },
       {
@@ -3542,7 +3542,7 @@
             "why": "40061 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 4.990475471539352
+          "age_days": 5.5389531388657405
         }
       },
       {
@@ -3574,7 +3574,7 @@
             "why": "1436 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 5.000313434502315
+          "age_days": 5.548791101828703
         }
       },
       {
@@ -3611,7 +3611,7 @@
             "why": "62547 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 5.000961582650463
+          "age_days": 5.549439249976851
         }
       },
       {
@@ -3652,7 +3652,7 @@
             "why": "2384 characters of announcement text"
           },
           "materiality": 2,
-          "age_days": 5.003322693761574
+          "age_days": 5.551800361087962
         }
       },
       {
@@ -3689,7 +3689,7 @@
             "why": "5819 characters of announcement text"
           },
           "materiality": 2,
-          "age_days": 5.005012508576389
+          "age_days": 5.553490175902778
         }
       },
       {
@@ -3727,7 +3727,7 @@
             "why": "7749 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 5.031482415983796
+          "age_days": 5.579960083310185
         }
       },
       {
@@ -3765,7 +3765,7 @@
             "why": "1824 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 5.035058804872685
+          "age_days": 5.583536472199074
         }
       },
       {
@@ -3796,7 +3796,7 @@
             "why": "1897 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 5.0445611196875
+          "age_days": 5.593038787013889
         }
       },
       {
@@ -3830,7 +3830,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 1,
-          "age_days": 5.053426860428241
+          "age_days": 5.6019045277546295
         }
       },
       {
@@ -3867,7 +3867,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 3,
-          "age_days": 5.087454638206019
+          "age_days": 5.635932305532407
         }
       },
       {
@@ -3898,7 +3898,7 @@
             "why": "10654 characters of announcement text"
           },
           "materiality": 2,
-          "age_days": 5.157651397465278
+          "age_days": 5.706129064791666
         }
       },
       {
@@ -3929,7 +3929,7 @@
             "why": "334 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 5.243334267835649
+          "age_days": 5.791811935162037
         }
       },
       {
@@ -3967,7 +3967,7 @@
             "why": "8147 characters of announcement text"
           },
           "materiality": 3,
-          "age_days": 5.5937046382060185
+          "age_days": 6.142182305532407
         }
       },
       {
@@ -4015,7 +4015,7 @@
             "why": "5809 characters of announcement text"
           },
           "materiality": 2,
-          "age_days": 5.5937046382060185
+          "age_days": 6.142182305532407
         }
       },
       {
@@ -4050,7 +4050,7 @@
             "why": "1262 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 5.656262508576389
+          "age_days": 6.204740175902778
         }
       },
       {
@@ -4087,7 +4087,7 @@
             "why": "5803 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 5.659943064131944
+          "age_days": 6.208420731458333
         }
       },
       {
@@ -4123,7 +4123,7 @@
             "why": "21511 characters of announcement text"
           },
           "materiality": 2,
-          "age_days": 5.663947693761574
+          "age_days": 6.212425361087963
         }
       },
       {
@@ -4155,7 +4155,7 @@
             "why": "8366 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 5.667142138206018
+          "age_days": 6.215619805532407
         }
       }
     ],
@@ -4175,24 +4175,24 @@
   },
   "health": {
     "last_attempt": {
-      "at": "2026-12-12T19:10:35.776863+00:00",
-      "display": "Dec 12, 2:10 PM EST",
+      "at": "2026-12-13T08:20:20.640385+00:00",
+      "display": "Dec 13, 3:20 AM EST",
       "trigger": "github-actions",
       "ok": null,
       "error": "",
-      "age_hours": 0.07230691305555556
+      "age_hours": 0.07330882722222223
     },
     "last_success": {
-      "at": "2026-12-12T03:54:25.080516+00:00",
-      "display": "Dec 11, 10:54 PM EST",
+      "at": "2026-12-12T19:10:35.776863+00:00",
+      "display": "Dec 12, 2:10 PM EST",
       "trigger": "github-actions",
-      "age_hours": 15.341944787222223,
+      "age_hours": 13.235770916666667,
       "ingested": 0
     },
     "stale": true,
     "expected_hours": 6.0,
-    "overdue_hours": 9.3,
-    "stale_message": "No successful ingestion in 15.3h - 9.3h past the expected 6h schedule",
+    "overdue_hours": 7.2,
+    "stale_message": "No successful ingestion in 13.2h - 7.2h past the expected 6h schedule",
     "consecutive_failures": 0,
     "crashed_runs": 0,
     "sources": {
@@ -4204,10 +4204,10 @@
       "newest_ingested_display": "not recorded before this release"
     },
     "market_data": {
-      "attempted": "2026-12-12T19:13:57.907175+00:00",
-      "as_of": "2026-12-12T19:13:57.907175+00:00",
-      "as_of_display": "Dec 12, 2:13 PM EST",
-      "attempted_display": "Dec 12, 2:13 PM EST",
+      "attempted": "2026-12-13T08:23:48.591051+00:00",
+      "as_of": "2026-12-13T08:23:48.591051+00:00",
+      "as_of_display": "Dec 13, 3:23 AM EST",
+      "attempted_display": "Dec 13, 3:23 AM EST",
       "feed_healthy": true,
       "scanned": 2,
       "usable": 2,
@@ -4218,12 +4218,20 @@
     },
     "recent": [
       {
-        "started": "2026-12-12T19:10:35.776863+00:00",
-        "display": "Sat 2:10 PM EST",
+        "started": "2026-12-13T08:20:20.640385+00:00",
+        "display": "Sun 3:20 AM EST",
         "trigger": "github-actions",
         "ok": null,
         "error": "",
         "ingested": null
+      },
+      {
+        "started": "2026-12-12T19:10:35.776863+00:00",
+        "display": "Sat 2:10 PM EST",
+        "trigger": "github-actions",
+        "ok": true,
+        "error": "",
+        "ingested": 0
       },
       {
         "started": "2026-12-12T03:54:25.080516+00:00",
@@ -4268,14 +4276,6 @@
       {
         "started": "2026-12-09T01:33:56.701907+00:00",
         "display": "Tue 8:33 PM EST",
-        "trigger": "github-actions",
-        "ok": true,
-        "error": "",
-        "ingested": 0
-      },
-      {
-        "started": "2026-12-08T15:04:24.743458+00:00",
-        "display": "Tue 10:04 AM EST",
         "trigger": "github-actions",
         "ok": true,
         "error": "",
