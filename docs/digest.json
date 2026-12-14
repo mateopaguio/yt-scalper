@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T08:23:48.492454+00:00",
+  "generated_at": "2026-12-14T00:26:49.047216+00:00",
   "video_count": 0,
   "videos": [],
   "aggregate": {
@@ -743,160 +743,6 @@
         "materiality": 1
       },
       "_state": "seen"
-    },
-    {
-      "event_id": "cat_04cf535781794c",
-      "title": "Positive Airway Pressure Device Correction: BMC Medical and React Health Update Firmware for Luna G3 APAP Devices",
-      "source": "FDA MedWatch Safety Alerts",
-      "published": "2026-12-07T00:00:00-05:00",
-      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/positive-airway-pressure-device-correction-bmc-medical-and-react-health-update-firmware-luna-g3-apap",
-      "category": "regulatory",
-      "body_chars": 5809,
-      "has_body": true,
-      "findings": {
-        "affected_sectors": [
-          "medical devices",
-          "respiratory care",
-          "sleep apnea therapy"
-        ],
-        "companies": [
-          {
-            "company": "BMC Medical",
-            "ticker": "",
-            "role": "subject"
-          },
-          {
-            "company": "React Health",
-            "ticker": "",
-            "role": "partner"
-          }
-        ],
-        "direction": "likely_negative",
-        "event_type": "recall_safety",
-        "is_market_relevant": true,
-        "materiality": 2,
-        "scheduled_date": "",
-        "summary": "FDA posted a Class I-designated correction for about 20,160 Luna G3 APAP (model LG3600) devices by BMC Medical and React Health due to firmware containing a debug code that can cause devices to shut down under combined high pressure, respiratory rate, and peak flow. Up to 196 units cannot be confirmed as upgraded, and those require replacement; no serious injuries or deaths had been reported as of October 1, 2026."
-      },
-      "_state": "seen"
-    },
-    {
-      "event_id": "cat_f8d5e073386d48",
-      "title": "Balloon Pump Correction: Datascope/Getinge Updates Use Instructions for Cardiosave Hybrid and Cardiosave Rescue Intra-Aortic Balloon Pump",
-      "source": "FDA MedWatch Safety Alerts",
-      "published": "2026-12-07T00:00:00-05:00",
-      "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-updates-use-instructions-cardiosave-hybrid-and-cardiosave",
-      "category": "regulatory",
-      "body_chars": 8147,
-      "has_body": true,
-      "findings": {
-        "is_market_relevant": true,
-        "event_type": "recall_safety",
-        "summary": "FDA posted a Class I-type correction notice that Datascope/Getinge updated use instructions for certain Cardiosave Hybrid intra-aortic balloon pumps (D.03 software, distributed only outside the U.S.) due to a software issue that can cause Autofill Failure Alarms and interrupt or prevent therapy. Getinge is developing a software correction; no serious injuries or deaths had been reported as of October 14, 2026.",
-        "companies": [
-          {
-            "company": "Datascope/Getinge",
-            "ticker": "",
-            "role": "subject"
-          }
-        ],
-        "direction": "likely_negative",
-        "materiality": 3,
-        "scheduled_date": ""
-      },
-      "_state": "seen"
-    },
-    {
-      "event_id": "cat_4278c661bed5b6",
-      "title": "Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II | Draft Guidance for Industry",
-      "source": "FDA Biologics and Vaccines",
-      "published": "2026-12-06T22:29:55-05:00",
-      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-testing-blood-donations-human-t-lymphotropic-viruses-i-and-ii-draft-guidance",
-      "category": "regulatory",
-      "body_chars": 1262,
-      "has_body": true,
-      "findings": {
-        "is_market_relevant": false,
-        "event_type": "regulatory_action",
-        "summary": "FDA CBER issued a draft guidance (docket FDA-2018-D-3324) with revised recommendations for testing blood and blood component donations (excluding Source Plasma) for HTLV-I and II to reduce transfusion-transmitted HTLV risk. Comments are accepted on the draft.",
-        "companies": [],
-        "direction": "unclear",
-        "materiality": 1,
-        "affected_sectors": [
-          "blood collection",
-          "transfusion services"
-        ]
-      },
-      "_state": "seen"
-    },
-    {
-      "event_id": "cat_c7e0bfca142d01",
-      "title": "Withdrawn Guidances | Biologics",
-      "source": "FDA Biologics and Vaccines",
-      "published": "2026-12-06T22:24:37-05:00",
-      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/withdrawn-guidances-biologics",
-      "category": "regulatory",
-      "body_chars": 5803,
-      "has_body": true,
-      "findings": {
-        "event_type": "regulatory_action",
-        "summary": "FDA CBER posted a list of withdrawn biologics guidance documents, including COVID-19 convalescent plasma and vaccine EUA guidances, plus many older blood-donor and cell/gene therapy items. The list is administrative housekeeping with no named companies.",
-        "companies": [],
-        "direction": "unclear",
-        "materiality": 1,
-        "is_market_relevant": false,
-        "affected_sectors": [
-          "biotechnology",
-          "blood products",
-          "cell and gene therapy",
-          "vaccines"
-        ]
-      },
-      "_state": "seen"
-    },
-    {
-      "event_id": "cat_22e3de86fe6679",
-      "title": "Questions and Answers on FDA’s Regulatory Actions on Over-the-Counter Sunscreen",
-      "source": "FDA Drugs",
-      "published": "2026-12-06T22:18:51-05:00",
-      "url": "http://www.fda.gov/drugs/understanding-over-counter-medicines/questions-and-answers-fdas-regulatory-actions-over-counter-sunscreen",
-      "category": "regulatory",
-      "body_chars": 21511,
-      "has_body": true,
-      "findings": {
-        "is_market_relevant": true,
-        "event_type": "regulatory_action",
-        "summary": "FDA's Q&A page states that on September 10, 2026 it issued a final administrative order removing PABA and trolamine salicylate from the OTC sunscreen monograph (M020), finding risks outweigh benefits. FDA says it is not aware of any marketed U.S. sunscreen products containing these ingredients, and the remaining provisions of the 2021 proposed order (OTC000008) are still pending in future orders.",
-        "companies": [],
-        "direction": "unclear",
-        "materiality": 2,
-        "affected_sectors": [
-          "consumer health",
-          "over-the-counter drugs",
-          "sunscreen"
-        ]
-      },
-      "_state": "seen"
-    },
-    {
-      "event_id": "cat_ba016f5be1287d",
-      "title": "Model-Informed Drug Development Paired Meeting Program",
-      "source": "FDA Drugs",
-      "published": "2026-12-06T22:14:15-05:00",
-      "url": "http://www.fda.gov/drugs/development-resources/model-informed-drug-development-paired-meeting-program",
-      "category": "regulatory",
-      "body_chars": 8366,
-      "has_body": true,
-      "findings": {
-        "is_market_relevant": false,
-        "event_type": "regulatory_action",
-        "summary": "FDA announced a Model-Informed Drug Development (MIDD) Paired Meeting Program for fiscal years 2023-2027, accepting 1-2 meeting requests quarterly with submission deadlines through June 1, 2027, and noted the ICH M15 MIDD general principles guidance was made available in June 2026.",
-        "companies": [],
-        "direction": "unclear",
-        "materiality": 1,
-        "scheduled_date": "2026-12-01"
-      },
-      "_state": "seen"
     }
   ],
   "ledger": {},
@@ -943,7 +789,7 @@
       "180": 0
     },
     "price_feed_healthy": true,
-    "last_run": "2026-12-13T08:23:48.591051+00:00",
+    "last_run": "2026-12-14T00:26:49.163169+00:00",
     "warning": "",
     "note": "Statistical conclusions need a few hundred resolved signals. At the 7-day horizon there are 159."
   },
@@ -1692,166 +1538,12 @@
           "materiality": 1
         },
         "_state": "seen"
-      },
-      {
-        "event_id": "cat_04cf535781794c",
-        "title": "Positive Airway Pressure Device Correction: BMC Medical and React Health Update Firmware for Luna G3 APAP Devices",
-        "source": "FDA MedWatch Safety Alerts",
-        "published": "2026-12-07T00:00:00-05:00",
-        "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/positive-airway-pressure-device-correction-bmc-medical-and-react-health-update-firmware-luna-g3-apap",
-        "category": "regulatory",
-        "body_chars": 5809,
-        "has_body": true,
-        "findings": {
-          "affected_sectors": [
-            "medical devices",
-            "respiratory care",
-            "sleep apnea therapy"
-          ],
-          "companies": [
-            {
-              "company": "BMC Medical",
-              "ticker": "",
-              "role": "subject"
-            },
-            {
-              "company": "React Health",
-              "ticker": "",
-              "role": "partner"
-            }
-          ],
-          "direction": "likely_negative",
-          "event_type": "recall_safety",
-          "is_market_relevant": true,
-          "materiality": 2,
-          "scheduled_date": "",
-          "summary": "FDA posted a Class I-designated correction for about 20,160 Luna G3 APAP (model LG3600) devices by BMC Medical and React Health due to firmware containing a debug code that can cause devices to shut down under combined high pressure, respiratory rate, and peak flow. Up to 196 units cannot be confirmed as upgraded, and those require replacement; no serious injuries or deaths had been reported as of October 1, 2026."
-        },
-        "_state": "seen"
-      },
-      {
-        "event_id": "cat_f8d5e073386d48",
-        "title": "Balloon Pump Correction: Datascope/Getinge Updates Use Instructions for Cardiosave Hybrid and Cardiosave Rescue Intra-Aortic Balloon Pump",
-        "source": "FDA MedWatch Safety Alerts",
-        "published": "2026-12-07T00:00:00-05:00",
-        "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-updates-use-instructions-cardiosave-hybrid-and-cardiosave",
-        "category": "regulatory",
-        "body_chars": 8147,
-        "has_body": true,
-        "findings": {
-          "is_market_relevant": true,
-          "event_type": "recall_safety",
-          "summary": "FDA posted a Class I-type correction notice that Datascope/Getinge updated use instructions for certain Cardiosave Hybrid intra-aortic balloon pumps (D.03 software, distributed only outside the U.S.) due to a software issue that can cause Autofill Failure Alarms and interrupt or prevent therapy. Getinge is developing a software correction; no serious injuries or deaths had been reported as of October 14, 2026.",
-          "companies": [
-            {
-              "company": "Datascope/Getinge",
-              "ticker": "",
-              "role": "subject"
-            }
-          ],
-          "direction": "likely_negative",
-          "materiality": 3,
-          "scheduled_date": ""
-        },
-        "_state": "seen"
-      },
-      {
-        "event_id": "cat_4278c661bed5b6",
-        "title": "Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II | Draft Guidance for Industry",
-        "source": "FDA Biologics and Vaccines",
-        "published": "2026-12-06T22:29:55-05:00",
-        "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-testing-blood-donations-human-t-lymphotropic-viruses-i-and-ii-draft-guidance",
-        "category": "regulatory",
-        "body_chars": 1262,
-        "has_body": true,
-        "findings": {
-          "is_market_relevant": false,
-          "event_type": "regulatory_action",
-          "summary": "FDA CBER issued a draft guidance (docket FDA-2018-D-3324) with revised recommendations for testing blood and blood component donations (excluding Source Plasma) for HTLV-I and II to reduce transfusion-transmitted HTLV risk. Comments are accepted on the draft.",
-          "companies": [],
-          "direction": "unclear",
-          "materiality": 1,
-          "affected_sectors": [
-            "blood collection",
-            "transfusion services"
-          ]
-        },
-        "_state": "seen"
-      },
-      {
-        "event_id": "cat_c7e0bfca142d01",
-        "title": "Withdrawn Guidances | Biologics",
-        "source": "FDA Biologics and Vaccines",
-        "published": "2026-12-06T22:24:37-05:00",
-        "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/withdrawn-guidances-biologics",
-        "category": "regulatory",
-        "body_chars": 5803,
-        "has_body": true,
-        "findings": {
-          "event_type": "regulatory_action",
-          "summary": "FDA CBER posted a list of withdrawn biologics guidance documents, including COVID-19 convalescent plasma and vaccine EUA guidances, plus many older blood-donor and cell/gene therapy items. The list is administrative housekeeping with no named companies.",
-          "companies": [],
-          "direction": "unclear",
-          "materiality": 1,
-          "is_market_relevant": false,
-          "affected_sectors": [
-            "biotechnology",
-            "blood products",
-            "cell and gene therapy",
-            "vaccines"
-          ]
-        },
-        "_state": "seen"
-      },
-      {
-        "event_id": "cat_22e3de86fe6679",
-        "title": "Questions and Answers on FDA’s Regulatory Actions on Over-the-Counter Sunscreen",
-        "source": "FDA Drugs",
-        "published": "2026-12-06T22:18:51-05:00",
-        "url": "http://www.fda.gov/drugs/understanding-over-counter-medicines/questions-and-answers-fdas-regulatory-actions-over-counter-sunscreen",
-        "category": "regulatory",
-        "body_chars": 21511,
-        "has_body": true,
-        "findings": {
-          "is_market_relevant": true,
-          "event_type": "regulatory_action",
-          "summary": "FDA's Q&A page states that on September 10, 2026 it issued a final administrative order removing PABA and trolamine salicylate from the OTC sunscreen monograph (M020), finding risks outweigh benefits. FDA says it is not aware of any marketed U.S. sunscreen products containing these ingredients, and the remaining provisions of the 2021 proposed order (OTC000008) are still pending in future orders.",
-          "companies": [],
-          "direction": "unclear",
-          "materiality": 2,
-          "affected_sectors": [
-            "consumer health",
-            "over-the-counter drugs",
-            "sunscreen"
-          ]
-        },
-        "_state": "seen"
-      },
-      {
-        "event_id": "cat_ba016f5be1287d",
-        "title": "Model-Informed Drug Development Paired Meeting Program",
-        "source": "FDA Drugs",
-        "published": "2026-12-06T22:14:15-05:00",
-        "url": "http://www.fda.gov/drugs/development-resources/model-informed-drug-development-paired-meeting-program",
-        "category": "regulatory",
-        "body_chars": 8366,
-        "has_body": true,
-        "findings": {
-          "is_market_relevant": false,
-          "event_type": "regulatory_action",
-          "summary": "FDA announced a Model-Informed Drug Development (MIDD) Paired Meeting Program for fiscal years 2023-2027, accepting 1-2 meeting requests quarterly with submission deadlines through June 1, 2027, and noted the ICH M15 MIDD general principles guidance was made available in June 2026.",
-          "companies": [],
-          "direction": "unclear",
-          "materiality": 1,
-          "scheduled_date": "2026-12-01"
-        },
-        "_state": "seen"
       }
     ],
     "counts": {
       "new": 0,
       "updated": 0,
-      "unchanged": 35
+      "unchanged": 29
     },
     "known_events": 204,
     "note": "Freshness is measured against our own record, not against a publication date. An event is new because we have never stored it, not because it was published recently."
@@ -2559,7 +2251,7 @@
           "ticker": "META",
           "state": "resolved",
           "why": "",
-          "age_days": 47,
+          "age_days": 48,
           "return_pct": -1.64,
           "relative": {
             "qqq_pct": 1.271,
@@ -2573,7 +2265,7 @@
           "ticker": "NVDA",
           "state": "resolved",
           "why": "",
-          "age_days": 47,
+          "age_days": 48,
           "return_pct": 0.9,
           "relative": {
             "qqq_pct": 1.271,
@@ -2587,7 +2279,7 @@
           "ticker": "TSLA",
           "state": "resolved",
           "why": "",
-          "age_days": 47,
+          "age_days": 48,
           "return_pct": 4.04,
           "relative": {
             "qqq_pct": 1.271,
@@ -2601,7 +2293,7 @@
           "ticker": "CRWV",
           "state": "resolved",
           "why": "",
-          "age_days": 47,
+          "age_days": 48,
           "return_pct": 7.94,
           "relative": {
             "qqq_pct": 1.271,
@@ -2615,7 +2307,7 @@
           "ticker": "AAPL",
           "state": "resolved",
           "why": "",
-          "age_days": 47,
+          "age_days": 48,
           "return_pct": 0.93,
           "relative": {
             "qqq_pct": 1.271,
@@ -2629,7 +2321,7 @@
           "ticker": "LRCX",
           "state": "resolved",
           "why": "",
-          "age_days": 47,
+          "age_days": 48,
           "return_pct": 1.41,
           "relative": {
             "qqq_pct": 1.271,
@@ -2643,7 +2335,7 @@
           "ticker": "NFLX",
           "state": "resolved",
           "why": "",
-          "age_days": 47,
+          "age_days": 48,
           "return_pct": -2.16,
           "relative": {
             "qqq_pct": 1.271,
@@ -2657,7 +2349,7 @@
           "ticker": "MSFT",
           "state": "resolved",
           "why": "",
-          "age_days": 47,
+          "age_days": 48,
           "return_pct": -0.24,
           "relative": {
             "qqq_pct": 1.271,
@@ -2671,7 +2363,7 @@
           "ticker": "IBM",
           "state": "resolved",
           "why": "",
-          "age_days": 47,
+          "age_days": 48,
           "return_pct": -1.26,
           "relative": {
             "qqq_pct": 1.271,
@@ -2685,7 +2377,7 @@
           "ticker": "NBIS",
           "state": "resolved",
           "why": "",
-          "age_days": 47,
+          "age_days": 48,
           "return_pct": 11.22,
           "relative": {
             "qqq_pct": 1.271,
@@ -2699,7 +2391,7 @@
           "ticker": "AMD",
           "state": "resolved",
           "why": "",
-          "age_days": 47,
+          "age_days": 48,
           "return_pct": 5.45,
           "relative": {
             "qqq_pct": 1.271,
@@ -2713,7 +2405,7 @@
           "ticker": "GOOGL",
           "state": "resolved",
           "why": "",
-          "age_days": 47,
+          "age_days": 48,
           "return_pct": 1.19,
           "relative": {
             "qqq_pct": 1.271,
@@ -2729,74 +2421,74 @@
         {
           "ticker": "SOFI",
           "state": "stale",
-          "why": "never measured, 47d old",
-          "age_days": 47
+          "why": "never measured, 48d old",
+          "age_days": 48
         },
         {
           "ticker": "RDDT",
           "state": "stale",
-          "why": "never measured, 47d old",
-          "age_days": 47
+          "why": "never measured, 48d old",
+          "age_days": 48
         },
         {
           "ticker": "NOW",
           "state": "stale",
-          "why": "never measured, 47d old",
-          "age_days": 47
+          "why": "never measured, 48d old",
+          "age_days": 48
         },
         {
           "ticker": "SNDK",
           "state": "stale",
-          "why": "never measured, 47d old",
-          "age_days": 47
+          "why": "never measured, 48d old",
+          "age_days": 48
         },
         {
           "ticker": "SMH",
           "state": "stale",
-          "why": "never measured, 47d old",
-          "age_days": 47
+          "why": "never measured, 48d old",
+          "age_days": 48
         },
         {
           "ticker": "QS",
           "state": "stale",
-          "why": "never measured, 47d old",
-          "age_days": 47
+          "why": "never measured, 48d old",
+          "age_days": 48
         },
         {
           "ticker": "CRWD",
           "state": "stale",
-          "why": "never measured, 47d old",
-          "age_days": 47
+          "why": "never measured, 48d old",
+          "age_days": 48
         },
         {
           "ticker": "CPAY",
           "state": "stale",
-          "why": "never measured, 47d old",
-          "age_days": 47
+          "why": "never measured, 48d old",
+          "age_days": 48
         },
         {
           "ticker": "MRNA",
           "state": "stale",
-          "why": "never measured, 47d old",
-          "age_days": 47
+          "why": "never measured, 48d old",
+          "age_days": 48
         },
         {
           "ticker": "DECK",
           "state": "stale",
-          "why": "never measured, 47d old",
-          "age_days": 47
+          "why": "never measured, 48d old",
+          "age_days": 48
         },
         {
           "ticker": "NEM",
           "state": "stale",
-          "why": "never measured, 47d old",
-          "age_days": 47
+          "why": "never measured, 48d old",
+          "age_days": 48
         },
         {
           "ticker": "OMC",
           "state": "stale",
-          "why": "never measured, 47d old",
-          "age_days": 47
+          "why": "never measured, 48d old",
+          "age_days": 48
         }
       ],
       "unpriceable": [
@@ -2804,19 +2496,19 @@
           "ticker": "ETH",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 47
+          "age_days": 48
         },
         {
           "ticker": "BTC",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 47
+          "age_days": 48
         },
         {
           "ticker": "HYPE",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 47
+          "age_days": 48
         },
         {
           "ticker": "ETH",
@@ -3008,7 +2700,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 1.5588489721990741
+          "age_days": 2.227611369710648
         }
       },
       {
@@ -3039,7 +2731,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 1,
-          "age_days": 1.6150179536805556
+          "age_days": 2.2837803511921297
         }
       },
       {
@@ -3070,7 +2762,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 1,
-          "age_days": 1.6713489721990742
+          "age_days": 2.340111369710648
         }
       },
       {
@@ -3101,7 +2793,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 1,
-          "age_days": 1.7110943425694445
+          "age_days": 2.3798567400810184
         }
       },
       {
@@ -3137,7 +2829,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 2.727598972199074
+          "age_days": 3.3963613697106485
         }
       },
       {
@@ -3175,7 +2867,7 @@
             "why": "1017 characters of announcement text"
           },
           "materiality": 5,
-          "age_days": 3.558848972199074
+          "age_days": 4.227611369710648
         }
       },
       {
@@ -3210,7 +2902,7 @@
             "why": "418 characters of announcement text"
           },
           "materiality": 3,
-          "age_days": 3.558848972199074
+          "age_days": 4.227611369710648
         }
       },
       {
@@ -3253,7 +2945,7 @@
             "why": "11406 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 4.753223972199073
+          "age_days": 5.421986369710648
         }
       },
       {
@@ -3289,7 +2981,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 4.762633694421296
+          "age_days": 5.4313960919328705
         }
       },
       {
@@ -3323,7 +3015,7 @@
             "why": "19692 characters of announcement text"
           },
           "materiality": 3,
-          "age_days": 4.812772583310185
+          "age_days": 5.48153498082176
         }
       },
       {
@@ -3357,7 +3049,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 4.843513324050925
+          "age_days": 5.5122757215625
         }
       },
       {
@@ -3405,7 +3097,7 @@
             "why": "4530 characters of announcement text"
           },
           "materiality": 2,
-          "age_days": 5.142182305532407
+          "age_days": 5.810944703043981
         }
       },
       {
@@ -3443,7 +3135,7 @@
             }
           ],
           "materiality": 1,
-          "age_days": 5.519497120347222
+          "age_days": 6.188259517858796
         }
       },
       {
@@ -3474,7 +3166,7 @@
             "why": "1179 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 5.52645313886574
+          "age_days": 6.195215536377315
         }
       },
       {
@@ -3511,7 +3203,7 @@
             "why": "296 characters of announcement text"
           },
           "materiality": 2,
-          "age_days": 5.531314249976852
+          "age_days": 6.200076647488427
         }
       },
       {
@@ -3542,7 +3234,7 @@
             "why": "40061 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 5.5389531388657405
+          "age_days": 6.207715536377315
         }
       },
       {
@@ -3574,7 +3266,7 @@
             "why": "1436 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 5.548791101828703
+          "age_days": 6.217553499340278
         }
       },
       {
@@ -3611,7 +3303,7 @@
             "why": "62547 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 5.549439249976851
+          "age_days": 6.218201647488426
         }
       },
       {
@@ -3652,7 +3344,7 @@
             "why": "2384 characters of announcement text"
           },
           "materiality": 2,
-          "age_days": 5.551800361087962
+          "age_days": 6.220562758599537
         }
       },
       {
@@ -3689,7 +3381,7 @@
             "why": "5819 characters of announcement text"
           },
           "materiality": 2,
-          "age_days": 5.553490175902778
+          "age_days": 6.222252573414353
         }
       },
       {
@@ -3727,7 +3419,7 @@
             "why": "7749 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 5.579960083310185
+          "age_days": 6.248722480821759
         }
       },
       {
@@ -3765,7 +3457,7 @@
             "why": "1824 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 5.583536472199074
+          "age_days": 6.252298869710648
         }
       },
       {
@@ -3796,7 +3488,7 @@
             "why": "1897 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 5.593038787013889
+          "age_days": 6.2618011845254635
         }
       },
       {
@@ -3830,7 +3522,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 1,
-          "age_days": 5.6019045277546295
+          "age_days": 6.270666925266204
         }
       },
       {
@@ -3867,7 +3559,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 3,
-          "age_days": 5.635932305532407
+          "age_days": 6.304694703043982
         }
       },
       {
@@ -3898,7 +3590,7 @@
             "why": "10654 characters of announcement text"
           },
           "materiality": 2,
-          "age_days": 5.706129064791666
+          "age_days": 6.374891462303241
         }
       },
       {
@@ -3929,270 +3621,44 @@
             "why": "334 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 5.791811935162037
-        }
-      },
-      {
-        "event_id": "cat_f8d5e073386d48",
-        "title": "Balloon Pump Correction: Datascope/Getinge Updates Use Instructions for Cardiosave Hybrid and Cardiosave Rescue Intra-Aortic Balloon Pump",
-        "source": "FDA MedWatch Safety Alerts",
-        "published": "2026-12-07T00:00:00-05:00",
-        "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-updates-use-instructions-cardiosave-hybrid-and-cardiosave",
-        "category": "regulatory",
-        "body_chars": 8147,
-        "has_body": true,
-        "findings": {
-          "is_market_relevant": true,
-          "event_type": "recall_safety",
-          "summary": "FDA posted a Class I-type correction notice that Datascope/Getinge updated use instructions for certain Cardiosave Hybrid intra-aortic balloon pumps (D.03 software, distributed only outside the U.S.) due to a software issue that can cause Autofill Failure Alarms and interrupt or prevent therapy. Getinge is developing a software correction; no serious injuries or deaths had been reported as of October 14, 2026.",
-          "companies": [
-            {
-              "company": "Datascope/Getinge",
-              "ticker": "",
-              "role": "subject"
-            }
-          ],
-          "direction": "likely_negative",
-          "materiality": 3,
-          "scheduled_date": ""
-        },
-        "_state": "seen",
-        "_radar": {
-          "bucket": "archive",
-          "reason": "no verified public company behind it",
-          "verified": [],
-          "evidence": {
-            "primary": true,
-            "grade": "body read",
-            "why": "8147 characters of announcement text"
-          },
-          "materiality": 3,
-          "age_days": 6.142182305532407
-        }
-      },
-      {
-        "event_id": "cat_04cf535781794c",
-        "title": "Positive Airway Pressure Device Correction: BMC Medical and React Health Update Firmware for Luna G3 APAP Devices",
-        "source": "FDA MedWatch Safety Alerts",
-        "published": "2026-12-07T00:00:00-05:00",
-        "url": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/positive-airway-pressure-device-correction-bmc-medical-and-react-health-update-firmware-luna-g3-apap",
-        "category": "regulatory",
-        "body_chars": 5809,
-        "has_body": true,
-        "findings": {
-          "affected_sectors": [
-            "medical devices",
-            "respiratory care",
-            "sleep apnea therapy"
-          ],
-          "companies": [
-            {
-              "company": "BMC Medical",
-              "ticker": "",
-              "role": "subject"
-            },
-            {
-              "company": "React Health",
-              "ticker": "",
-              "role": "partner"
-            }
-          ],
-          "direction": "likely_negative",
-          "event_type": "recall_safety",
-          "is_market_relevant": true,
-          "materiality": 2,
-          "scheduled_date": "",
-          "summary": "FDA posted a Class I-designated correction for about 20,160 Luna G3 APAP (model LG3600) devices by BMC Medical and React Health due to firmware containing a debug code that can cause devices to shut down under combined high pressure, respiratory rate, and peak flow. Up to 196 units cannot be confirmed as upgraded, and those require replacement; no serious injuries or deaths had been reported as of October 1, 2026."
-        },
-        "_state": "seen",
-        "_radar": {
-          "bucket": "archive",
-          "reason": "no verified public company behind it",
-          "verified": [],
-          "evidence": {
-            "primary": true,
-            "grade": "body read",
-            "why": "5809 characters of announcement text"
-          },
-          "materiality": 2,
-          "age_days": 6.142182305532407
-        }
-      },
-      {
-        "event_id": "cat_4278c661bed5b6",
-        "title": "Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II | Draft Guidance for Industry",
-        "source": "FDA Biologics and Vaccines",
-        "published": "2026-12-06T22:29:55-05:00",
-        "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-testing-blood-donations-human-t-lymphotropic-viruses-i-and-ii-draft-guidance",
-        "category": "regulatory",
-        "body_chars": 1262,
-        "has_body": true,
-        "findings": {
-          "is_market_relevant": false,
-          "event_type": "regulatory_action",
-          "summary": "FDA CBER issued a draft guidance (docket FDA-2018-D-3324) with revised recommendations for testing blood and blood component donations (excluding Source Plasma) for HTLV-I and II to reduce transfusion-transmitted HTLV risk. Comments are accepted on the draft.",
-          "companies": [],
-          "direction": "unclear",
-          "materiality": 1,
-          "affected_sectors": [
-            "blood collection",
-            "transfusion services"
-          ]
-        },
-        "_state": "seen",
-        "_radar": {
-          "bucket": "archive",
-          "reason": "no verified public company behind it",
-          "verified": [],
-          "evidence": {
-            "primary": true,
-            "grade": "body read",
-            "why": "1262 characters of announcement text"
-          },
-          "materiality": 1,
-          "age_days": 6.204740175902778
-        }
-      },
-      {
-        "event_id": "cat_c7e0bfca142d01",
-        "title": "Withdrawn Guidances | Biologics",
-        "source": "FDA Biologics and Vaccines",
-        "published": "2026-12-06T22:24:37-05:00",
-        "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/withdrawn-guidances-biologics",
-        "category": "regulatory",
-        "body_chars": 5803,
-        "has_body": true,
-        "findings": {
-          "event_type": "regulatory_action",
-          "summary": "FDA CBER posted a list of withdrawn biologics guidance documents, including COVID-19 convalescent plasma and vaccine EUA guidances, plus many older blood-donor and cell/gene therapy items. The list is administrative housekeeping with no named companies.",
-          "companies": [],
-          "direction": "unclear",
-          "materiality": 1,
-          "is_market_relevant": false,
-          "affected_sectors": [
-            "biotechnology",
-            "blood products",
-            "cell and gene therapy",
-            "vaccines"
-          ]
-        },
-        "_state": "seen",
-        "_radar": {
-          "bucket": "archive",
-          "reason": "no verified public company behind it",
-          "verified": [],
-          "evidence": {
-            "primary": true,
-            "grade": "body read",
-            "why": "5803 characters of announcement text"
-          },
-          "materiality": 1,
-          "age_days": 6.208420731458333
-        }
-      },
-      {
-        "event_id": "cat_22e3de86fe6679",
-        "title": "Questions and Answers on FDA’s Regulatory Actions on Over-the-Counter Sunscreen",
-        "source": "FDA Drugs",
-        "published": "2026-12-06T22:18:51-05:00",
-        "url": "http://www.fda.gov/drugs/understanding-over-counter-medicines/questions-and-answers-fdas-regulatory-actions-over-counter-sunscreen",
-        "category": "regulatory",
-        "body_chars": 21511,
-        "has_body": true,
-        "findings": {
-          "is_market_relevant": true,
-          "event_type": "regulatory_action",
-          "summary": "FDA's Q&A page states that on September 10, 2026 it issued a final administrative order removing PABA and trolamine salicylate from the OTC sunscreen monograph (M020), finding risks outweigh benefits. FDA says it is not aware of any marketed U.S. sunscreen products containing these ingredients, and the remaining provisions of the 2021 proposed order (OTC000008) are still pending in future orders.",
-          "companies": [],
-          "direction": "unclear",
-          "materiality": 2,
-          "affected_sectors": [
-            "consumer health",
-            "over-the-counter drugs",
-            "sunscreen"
-          ]
-        },
-        "_state": "seen",
-        "_radar": {
-          "bucket": "archive",
-          "reason": "no verified public company behind it",
-          "verified": [],
-          "evidence": {
-            "primary": true,
-            "grade": "body read",
-            "why": "21511 characters of announcement text"
-          },
-          "materiality": 2,
-          "age_days": 6.212425361087963
-        }
-      },
-      {
-        "event_id": "cat_ba016f5be1287d",
-        "title": "Model-Informed Drug Development Paired Meeting Program",
-        "source": "FDA Drugs",
-        "published": "2026-12-06T22:14:15-05:00",
-        "url": "http://www.fda.gov/drugs/development-resources/model-informed-drug-development-paired-meeting-program",
-        "category": "regulatory",
-        "body_chars": 8366,
-        "has_body": true,
-        "findings": {
-          "is_market_relevant": false,
-          "event_type": "regulatory_action",
-          "summary": "FDA announced a Model-Informed Drug Development (MIDD) Paired Meeting Program for fiscal years 2023-2027, accepting 1-2 meeting requests quarterly with submission deadlines through June 1, 2027, and noted the ICH M15 MIDD general principles guidance was made available in June 2026.",
-          "companies": [],
-          "direction": "unclear",
-          "materiality": 1,
-          "scheduled_date": "2026-12-01"
-        },
-        "_state": "seen",
-        "_radar": {
-          "bucket": "archive",
-          "reason": "no verified public company behind it",
-          "verified": [],
-          "evidence": {
-            "primary": true,
-            "grade": "body read",
-            "why": "8366 characters of announcement text"
-          },
-          "materiality": 1,
-          "age_days": 6.215619805532407
+          "age_days": 6.460574332673612
         }
       }
     ],
     "counts": {
       "upcoming": 0,
       "priority": 0,
-      "archive": 33
+      "archive": 27
     },
     "duplicates_collapsed": 2,
     "headline_only_promoted": 0,
     "primary_source_backed": 0,
     "archive_reasons": {
-      "no verified public company behind it": 32,
+      "no verified public company behind it": 26,
       "not market relevant": 1
     },
     "note": "Promotion requires a company that resolves to a listed ticker. Archived events are kept, with the reason they were archived."
   },
   "health": {
     "last_attempt": {
-      "at": "2026-12-13T08:20:20.640385+00:00",
-      "display": "Dec 13, 3:20 AM EST",
+      "at": "2026-12-14T00:23:25.135300+00:00",
+      "display": "Dec 13, 7:23 PM EST",
       "trigger": "github-actions",
       "ok": null,
       "error": "",
-      "age_hours": 0.07330882722222223
+      "age_hours": 0.07235778027777777
     },
     "last_success": {
-      "at": "2026-12-12T19:10:35.776863+00:00",
-      "display": "Dec 12, 2:10 PM EST",
+      "at": "2026-12-13T08:20:20.640385+00:00",
+      "display": "Dec 13, 3:20 AM EST",
       "trigger": "github-actions",
-      "age_hours": 13.235770916666667,
+      "age_hours": 16.12360636777778,
       "ingested": 0
     },
     "stale": true,
     "expected_hours": 6.0,
-    "overdue_hours": 7.2,
-    "stale_message": "No successful ingestion in 13.2h - 7.2h past the expected 6h schedule",
+    "overdue_hours": 10.1,
+    "stale_message": "No successful ingestion in 16.1h - 10.1h past the expected 6h schedule",
     "consecutive_failures": 0,
     "crashed_runs": 0,
     "sources": {
@@ -4204,10 +3670,10 @@
       "newest_ingested_display": "not recorded before this release"
     },
     "market_data": {
-      "attempted": "2026-12-13T08:23:48.591051+00:00",
-      "as_of": "2026-12-13T08:23:48.591051+00:00",
-      "as_of_display": "Dec 13, 3:23 AM EST",
-      "attempted_display": "Dec 13, 3:23 AM EST",
+      "attempted": "2026-12-14T00:26:49.163169+00:00",
+      "as_of": "2026-12-14T00:26:49.163169+00:00",
+      "as_of_display": "Dec 13, 7:26 PM EST",
+      "attempted_display": "Dec 13, 7:26 PM EST",
       "feed_healthy": true,
       "scanned": 2,
       "usable": 2,
@@ -4218,12 +3684,20 @@
     },
     "recent": [
       {
-        "started": "2026-12-13T08:20:20.640385+00:00",
-        "display": "Sun 3:20 AM EST",
+        "started": "2026-12-14T00:23:25.135300+00:00",
+        "display": "Sun 7:23 PM EST",
         "trigger": "github-actions",
         "ok": null,
         "error": "",
         "ingested": null
+      },
+      {
+        "started": "2026-12-13T08:20:20.640385+00:00",
+        "display": "Sun 3:20 AM EST",
+        "trigger": "github-actions",
+        "ok": true,
+        "error": "",
+        "ingested": 0
       },
       {
         "started": "2026-12-12T19:10:35.776863+00:00",
@@ -4268,14 +3742,6 @@
       {
         "started": "2026-12-09T14:00:09.371070+00:00",
         "display": "Wed 9:00 AM EST",
-        "trigger": "github-actions",
-        "ok": true,
-        "error": "",
-        "ingested": 0
-      },
-      {
-        "started": "2026-12-09T01:33:56.701907+00:00",
-        "display": "Tue 8:33 PM EST",
         "trigger": "github-actions",
         "ok": true,
         "error": "",
