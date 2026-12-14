@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T00:26:49.047216+00:00",
+  "generated_at": "2026-12-14T15:10:03.523378+00:00",
   "video_count": 0,
   "videos": [],
   "aggregate": {
@@ -377,372 +377,6 @@
         ]
       },
       "_state": "seen"
-    },
-    {
-      "event_id": "cat_4a551872e78305",
-      "title": "ProQuad",
-      "source": "FDA Biologics and Vaccines",
-      "published": "2026-12-07T14:56:40-05:00",
-      "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/proquad",
-      "category": "regulatory",
-      "body_chars": 1239,
-      "has_body": true,
-      "findings": {
-        "is_market_relevant": false,
-        "event_type": "regulatory_action",
-        "summary": "FDA's ProQuad (Merck Sharpe & Dohme) product page was updated, listing a December 4, 2026 approval letter and a correction replacing an erroneous product name in an earlier letter. The indication is unchanged: active immunization against measles, mumps, rubella and varicella in children 12 months to 12 years.",
-        "companies": [
-          {
-            "company": "Merck Sharpe & Dohme LLC",
-            "ticker": "MRK",
-            "role": "subject"
-          }
-        ],
-        "direction": "unclear",
-        "materiality": 1
-      },
-      "_state": "seen"
-    },
-    {
-      "event_id": "cat_936a9720d9ce82",
-      "title": "Drug Safety Communications",
-      "source": "FDA Drugs",
-      "published": "2026-12-07T14:46:39-05:00",
-      "url": "http://www.fda.gov/drugs/drug-safety-and-availability/drug-safety-communications",
-      "category": "regulatory",
-      "body_chars": 1179,
-      "has_body": true,
-      "findings": {
-        "event_type": "other",
-        "summary": "FDA's Drug Safety Communications index page was published, with general background on how the agency monitors drug safety and issues alerts. It does not name a specific drug, safety issue, or company.",
-        "companies": [],
-        "direction": "unclear",
-        "materiality": 1,
-        "is_market_relevant": false
-      },
-      "_state": "seen"
-    },
-    {
-      "event_id": "cat_87031ec0aec16a",
-      "title": "Measles, Mumps, and Rubella Virus Vaccine Live",
-      "source": "FDA Biologics and Vaccines",
-      "published": "2026-12-07T14:39:39-05:00",
-      "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/measles-mumps-and-rubella-virus-vaccine-live",
-      "category": "regulatory",
-      "body_chars": 296,
-      "has_body": true,
-      "findings": {
-        "is_market_relevant": true,
-        "event_type": "regulatory_action",
-        "summary": "FDA Biologics and Vaccines page lists STN BL 101069 for M-M-R II (Measles, Mumps, and Rubella Virus Vaccine Live), manufactured by Merck Sharp & Dohme LLC, indicated for active immunization against measles, mumps, and rubella in individuals 12 months and older. The announcement does not state a new approval or action date.",
-        "companies": [
-          {
-            "company": "Merck Sharp & Dohme LLC",
-            "ticker": "",
-            "role": "subject"
-          }
-        ],
-        "direction": "unclear",
-        "materiality": 2
-      },
-      "_state": "seen"
-    },
-    {
-      "event_id": "cat_8637724b580a39",
-      "title": "CBER-Regulated Products with Supporting Documents",
-      "source": "FDA Biologics and Vaccines",
-      "published": "2026-12-07T14:28:39-05:00",
-      "url": "http://www.fda.gov/vaccines-blood-biologics/cber-regulated-products-supporting-documents",
-      "category": "regulatory",
-      "body_chars": 40061,
-      "has_body": true,
-      "findings": {
-        "event_type": "other",
-        "summary": "FDA CBER updated its index page listing CBER-regulated biological products with supporting documentation (original approvals, new indications, and current package inserts), arranged alphabetically by product name. The list is a reference index and does not itself announce a new approval, safety action, or policy change.",
-        "companies": [],
-        "direction": "unclear",
-        "materiality": 1,
-        "is_market_relevant": false
-      },
-      "_state": "seen"
-    },
-    {
-      "event_id": "cat_30300248f840a2",
-      "title": "Formal Meetings under PDUFA VII and Best Practices for Communication",
-      "source": "FDA Drugs",
-      "published": "2026-12-07T14:14:29-05:00",
-      "url": "http://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/formal-meetings-under-pdufa-vii-and-best-practices-communication",
-      "category": "regulatory",
-      "body_chars": 1436,
-      "has_body": true,
-      "findings": {
-        "is_market_relevant": false,
-        "event_type": "other",
-        "summary": "FDA CDER SBIA announced a webinar on formal meetings under PDUFA VII and best practices for communicating with sponsors, intended for regulatory professionals. It covers the updated final guidance on formal meetings between FDA and sponsors of PDUFA products.",
-        "companies": [],
-        "direction": "unclear",
-        "materiality": 1,
-        "scheduled_date": ""
-      },
-      "_state": "seen"
-    },
-    {
-      "event_id": "cat_228551f81a5983",
-      "title": "CDER Small Business and Industry Assistance (SBIA) Learn",
-      "source": "FDA Drugs",
-      "published": "2026-12-07T14:13:33-05:00",
-      "url": "http://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/cder-small-business-and-industry-assistance-sbia-learn",
-      "category": "regulatory",
-      "body_chars": 62547,
-      "has_body": true,
-      "findings": {
-        "affected_sectors": [
-          "Pharmaceuticals",
-          "Biotechnology",
-          "Generic Drugs"
-        ],
-        "companies": [],
-        "direction": "unclear",
-        "event_type": "other",
-        "is_market_relevant": false,
-        "materiality": 1,
-        "summary": "FDA CDER's Small Business and Industry Assistance page updated its catalog of training resources, including on-demand videos, webinars, and upcoming workshops and conferences, and added Spanish captions for selected modules. No new regulatory decision, rule, or company-specific action is announced.",
-        "scheduled_date": ""
-      },
-      "_state": "seen"
-    },
-    {
-      "event_id": "cat_050f6f02156ab9",
-      "title": "Estar Technologies Ltd - 716831 - 11/04/2026",
-      "source": "FDA Biologics and Vaccines",
-      "published": "2026-12-07T14:10:09-05:00",
-      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/estar-technologies-ltd-716831-11042026",
-      "category": "regulatory",
-      "body_chars": 2384,
-      "has_body": true,
-      "findings": {
-        "summary": "FDA CBER closed out its April 22, 2026 Warning Letter to Estar Technologies Ltd (Israel), stating the firm's corrective actions on website and promotional violations appear to address the violations. FDA noted future surveillance will further assess the corrections and that the letter does not preclude future action.",
-        "companies": [
-          {
-            "company": "Estar Technologies Ltd",
-            "ticker": "",
-            "role": "subject"
-          }
-        ],
-        "direction": "likely_positive",
-        "event_type": "regulatory_action",
-        "is_market_relevant": true,
-        "materiality": 2,
-        "affected_sectors": [
-          "Biologics",
-          "Medical Devices"
-        ]
-      },
-      "_state": "seen"
-    },
-    {
-      "event_id": "cat_89e66bda4af384",
-      "title": "Estar Technologies Ltd - 716831 - 04/22/2026",
-      "source": "FDA Biologics and Vaccines",
-      "published": "2026-12-07T14:07:43-05:00",
-      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/estar-technologies-ltd-716831-04222026",
-      "category": "regulatory",
-      "body_chars": 5819,
-      "has_body": true,
-      "findings": {
-        "is_market_relevant": true,
-        "event_type": "enforcement",
-        "summary": "FDA CBER issued a warning letter (dated April 22, 2026, published December 7, 2026) to Estar Technologies Ltd. alleging its Tropocells and Cellenis PRP/PRF kits are marketed in the US without premarket clearance or approval and are misbranded and adulterated, citing website uses beyond the cleared 510(k) indication. The letter requests a response within fifteen business days.",
-        "companies": [
-          {
-            "company": "Estar Technologies Ltd",
-            "ticker": "",
-            "role": "subject"
-          }
-        ],
-        "direction": "likely_negative",
-        "materiality": 2
-      },
-      "_state": "seen"
-    },
-    {
-      "event_id": "cat_500f3d68c63ed7",
-      "title": "Newly Added Guidance Documents | Drugs",
-      "source": "FDA Drugs",
-      "published": "2026-12-07T13:29:36-05:00",
-      "url": "http://www.fda.gov/drugs/guidances-drugs/newly-added-guidance-documents-drugs",
-      "category": "regulatory",
-      "body_chars": 7749,
-      "has_body": true,
-      "findings": {
-        "affected_sectors": [
-          "Pharmaceuticals",
-          "Biotechnology",
-          "Generic Drugs",
-          "Biosimilars"
-        ],
-        "companies": [],
-        "direction": "unclear",
-        "event_type": "regulatory_action",
-        "is_market_relevant": false,
-        "materiality": 1,
-        "summary": "FDA's Drugs guidance page lists newly added guidance documents, dated January through December 2026, covering a range of topics such as clinical trial design, generic drug and biosimilar policy, and compounding. The listing names no specific company and includes no new policy with a stated market-moving effect.",
-        "scheduled_date": ""
-      },
-      "_state": "seen"
-    },
-    {
-      "event_id": "cat_3e0b3d001964ad",
-      "title": "Providing Submissions in Electronic Format — Postmarketing Safety Reports",
-      "source": "FDA Drugs",
-      "published": "2026-12-07T13:24:27-05:00",
-      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports",
-      "category": "regulatory",
-      "body_chars": 1824,
-      "has_body": true,
-      "findings": {
-        "event_type": "regulatory_action",
-        "is_market_relevant": false,
-        "materiality": 1,
-        "summary": "FDA's CDER and CBER posted a guidance page on electronic submission of postmarketing safety reports (docket FDA-2001-D-0067), noting that a revised version was released in December 2026 as a draft guidance. The page is administrative and covers reporting formats rather than any specific company.",
-        "companies": [],
-        "direction": "unclear",
-        "affected_sectors": [
-          "pharmaceuticals",
-          "biotechnology"
-        ]
-      },
-      "_state": "seen"
-    },
-    {
-      "event_id": "cat_531962e12b72d9",
-      "title": "Providing Submissions in Electronic Format — Postmarketing Safety Reports",
-      "source": "FDA Drugs",
-      "published": "2026-12-07T13:24:07-05:00",
-      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports-0",
-      "category": "regulatory",
-      "body_chars": 1890,
-      "has_body": true,
-      "findings": {
-        "affected_sectors": [
-          "pharmaceuticals",
-          "biotechnology",
-          "medical gases",
-          "combination products"
-        ],
-        "companies": [],
-        "direction": "unclear",
-        "event_type": "regulatory_action",
-        "is_market_relevant": false,
-        "materiality": 1,
-        "scheduled_date": "",
-        "summary": "FDA published a draft revision of its guidance on electronic submission of postmarketing safety reports, updating recommendations tied to final rules on medical gases and nonprescription drugs with an additional use condition. Comments on the draft may be submitted to docket FDA-2001-D-0067 before the close date."
-      },
-      "_state": "seen"
-    },
-    {
-      "event_id": "cat_ba1a3fc3a76002",
-      "title": "CDER Center for Clinical Trial Innovation (C3TI)",
-      "source": "FDA Drugs",
-      "published": "2026-12-07T13:10:46-05:00",
-      "url": "http://www.fda.gov/about-fda/center-drug-evaluation-and-research-cder/cder-center-clinical-trial-innovation-c3ti",
-      "category": "regulatory",
-      "body_chars": 1897,
-      "has_body": true,
-      "findings": {
-        "is_market_relevant": false,
-        "event_type": "other",
-        "summary": "FDA CDER's Center for Clinical Trial Innovation (C3TI) published a program page describing its role in promoting clinical trial innovation, including workshops, a Demonstration Program, and a contact point for non-product-specific questions. The page is descriptive and announces no specific product decision, rule, or company action.",
-        "companies": [],
-        "direction": "unclear",
-        "materiality": 1
-      },
-      "_state": "seen"
-    },
-    {
-      "event_id": "cat_dfee031c8b38dc",
-      "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
-      "source": "SEC Press Releases",
-      "published": "2026-12-07T12:58:00-05:00",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
-      "category": "regulatory",
-      "body_chars": 0,
-      "has_body": false,
-      "findings": {
-        "affected_sectors": [
-          "financial services"
-        ],
-        "companies": [],
-        "direction": "unclear",
-        "event_type": "enforcement",
-        "is_market_relevant": false,
-        "materiality": 1,
-        "summary": "The SEC announced charges against a recently extradited Russian national over an alleged $40 million fake certificate of deposit investment scheme. The announcement names no public companies, and only the headline was retrieved."
-      },
-      "_state": "seen"
-    },
-    {
-      "event_id": "cat_0d9496c758b29f",
-      "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
-      "source": "SEC Press Releases",
-      "published": "2026-12-07T12:09:00-05:00",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
-      "category": "regulatory",
-      "body_chars": 0,
-      "has_body": false,
-      "findings": {
-        "event_type": "enforcement",
-        "summary": "The SEC announced charges against the co-founders, a former CFO, and Uncle Nearest, a Tennessee-based whiskey company, alleging fraudulent inflation of millions of dollars of revenue to attract private investors. Only the headline was retrieved; no body text was available.",
-        "companies": [
-          {
-            "company": "Uncle Nearest",
-            "ticker": "",
-            "role": "subject"
-          }
-        ],
-        "direction": "likely_negative",
-        "materiality": 3,
-        "is_market_relevant": true
-      },
-      "_state": "seen"
-    },
-    {
-      "event_id": "cat_5bd83e3eeb730d",
-      "title": "Novel Drug Approvals for 2026",
-      "source": "FDA Drugs",
-      "published": "2026-12-07T10:27:55-05:00",
-      "url": "http://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
-      "category": "regulatory",
-      "body_chars": 10654,
-      "has_body": true,
-      "findings": {
-        "event_type": "regulatory_approval",
-        "summary": "FDA's running list of novel drug approvals for 2026 shows 58 entries through 12/3/2026, most recently Velexbru (tirabrutinib) for primary CNS lymphoma. The page is a cumulative roster of prior approvals rather than a single new action.",
-        "companies": [],
-        "direction": "unclear",
-        "materiality": 2,
-        "is_market_relevant": true
-      },
-      "_state": "seen"
-    },
-    {
-      "event_id": "cat_9c79e011dc5e20",
-      "title": "Complete List of Licensed Products and Establishments",
-      "source": "FDA Biologics and Vaccines",
-      "published": "2026-12-07T08:24:32-05:00",
-      "url": "http://www.fda.gov/vaccines-blood-biologics/complete-list-licensed-products-and-establishments",
-      "category": "regulatory",
-      "body_chars": 334,
-      "has_body": true,
-      "findings": {
-        "is_market_relevant": false,
-        "event_type": "other",
-        "summary": "FDA Biologics and Vaccines page titled 'Complete List of Licensed Products and Establishments' was published; the text provided contains only website security boilerplate and no product or company details.",
-        "companies": [],
-        "direction": "unclear",
-        "materiality": 1
-      },
-      "_state": "seen"
     }
   ],
   "ledger": {},
@@ -784,12 +418,12 @@
     "resolved_by_horizon": {
       "1": 159,
       "7": 159,
-      "30": 93,
+      "30": 120,
       "90": 0,
       "180": 0
     },
     "price_feed_healthy": true,
-    "last_run": "2026-12-14T00:26:49.163169+00:00",
+    "last_run": "2026-12-14T15:10:03.628177+00:00",
     "warning": "",
     "note": "Statistical conclusions need a few hundred resolved signals. At the 7-day horizon there are 159."
   },
@@ -804,7 +438,7 @@
       {
         "ticker": "SPY",
         "bars": 1255,
-        "range": "2021-12-13 .. 2026-12-11",
+        "range": "2021-12-14 .. 2026-12-14",
         "missing_fields": [],
         "usable": true,
         "last_fired": {
@@ -816,7 +450,7 @@
       {
         "ticker": "QQQ",
         "bars": 1255,
-        "range": "2021-12-13 .. 2026-12-11",
+        "range": "2021-12-14 .. 2026-12-14",
         "missing_fields": [],
         "usable": true,
         "last_fired": {
@@ -1172,378 +806,12 @@
           ]
         },
         "_state": "seen"
-      },
-      {
-        "event_id": "cat_4a551872e78305",
-        "title": "ProQuad",
-        "source": "FDA Biologics and Vaccines",
-        "published": "2026-12-07T14:56:40-05:00",
-        "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/proquad",
-        "category": "regulatory",
-        "body_chars": 1239,
-        "has_body": true,
-        "findings": {
-          "is_market_relevant": false,
-          "event_type": "regulatory_action",
-          "summary": "FDA's ProQuad (Merck Sharpe & Dohme) product page was updated, listing a December 4, 2026 approval letter and a correction replacing an erroneous product name in an earlier letter. The indication is unchanged: active immunization against measles, mumps, rubella and varicella in children 12 months to 12 years.",
-          "companies": [
-            {
-              "company": "Merck Sharpe & Dohme LLC",
-              "ticker": "MRK",
-              "role": "subject"
-            }
-          ],
-          "direction": "unclear",
-          "materiality": 1
-        },
-        "_state": "seen"
-      },
-      {
-        "event_id": "cat_936a9720d9ce82",
-        "title": "Drug Safety Communications",
-        "source": "FDA Drugs",
-        "published": "2026-12-07T14:46:39-05:00",
-        "url": "http://www.fda.gov/drugs/drug-safety-and-availability/drug-safety-communications",
-        "category": "regulatory",
-        "body_chars": 1179,
-        "has_body": true,
-        "findings": {
-          "event_type": "other",
-          "summary": "FDA's Drug Safety Communications index page was published, with general background on how the agency monitors drug safety and issues alerts. It does not name a specific drug, safety issue, or company.",
-          "companies": [],
-          "direction": "unclear",
-          "materiality": 1,
-          "is_market_relevant": false
-        },
-        "_state": "seen"
-      },
-      {
-        "event_id": "cat_87031ec0aec16a",
-        "title": "Measles, Mumps, and Rubella Virus Vaccine Live",
-        "source": "FDA Biologics and Vaccines",
-        "published": "2026-12-07T14:39:39-05:00",
-        "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/measles-mumps-and-rubella-virus-vaccine-live",
-        "category": "regulatory",
-        "body_chars": 296,
-        "has_body": true,
-        "findings": {
-          "is_market_relevant": true,
-          "event_type": "regulatory_action",
-          "summary": "FDA Biologics and Vaccines page lists STN BL 101069 for M-M-R II (Measles, Mumps, and Rubella Virus Vaccine Live), manufactured by Merck Sharp & Dohme LLC, indicated for active immunization against measles, mumps, and rubella in individuals 12 months and older. The announcement does not state a new approval or action date.",
-          "companies": [
-            {
-              "company": "Merck Sharp & Dohme LLC",
-              "ticker": "",
-              "role": "subject"
-            }
-          ],
-          "direction": "unclear",
-          "materiality": 2
-        },
-        "_state": "seen"
-      },
-      {
-        "event_id": "cat_8637724b580a39",
-        "title": "CBER-Regulated Products with Supporting Documents",
-        "source": "FDA Biologics and Vaccines",
-        "published": "2026-12-07T14:28:39-05:00",
-        "url": "http://www.fda.gov/vaccines-blood-biologics/cber-regulated-products-supporting-documents",
-        "category": "regulatory",
-        "body_chars": 40061,
-        "has_body": true,
-        "findings": {
-          "event_type": "other",
-          "summary": "FDA CBER updated its index page listing CBER-regulated biological products with supporting documentation (original approvals, new indications, and current package inserts), arranged alphabetically by product name. The list is a reference index and does not itself announce a new approval, safety action, or policy change.",
-          "companies": [],
-          "direction": "unclear",
-          "materiality": 1,
-          "is_market_relevant": false
-        },
-        "_state": "seen"
-      },
-      {
-        "event_id": "cat_30300248f840a2",
-        "title": "Formal Meetings under PDUFA VII and Best Practices for Communication",
-        "source": "FDA Drugs",
-        "published": "2026-12-07T14:14:29-05:00",
-        "url": "http://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/formal-meetings-under-pdufa-vii-and-best-practices-communication",
-        "category": "regulatory",
-        "body_chars": 1436,
-        "has_body": true,
-        "findings": {
-          "is_market_relevant": false,
-          "event_type": "other",
-          "summary": "FDA CDER SBIA announced a webinar on formal meetings under PDUFA VII and best practices for communicating with sponsors, intended for regulatory professionals. It covers the updated final guidance on formal meetings between FDA and sponsors of PDUFA products.",
-          "companies": [],
-          "direction": "unclear",
-          "materiality": 1,
-          "scheduled_date": ""
-        },
-        "_state": "seen"
-      },
-      {
-        "event_id": "cat_228551f81a5983",
-        "title": "CDER Small Business and Industry Assistance (SBIA) Learn",
-        "source": "FDA Drugs",
-        "published": "2026-12-07T14:13:33-05:00",
-        "url": "http://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/cder-small-business-and-industry-assistance-sbia-learn",
-        "category": "regulatory",
-        "body_chars": 62547,
-        "has_body": true,
-        "findings": {
-          "affected_sectors": [
-            "Pharmaceuticals",
-            "Biotechnology",
-            "Generic Drugs"
-          ],
-          "companies": [],
-          "direction": "unclear",
-          "event_type": "other",
-          "is_market_relevant": false,
-          "materiality": 1,
-          "summary": "FDA CDER's Small Business and Industry Assistance page updated its catalog of training resources, including on-demand videos, webinars, and upcoming workshops and conferences, and added Spanish captions for selected modules. No new regulatory decision, rule, or company-specific action is announced.",
-          "scheduled_date": ""
-        },
-        "_state": "seen"
-      },
-      {
-        "event_id": "cat_050f6f02156ab9",
-        "title": "Estar Technologies Ltd - 716831 - 11/04/2026",
-        "source": "FDA Biologics and Vaccines",
-        "published": "2026-12-07T14:10:09-05:00",
-        "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/estar-technologies-ltd-716831-11042026",
-        "category": "regulatory",
-        "body_chars": 2384,
-        "has_body": true,
-        "findings": {
-          "summary": "FDA CBER closed out its April 22, 2026 Warning Letter to Estar Technologies Ltd (Israel), stating the firm's corrective actions on website and promotional violations appear to address the violations. FDA noted future surveillance will further assess the corrections and that the letter does not preclude future action.",
-          "companies": [
-            {
-              "company": "Estar Technologies Ltd",
-              "ticker": "",
-              "role": "subject"
-            }
-          ],
-          "direction": "likely_positive",
-          "event_type": "regulatory_action",
-          "is_market_relevant": true,
-          "materiality": 2,
-          "affected_sectors": [
-            "Biologics",
-            "Medical Devices"
-          ]
-        },
-        "_state": "seen"
-      },
-      {
-        "event_id": "cat_89e66bda4af384",
-        "title": "Estar Technologies Ltd - 716831 - 04/22/2026",
-        "source": "FDA Biologics and Vaccines",
-        "published": "2026-12-07T14:07:43-05:00",
-        "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/estar-technologies-ltd-716831-04222026",
-        "category": "regulatory",
-        "body_chars": 5819,
-        "has_body": true,
-        "findings": {
-          "is_market_relevant": true,
-          "event_type": "enforcement",
-          "summary": "FDA CBER issued a warning letter (dated April 22, 2026, published December 7, 2026) to Estar Technologies Ltd. alleging its Tropocells and Cellenis PRP/PRF kits are marketed in the US without premarket clearance or approval and are misbranded and adulterated, citing website uses beyond the cleared 510(k) indication. The letter requests a response within fifteen business days.",
-          "companies": [
-            {
-              "company": "Estar Technologies Ltd",
-              "ticker": "",
-              "role": "subject"
-            }
-          ],
-          "direction": "likely_negative",
-          "materiality": 2
-        },
-        "_state": "seen"
-      },
-      {
-        "event_id": "cat_500f3d68c63ed7",
-        "title": "Newly Added Guidance Documents | Drugs",
-        "source": "FDA Drugs",
-        "published": "2026-12-07T13:29:36-05:00",
-        "url": "http://www.fda.gov/drugs/guidances-drugs/newly-added-guidance-documents-drugs",
-        "category": "regulatory",
-        "body_chars": 7749,
-        "has_body": true,
-        "findings": {
-          "affected_sectors": [
-            "Pharmaceuticals",
-            "Biotechnology",
-            "Generic Drugs",
-            "Biosimilars"
-          ],
-          "companies": [],
-          "direction": "unclear",
-          "event_type": "regulatory_action",
-          "is_market_relevant": false,
-          "materiality": 1,
-          "summary": "FDA's Drugs guidance page lists newly added guidance documents, dated January through December 2026, covering a range of topics such as clinical trial design, generic drug and biosimilar policy, and compounding. The listing names no specific company and includes no new policy with a stated market-moving effect.",
-          "scheduled_date": ""
-        },
-        "_state": "seen"
-      },
-      {
-        "event_id": "cat_3e0b3d001964ad",
-        "title": "Providing Submissions in Electronic Format — Postmarketing Safety Reports",
-        "source": "FDA Drugs",
-        "published": "2026-12-07T13:24:27-05:00",
-        "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports",
-        "category": "regulatory",
-        "body_chars": 1824,
-        "has_body": true,
-        "findings": {
-          "event_type": "regulatory_action",
-          "is_market_relevant": false,
-          "materiality": 1,
-          "summary": "FDA's CDER and CBER posted a guidance page on electronic submission of postmarketing safety reports (docket FDA-2001-D-0067), noting that a revised version was released in December 2026 as a draft guidance. The page is administrative and covers reporting formats rather than any specific company.",
-          "companies": [],
-          "direction": "unclear",
-          "affected_sectors": [
-            "pharmaceuticals",
-            "biotechnology"
-          ]
-        },
-        "_state": "seen"
-      },
-      {
-        "event_id": "cat_531962e12b72d9",
-        "title": "Providing Submissions in Electronic Format — Postmarketing Safety Reports",
-        "source": "FDA Drugs",
-        "published": "2026-12-07T13:24:07-05:00",
-        "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports-0",
-        "category": "regulatory",
-        "body_chars": 1890,
-        "has_body": true,
-        "findings": {
-          "affected_sectors": [
-            "pharmaceuticals",
-            "biotechnology",
-            "medical gases",
-            "combination products"
-          ],
-          "companies": [],
-          "direction": "unclear",
-          "event_type": "regulatory_action",
-          "is_market_relevant": false,
-          "materiality": 1,
-          "scheduled_date": "",
-          "summary": "FDA published a draft revision of its guidance on electronic submission of postmarketing safety reports, updating recommendations tied to final rules on medical gases and nonprescription drugs with an additional use condition. Comments on the draft may be submitted to docket FDA-2001-D-0067 before the close date."
-        },
-        "_state": "seen"
-      },
-      {
-        "event_id": "cat_ba1a3fc3a76002",
-        "title": "CDER Center for Clinical Trial Innovation (C3TI)",
-        "source": "FDA Drugs",
-        "published": "2026-12-07T13:10:46-05:00",
-        "url": "http://www.fda.gov/about-fda/center-drug-evaluation-and-research-cder/cder-center-clinical-trial-innovation-c3ti",
-        "category": "regulatory",
-        "body_chars": 1897,
-        "has_body": true,
-        "findings": {
-          "is_market_relevant": false,
-          "event_type": "other",
-          "summary": "FDA CDER's Center for Clinical Trial Innovation (C3TI) published a program page describing its role in promoting clinical trial innovation, including workshops, a Demonstration Program, and a contact point for non-product-specific questions. The page is descriptive and announces no specific product decision, rule, or company action.",
-          "companies": [],
-          "direction": "unclear",
-          "materiality": 1
-        },
-        "_state": "seen"
-      },
-      {
-        "event_id": "cat_dfee031c8b38dc",
-        "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
-        "source": "SEC Press Releases",
-        "published": "2026-12-07T12:58:00-05:00",
-        "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
-        "category": "regulatory",
-        "body_chars": 0,
-        "has_body": false,
-        "findings": {
-          "affected_sectors": [
-            "financial services"
-          ],
-          "companies": [],
-          "direction": "unclear",
-          "event_type": "enforcement",
-          "is_market_relevant": false,
-          "materiality": 1,
-          "summary": "The SEC announced charges against a recently extradited Russian national over an alleged $40 million fake certificate of deposit investment scheme. The announcement names no public companies, and only the headline was retrieved."
-        },
-        "_state": "seen"
-      },
-      {
-        "event_id": "cat_0d9496c758b29f",
-        "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
-        "source": "SEC Press Releases",
-        "published": "2026-12-07T12:09:00-05:00",
-        "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
-        "category": "regulatory",
-        "body_chars": 0,
-        "has_body": false,
-        "findings": {
-          "event_type": "enforcement",
-          "summary": "The SEC announced charges against the co-founders, a former CFO, and Uncle Nearest, a Tennessee-based whiskey company, alleging fraudulent inflation of millions of dollars of revenue to attract private investors. Only the headline was retrieved; no body text was available.",
-          "companies": [
-            {
-              "company": "Uncle Nearest",
-              "ticker": "",
-              "role": "subject"
-            }
-          ],
-          "direction": "likely_negative",
-          "materiality": 3,
-          "is_market_relevant": true
-        },
-        "_state": "seen"
-      },
-      {
-        "event_id": "cat_5bd83e3eeb730d",
-        "title": "Novel Drug Approvals for 2026",
-        "source": "FDA Drugs",
-        "published": "2026-12-07T10:27:55-05:00",
-        "url": "http://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
-        "category": "regulatory",
-        "body_chars": 10654,
-        "has_body": true,
-        "findings": {
-          "event_type": "regulatory_approval",
-          "summary": "FDA's running list of novel drug approvals for 2026 shows 58 entries through 12/3/2026, most recently Velexbru (tirabrutinib) for primary CNS lymphoma. The page is a cumulative roster of prior approvals rather than a single new action.",
-          "companies": [],
-          "direction": "unclear",
-          "materiality": 2,
-          "is_market_relevant": true
-        },
-        "_state": "seen"
-      },
-      {
-        "event_id": "cat_9c79e011dc5e20",
-        "title": "Complete List of Licensed Products and Establishments",
-        "source": "FDA Biologics and Vaccines",
-        "published": "2026-12-07T08:24:32-05:00",
-        "url": "http://www.fda.gov/vaccines-blood-biologics/complete-list-licensed-products-and-establishments",
-        "category": "regulatory",
-        "body_chars": 334,
-        "has_body": true,
-        "findings": {
-          "is_market_relevant": false,
-          "event_type": "other",
-          "summary": "FDA Biologics and Vaccines page titled 'Complete List of Licensed Products and Establishments' was published; the text provided contains only website security boilerplate and no product or company details.",
-          "companies": [],
-          "direction": "unclear",
-          "materiality": 1
-        },
-        "_state": "seen"
       }
     ],
     "counts": {
       "new": 0,
       "updated": 0,
-      "unchanged": 29
+      "unchanged": 13
     },
     "known_events": 204,
     "note": "Freshness is measured against our own record, not against a publication date. An event is new because we have never stored it, not because it was published recently."
@@ -1965,7 +1233,7 @@
       "CRWV": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 430,
+        "bars": 431,
         "feed": "yfinance",
         "provider": "yfinance"
       },
@@ -2007,7 +1275,7 @@
       "NBIS": {
         "status": "degraded",
         "detail": "2 move(s) >=35% - possible unadjusted split",
-        "bars": 538,
+        "bars": 539,
         "feed": "yfinance",
         "provider": "yfinance"
       },
@@ -2251,7 +1519,7 @@
           "ticker": "META",
           "state": "resolved",
           "why": "",
-          "age_days": 48,
+          "age_days": 49,
           "return_pct": -1.64,
           "relative": {
             "qqq_pct": 1.271,
@@ -2265,7 +1533,7 @@
           "ticker": "NVDA",
           "state": "resolved",
           "why": "",
-          "age_days": 48,
+          "age_days": 49,
           "return_pct": 0.9,
           "relative": {
             "qqq_pct": 1.271,
@@ -2279,7 +1547,7 @@
           "ticker": "TSLA",
           "state": "resolved",
           "why": "",
-          "age_days": 48,
+          "age_days": 49,
           "return_pct": 4.04,
           "relative": {
             "qqq_pct": 1.271,
@@ -2293,7 +1561,7 @@
           "ticker": "CRWV",
           "state": "resolved",
           "why": "",
-          "age_days": 48,
+          "age_days": 49,
           "return_pct": 7.94,
           "relative": {
             "qqq_pct": 1.271,
@@ -2307,7 +1575,7 @@
           "ticker": "AAPL",
           "state": "resolved",
           "why": "",
-          "age_days": 48,
+          "age_days": 49,
           "return_pct": 0.93,
           "relative": {
             "qqq_pct": 1.271,
@@ -2321,7 +1589,7 @@
           "ticker": "LRCX",
           "state": "resolved",
           "why": "",
-          "age_days": 48,
+          "age_days": 49,
           "return_pct": 1.41,
           "relative": {
             "qqq_pct": 1.271,
@@ -2335,7 +1603,7 @@
           "ticker": "NFLX",
           "state": "resolved",
           "why": "",
-          "age_days": 48,
+          "age_days": 49,
           "return_pct": -2.16,
           "relative": {
             "qqq_pct": 1.271,
@@ -2349,7 +1617,7 @@
           "ticker": "MSFT",
           "state": "resolved",
           "why": "",
-          "age_days": 48,
+          "age_days": 49,
           "return_pct": -0.24,
           "relative": {
             "qqq_pct": 1.271,
@@ -2363,7 +1631,7 @@
           "ticker": "IBM",
           "state": "resolved",
           "why": "",
-          "age_days": 48,
+          "age_days": 49,
           "return_pct": -1.26,
           "relative": {
             "qqq_pct": 1.271,
@@ -2377,7 +1645,7 @@
           "ticker": "NBIS",
           "state": "resolved",
           "why": "",
-          "age_days": 48,
+          "age_days": 49,
           "return_pct": 11.22,
           "relative": {
             "qqq_pct": 1.271,
@@ -2391,7 +1659,7 @@
           "ticker": "AMD",
           "state": "resolved",
           "why": "",
-          "age_days": 48,
+          "age_days": 49,
           "return_pct": 5.45,
           "relative": {
             "qqq_pct": 1.271,
@@ -2405,7 +1673,7 @@
           "ticker": "GOOGL",
           "state": "resolved",
           "why": "",
-          "age_days": 48,
+          "age_days": 49,
           "return_pct": 1.19,
           "relative": {
             "qqq_pct": 1.271,
@@ -2421,74 +1689,74 @@
         {
           "ticker": "SOFI",
           "state": "stale",
-          "why": "never measured, 48d old",
-          "age_days": 48
+          "why": "never measured, 49d old",
+          "age_days": 49
         },
         {
           "ticker": "RDDT",
           "state": "stale",
-          "why": "never measured, 48d old",
-          "age_days": 48
+          "why": "never measured, 49d old",
+          "age_days": 49
         },
         {
           "ticker": "NOW",
           "state": "stale",
-          "why": "never measured, 48d old",
-          "age_days": 48
+          "why": "never measured, 49d old",
+          "age_days": 49
         },
         {
           "ticker": "SNDK",
           "state": "stale",
-          "why": "never measured, 48d old",
-          "age_days": 48
+          "why": "never measured, 49d old",
+          "age_days": 49
         },
         {
           "ticker": "SMH",
           "state": "stale",
-          "why": "never measured, 48d old",
-          "age_days": 48
+          "why": "never measured, 49d old",
+          "age_days": 49
         },
         {
           "ticker": "QS",
           "state": "stale",
-          "why": "never measured, 48d old",
-          "age_days": 48
+          "why": "never measured, 49d old",
+          "age_days": 49
         },
         {
           "ticker": "CRWD",
           "state": "stale",
-          "why": "never measured, 48d old",
-          "age_days": 48
+          "why": "never measured, 49d old",
+          "age_days": 49
         },
         {
           "ticker": "CPAY",
           "state": "stale",
-          "why": "never measured, 48d old",
-          "age_days": 48
+          "why": "never measured, 49d old",
+          "age_days": 49
         },
         {
           "ticker": "MRNA",
           "state": "stale",
-          "why": "never measured, 48d old",
-          "age_days": 48
+          "why": "never measured, 49d old",
+          "age_days": 49
         },
         {
           "ticker": "DECK",
           "state": "stale",
-          "why": "never measured, 48d old",
-          "age_days": 48
+          "why": "never measured, 49d old",
+          "age_days": 49
         },
         {
           "ticker": "NEM",
           "state": "stale",
-          "why": "never measured, 48d old",
-          "age_days": 48
+          "why": "never measured, 49d old",
+          "age_days": 49
         },
         {
           "ticker": "OMC",
           "state": "stale",
-          "why": "never measured, 48d old",
-          "age_days": 48
+          "why": "never measured, 49d old",
+          "age_days": 49
         }
       ],
       "unpriceable": [
@@ -2496,37 +1764,37 @@
           "ticker": "ETH",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 48
+          "age_days": 49
         },
         {
           "ticker": "BTC",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 48
+          "age_days": 49
         },
         {
           "ticker": "HYPE",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 48
+          "age_days": 49
         },
         {
           "ticker": "ETH",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 43
+          "age_days": 44
         },
         {
           "ticker": "BTC",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 43
+          "age_days": 44
         },
         {
           "ticker": "HYPE",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 43
+          "age_days": 44
         }
       ],
       "failed": []
@@ -2700,7 +1968,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 2.227611369710648
+          "age_days": 2.8409672384722224
         }
       },
       {
@@ -2731,7 +1999,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 1,
-          "age_days": 2.2837803511921297
+          "age_days": 2.897136219953704
         }
       },
       {
@@ -2762,7 +2030,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 1,
-          "age_days": 2.340111369710648
+          "age_days": 2.9534672384722223
         }
       },
       {
@@ -2793,7 +2061,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 1,
-          "age_days": 2.3798567400810184
+          "age_days": 2.9932126088425925
         }
       },
       {
@@ -2829,7 +2097,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 3.3963613697106485
+          "age_days": 4.009717238472223
         }
       },
       {
@@ -2867,7 +2135,7 @@
             "why": "1017 characters of announcement text"
           },
           "materiality": 5,
-          "age_days": 4.227611369710648
+          "age_days": 4.840967238472222
         }
       },
       {
@@ -2902,7 +2170,7 @@
             "why": "418 characters of announcement text"
           },
           "materiality": 3,
-          "age_days": 4.227611369710648
+          "age_days": 4.840967238472222
         }
       },
       {
@@ -2945,7 +2213,7 @@
             "why": "11406 characters of announcement text"
           },
           "materiality": 1,
-          "age_days": 5.421986369710648
+          "age_days": 6.035342238472222
         }
       },
       {
@@ -2981,7 +2249,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 5.4313960919328705
+          "age_days": 6.044751960694445
         }
       },
       {
@@ -3015,7 +2283,7 @@
             "why": "19692 characters of announcement text"
           },
           "materiality": 3,
-          "age_days": 5.48153498082176
+          "age_days": 6.094890849583333
         }
       },
       {
@@ -3049,7 +2317,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 5.5122757215625
+          "age_days": 6.1256315903240734
         }
       },
       {
@@ -3097,568 +2365,43 @@
             "why": "4530 characters of announcement text"
           },
           "materiality": 2,
-          "age_days": 5.810944703043981
-        }
-      },
-      {
-        "event_id": "cat_4a551872e78305",
-        "title": "ProQuad",
-        "source": "FDA Biologics and Vaccines",
-        "published": "2026-12-07T14:56:40-05:00",
-        "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/proquad",
-        "category": "regulatory",
-        "body_chars": 1239,
-        "has_body": true,
-        "findings": {
-          "is_market_relevant": false,
-          "event_type": "regulatory_action",
-          "summary": "FDA's ProQuad (Merck Sharpe & Dohme) product page was updated, listing a December 4, 2026 approval letter and a correction replacing an erroneous product name in an earlier letter. The indication is unchanged: active immunization against measles, mumps, rubella and varicella in children 12 months to 12 years.",
-          "companies": [
-            {
-              "company": "Merck Sharpe & Dohme LLC",
-              "ticker": "MRK",
-              "role": "subject"
-            }
-          ],
-          "direction": "unclear",
-          "materiality": 1
-        },
-        "_state": "seen",
-        "_radar": {
-          "bucket": "archive",
-          "reason": "not market relevant",
-          "verified": [
-            {
-              "ticker": "MRK",
-              "company": "Merck Sharpe & Dohme LLC",
-              "source": "stated"
-            }
-          ],
-          "materiality": 1,
-          "age_days": 6.188259517858796
-        }
-      },
-      {
-        "event_id": "cat_936a9720d9ce82",
-        "title": "Drug Safety Communications",
-        "source": "FDA Drugs",
-        "published": "2026-12-07T14:46:39-05:00",
-        "url": "http://www.fda.gov/drugs/drug-safety-and-availability/drug-safety-communications",
-        "category": "regulatory",
-        "body_chars": 1179,
-        "has_body": true,
-        "findings": {
-          "event_type": "other",
-          "summary": "FDA's Drug Safety Communications index page was published, with general background on how the agency monitors drug safety and issues alerts. It does not name a specific drug, safety issue, or company.",
-          "companies": [],
-          "direction": "unclear",
-          "materiality": 1,
-          "is_market_relevant": false
-        },
-        "_state": "seen",
-        "_radar": {
-          "bucket": "archive",
-          "reason": "no verified public company behind it",
-          "verified": [],
-          "evidence": {
-            "primary": true,
-            "grade": "body read",
-            "why": "1179 characters of announcement text"
-          },
-          "materiality": 1,
-          "age_days": 6.195215536377315
-        }
-      },
-      {
-        "event_id": "cat_87031ec0aec16a",
-        "title": "Measles, Mumps, and Rubella Virus Vaccine Live",
-        "source": "FDA Biologics and Vaccines",
-        "published": "2026-12-07T14:39:39-05:00",
-        "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/measles-mumps-and-rubella-virus-vaccine-live",
-        "category": "regulatory",
-        "body_chars": 296,
-        "has_body": true,
-        "findings": {
-          "is_market_relevant": true,
-          "event_type": "regulatory_action",
-          "summary": "FDA Biologics and Vaccines page lists STN BL 101069 for M-M-R II (Measles, Mumps, and Rubella Virus Vaccine Live), manufactured by Merck Sharp & Dohme LLC, indicated for active immunization against measles, mumps, and rubella in individuals 12 months and older. The announcement does not state a new approval or action date.",
-          "companies": [
-            {
-              "company": "Merck Sharp & Dohme LLC",
-              "ticker": "",
-              "role": "subject"
-            }
-          ],
-          "direction": "unclear",
-          "materiality": 2
-        },
-        "_state": "seen",
-        "_radar": {
-          "bucket": "archive",
-          "reason": "no verified public company behind it",
-          "verified": [],
-          "evidence": {
-            "primary": true,
-            "grade": "body read",
-            "why": "296 characters of announcement text"
-          },
-          "materiality": 2,
-          "age_days": 6.200076647488427
-        }
-      },
-      {
-        "event_id": "cat_8637724b580a39",
-        "title": "CBER-Regulated Products with Supporting Documents",
-        "source": "FDA Biologics and Vaccines",
-        "published": "2026-12-07T14:28:39-05:00",
-        "url": "http://www.fda.gov/vaccines-blood-biologics/cber-regulated-products-supporting-documents",
-        "category": "regulatory",
-        "body_chars": 40061,
-        "has_body": true,
-        "findings": {
-          "event_type": "other",
-          "summary": "FDA CBER updated its index page listing CBER-regulated biological products with supporting documentation (original approvals, new indications, and current package inserts), arranged alphabetically by product name. The list is a reference index and does not itself announce a new approval, safety action, or policy change.",
-          "companies": [],
-          "direction": "unclear",
-          "materiality": 1,
-          "is_market_relevant": false
-        },
-        "_state": "seen",
-        "_radar": {
-          "bucket": "archive",
-          "reason": "no verified public company behind it",
-          "verified": [],
-          "evidence": {
-            "primary": true,
-            "grade": "body read",
-            "why": "40061 characters of announcement text"
-          },
-          "materiality": 1,
-          "age_days": 6.207715536377315
-        }
-      },
-      {
-        "event_id": "cat_30300248f840a2",
-        "title": "Formal Meetings under PDUFA VII and Best Practices for Communication",
-        "source": "FDA Drugs",
-        "published": "2026-12-07T14:14:29-05:00",
-        "url": "http://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/formal-meetings-under-pdufa-vii-and-best-practices-communication",
-        "category": "regulatory",
-        "body_chars": 1436,
-        "has_body": true,
-        "findings": {
-          "is_market_relevant": false,
-          "event_type": "other",
-          "summary": "FDA CDER SBIA announced a webinar on formal meetings under PDUFA VII and best practices for communicating with sponsors, intended for regulatory professionals. It covers the updated final guidance on formal meetings between FDA and sponsors of PDUFA products.",
-          "companies": [],
-          "direction": "unclear",
-          "materiality": 1,
-          "scheduled_date": ""
-        },
-        "_state": "seen",
-        "_radar": {
-          "bucket": "archive",
-          "reason": "no verified public company behind it",
-          "verified": [],
-          "evidence": {
-            "primary": true,
-            "grade": "body read",
-            "why": "1436 characters of announcement text"
-          },
-          "materiality": 1,
-          "age_days": 6.217553499340278
-        }
-      },
-      {
-        "event_id": "cat_228551f81a5983",
-        "title": "CDER Small Business and Industry Assistance (SBIA) Learn",
-        "source": "FDA Drugs",
-        "published": "2026-12-07T14:13:33-05:00",
-        "url": "http://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/cder-small-business-and-industry-assistance-sbia-learn",
-        "category": "regulatory",
-        "body_chars": 62547,
-        "has_body": true,
-        "findings": {
-          "affected_sectors": [
-            "Pharmaceuticals",
-            "Biotechnology",
-            "Generic Drugs"
-          ],
-          "companies": [],
-          "direction": "unclear",
-          "event_type": "other",
-          "is_market_relevant": false,
-          "materiality": 1,
-          "summary": "FDA CDER's Small Business and Industry Assistance page updated its catalog of training resources, including on-demand videos, webinars, and upcoming workshops and conferences, and added Spanish captions for selected modules. No new regulatory decision, rule, or company-specific action is announced.",
-          "scheduled_date": ""
-        },
-        "_state": "seen",
-        "_radar": {
-          "bucket": "archive",
-          "reason": "no verified public company behind it",
-          "verified": [],
-          "evidence": {
-            "primary": true,
-            "grade": "body read",
-            "why": "62547 characters of announcement text"
-          },
-          "materiality": 1,
-          "age_days": 6.218201647488426
-        }
-      },
-      {
-        "event_id": "cat_050f6f02156ab9",
-        "title": "Estar Technologies Ltd - 716831 - 11/04/2026",
-        "source": "FDA Biologics and Vaccines",
-        "published": "2026-12-07T14:10:09-05:00",
-        "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/estar-technologies-ltd-716831-11042026",
-        "category": "regulatory",
-        "body_chars": 2384,
-        "has_body": true,
-        "findings": {
-          "summary": "FDA CBER closed out its April 22, 2026 Warning Letter to Estar Technologies Ltd (Israel), stating the firm's corrective actions on website and promotional violations appear to address the violations. FDA noted future surveillance will further assess the corrections and that the letter does not preclude future action.",
-          "companies": [
-            {
-              "company": "Estar Technologies Ltd",
-              "ticker": "",
-              "role": "subject"
-            }
-          ],
-          "direction": "likely_positive",
-          "event_type": "regulatory_action",
-          "is_market_relevant": true,
-          "materiality": 2,
-          "affected_sectors": [
-            "Biologics",
-            "Medical Devices"
-          ]
-        },
-        "_state": "seen",
-        "_radar": {
-          "bucket": "archive",
-          "reason": "no verified public company behind it",
-          "verified": [],
-          "evidence": {
-            "primary": true,
-            "grade": "body read",
-            "why": "2384 characters of announcement text"
-          },
-          "materiality": 2,
-          "age_days": 6.220562758599537
-        }
-      },
-      {
-        "event_id": "cat_89e66bda4af384",
-        "title": "Estar Technologies Ltd - 716831 - 04/22/2026",
-        "source": "FDA Biologics and Vaccines",
-        "published": "2026-12-07T14:07:43-05:00",
-        "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/estar-technologies-ltd-716831-04222026",
-        "category": "regulatory",
-        "body_chars": 5819,
-        "has_body": true,
-        "findings": {
-          "is_market_relevant": true,
-          "event_type": "enforcement",
-          "summary": "FDA CBER issued a warning letter (dated April 22, 2026, published December 7, 2026) to Estar Technologies Ltd. alleging its Tropocells and Cellenis PRP/PRF kits are marketed in the US without premarket clearance or approval and are misbranded and adulterated, citing website uses beyond the cleared 510(k) indication. The letter requests a response within fifteen business days.",
-          "companies": [
-            {
-              "company": "Estar Technologies Ltd",
-              "ticker": "",
-              "role": "subject"
-            }
-          ],
-          "direction": "likely_negative",
-          "materiality": 2
-        },
-        "_state": "seen",
-        "_radar": {
-          "bucket": "archive",
-          "reason": "no verified public company behind it",
-          "verified": [],
-          "evidence": {
-            "primary": true,
-            "grade": "body read",
-            "why": "5819 characters of announcement text"
-          },
-          "materiality": 2,
-          "age_days": 6.222252573414353
-        }
-      },
-      {
-        "event_id": "cat_500f3d68c63ed7",
-        "title": "Newly Added Guidance Documents | Drugs",
-        "source": "FDA Drugs",
-        "published": "2026-12-07T13:29:36-05:00",
-        "url": "http://www.fda.gov/drugs/guidances-drugs/newly-added-guidance-documents-drugs",
-        "category": "regulatory",
-        "body_chars": 7749,
-        "has_body": true,
-        "findings": {
-          "affected_sectors": [
-            "Pharmaceuticals",
-            "Biotechnology",
-            "Generic Drugs",
-            "Biosimilars"
-          ],
-          "companies": [],
-          "direction": "unclear",
-          "event_type": "regulatory_action",
-          "is_market_relevant": false,
-          "materiality": 1,
-          "summary": "FDA's Drugs guidance page lists newly added guidance documents, dated January through December 2026, covering a range of topics such as clinical trial design, generic drug and biosimilar policy, and compounding. The listing names no specific company and includes no new policy with a stated market-moving effect.",
-          "scheduled_date": ""
-        },
-        "_state": "seen",
-        "_radar": {
-          "bucket": "archive",
-          "reason": "no verified public company behind it",
-          "verified": [],
-          "evidence": {
-            "primary": true,
-            "grade": "body read",
-            "why": "7749 characters of announcement text"
-          },
-          "materiality": 1,
-          "age_days": 6.248722480821759
-        }
-      },
-      {
-        "event_id": "cat_3e0b3d001964ad",
-        "title": "Providing Submissions in Electronic Format — Postmarketing Safety Reports",
-        "source": "FDA Drugs",
-        "published": "2026-12-07T13:24:27-05:00",
-        "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports",
-        "category": "regulatory",
-        "body_chars": 1824,
-        "has_body": true,
-        "findings": {
-          "event_type": "regulatory_action",
-          "is_market_relevant": false,
-          "materiality": 1,
-          "summary": "FDA's CDER and CBER posted a guidance page on electronic submission of postmarketing safety reports (docket FDA-2001-D-0067), noting that a revised version was released in December 2026 as a draft guidance. The page is administrative and covers reporting formats rather than any specific company.",
-          "companies": [],
-          "direction": "unclear",
-          "affected_sectors": [
-            "pharmaceuticals",
-            "biotechnology"
-          ]
-        },
-        "_state": "seen",
-        "_duplicates": [
-          "FDA Drugs"
-        ],
-        "_radar": {
-          "bucket": "archive",
-          "reason": "no verified public company behind it",
-          "verified": [],
-          "evidence": {
-            "primary": true,
-            "grade": "body read",
-            "why": "1824 characters of announcement text"
-          },
-          "materiality": 1,
-          "age_days": 6.252298869710648
-        }
-      },
-      {
-        "event_id": "cat_ba1a3fc3a76002",
-        "title": "CDER Center for Clinical Trial Innovation (C3TI)",
-        "source": "FDA Drugs",
-        "published": "2026-12-07T13:10:46-05:00",
-        "url": "http://www.fda.gov/about-fda/center-drug-evaluation-and-research-cder/cder-center-clinical-trial-innovation-c3ti",
-        "category": "regulatory",
-        "body_chars": 1897,
-        "has_body": true,
-        "findings": {
-          "is_market_relevant": false,
-          "event_type": "other",
-          "summary": "FDA CDER's Center for Clinical Trial Innovation (C3TI) published a program page describing its role in promoting clinical trial innovation, including workshops, a Demonstration Program, and a contact point for non-product-specific questions. The page is descriptive and announces no specific product decision, rule, or company action.",
-          "companies": [],
-          "direction": "unclear",
-          "materiality": 1
-        },
-        "_state": "seen",
-        "_radar": {
-          "bucket": "archive",
-          "reason": "no verified public company behind it",
-          "verified": [],
-          "evidence": {
-            "primary": true,
-            "grade": "body read",
-            "why": "1897 characters of announcement text"
-          },
-          "materiality": 1,
-          "age_days": 6.2618011845254635
-        }
-      },
-      {
-        "event_id": "cat_dfee031c8b38dc",
-        "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
-        "source": "SEC Press Releases",
-        "published": "2026-12-07T12:58:00-05:00",
-        "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
-        "category": "regulatory",
-        "body_chars": 0,
-        "has_body": false,
-        "findings": {
-          "affected_sectors": [
-            "financial services"
-          ],
-          "companies": [],
-          "direction": "unclear",
-          "event_type": "enforcement",
-          "is_market_relevant": false,
-          "materiality": 1,
-          "summary": "The SEC announced charges against a recently extradited Russian national over an alleged $40 million fake certificate of deposit investment scheme. The announcement names no public companies, and only the headline was retrieved."
-        },
-        "_state": "seen",
-        "_radar": {
-          "bucket": "archive",
-          "reason": "no verified public company behind it",
-          "verified": [],
-          "evidence": {
-            "primary": false,
-            "grade": "headline only",
-            "why": "the announcement body was never retrieved; only the headline is known"
-          },
-          "materiality": 1,
-          "age_days": 6.270666925266204
-        }
-      },
-      {
-        "event_id": "cat_0d9496c758b29f",
-        "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
-        "source": "SEC Press Releases",
-        "published": "2026-12-07T12:09:00-05:00",
-        "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
-        "category": "regulatory",
-        "body_chars": 0,
-        "has_body": false,
-        "findings": {
-          "event_type": "enforcement",
-          "summary": "The SEC announced charges against the co-founders, a former CFO, and Uncle Nearest, a Tennessee-based whiskey company, alleging fraudulent inflation of millions of dollars of revenue to attract private investors. Only the headline was retrieved; no body text was available.",
-          "companies": [
-            {
-              "company": "Uncle Nearest",
-              "ticker": "",
-              "role": "subject"
-            }
-          ],
-          "direction": "likely_negative",
-          "materiality": 3,
-          "is_market_relevant": true
-        },
-        "_state": "seen",
-        "_radar": {
-          "bucket": "archive",
-          "reason": "no verified public company behind it",
-          "verified": [],
-          "evidence": {
-            "primary": false,
-            "grade": "headline only",
-            "why": "the announcement body was never retrieved; only the headline is known"
-          },
-          "materiality": 3,
-          "age_days": 6.304694703043982
-        }
-      },
-      {
-        "event_id": "cat_5bd83e3eeb730d",
-        "title": "Novel Drug Approvals for 2026",
-        "source": "FDA Drugs",
-        "published": "2026-12-07T10:27:55-05:00",
-        "url": "http://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
-        "category": "regulatory",
-        "body_chars": 10654,
-        "has_body": true,
-        "findings": {
-          "event_type": "regulatory_approval",
-          "summary": "FDA's running list of novel drug approvals for 2026 shows 58 entries through 12/3/2026, most recently Velexbru (tirabrutinib) for primary CNS lymphoma. The page is a cumulative roster of prior approvals rather than a single new action.",
-          "companies": [],
-          "direction": "unclear",
-          "materiality": 2,
-          "is_market_relevant": true
-        },
-        "_state": "seen",
-        "_radar": {
-          "bucket": "archive",
-          "reason": "no verified public company behind it",
-          "verified": [],
-          "evidence": {
-            "primary": true,
-            "grade": "body read",
-            "why": "10654 characters of announcement text"
-          },
-          "materiality": 2,
-          "age_days": 6.374891462303241
-        }
-      },
-      {
-        "event_id": "cat_9c79e011dc5e20",
-        "title": "Complete List of Licensed Products and Establishments",
-        "source": "FDA Biologics and Vaccines",
-        "published": "2026-12-07T08:24:32-05:00",
-        "url": "http://www.fda.gov/vaccines-blood-biologics/complete-list-licensed-products-and-establishments",
-        "category": "regulatory",
-        "body_chars": 334,
-        "has_body": true,
-        "findings": {
-          "is_market_relevant": false,
-          "event_type": "other",
-          "summary": "FDA Biologics and Vaccines page titled 'Complete List of Licensed Products and Establishments' was published; the text provided contains only website security boilerplate and no product or company details.",
-          "companies": [],
-          "direction": "unclear",
-          "materiality": 1
-        },
-        "_state": "seen",
-        "_radar": {
-          "bucket": "archive",
-          "reason": "no verified public company behind it",
-          "verified": [],
-          "evidence": {
-            "primary": true,
-            "grade": "body read",
-            "why": "334 characters of announcement text"
-          },
-          "materiality": 1,
-          "age_days": 6.460574332673612
+          "age_days": 6.424300571805555
         }
       }
     ],
     "counts": {
       "upcoming": 0,
       "priority": 0,
-      "archive": 27
+      "archive": 12
     },
-    "duplicates_collapsed": 2,
+    "duplicates_collapsed": 1,
     "headline_only_promoted": 0,
     "primary_source_backed": 0,
     "archive_reasons": {
-      "no verified public company behind it": 26,
-      "not market relevant": 1
+      "no verified public company behind it": 12
     },
     "note": "Promotion requires a company that resolves to a listed ticker. Archived events are kept, with the reason they were archived."
   },
   "health": {
     "last_attempt": {
-      "at": "2026-12-14T00:23:25.135300+00:00",
-      "display": "Dec 13, 7:23 PM EST",
+      "at": "2026-12-14T15:06:38.313636+00:00",
+      "display": "Dec 14, 10:06 AM EST",
       "trigger": "github-actions",
       "ok": null,
       "error": "",
-      "age_hours": 0.07235778027777777
+      "age_hours": 0.07257125277777778
     },
     "last_success": {
-      "at": "2026-12-13T08:20:20.640385+00:00",
-      "display": "Dec 13, 3:20 AM EST",
+      "at": "2026-12-14T00:23:25.135300+00:00",
+      "display": "Dec 13, 7:23 PM EST",
       "trigger": "github-actions",
-      "age_hours": 16.12360636777778,
+      "age_hours": 14.792898568333332,
       "ingested": 0
     },
     "stale": true,
     "expected_hours": 6.0,
-    "overdue_hours": 10.1,
-    "stale_message": "No successful ingestion in 16.1h - 10.1h past the expected 6h schedule",
+    "overdue_hours": 8.8,
+    "stale_message": "No successful ingestion in 14.8h - 8.8h past the expected 6h schedule",
     "consecutive_failures": 0,
     "crashed_runs": 0,
     "sources": {
@@ -3670,10 +2413,10 @@
       "newest_ingested_display": "not recorded before this release"
     },
     "market_data": {
-      "attempted": "2026-12-14T00:26:49.163169+00:00",
-      "as_of": "2026-12-14T00:26:49.163169+00:00",
-      "as_of_display": "Dec 13, 7:26 PM EST",
-      "attempted_display": "Dec 13, 7:26 PM EST",
+      "attempted": "2026-12-14T15:10:03.628177+00:00",
+      "as_of": "2026-12-14T15:10:03.628177+00:00",
+      "as_of_display": "Dec 14, 10:10 AM EST",
+      "attempted_display": "Dec 14, 10:10 AM EST",
       "feed_healthy": true,
       "scanned": 2,
       "usable": 2,
@@ -3684,12 +2427,20 @@
     },
     "recent": [
       {
-        "started": "2026-12-14T00:23:25.135300+00:00",
-        "display": "Sun 7:23 PM EST",
+        "started": "2026-12-14T15:06:38.313636+00:00",
+        "display": "Mon 10:06 AM EST",
         "trigger": "github-actions",
         "ok": null,
         "error": "",
         "ingested": null
+      },
+      {
+        "started": "2026-12-14T00:23:25.135300+00:00",
+        "display": "Sun 7:23 PM EST",
+        "trigger": "github-actions",
+        "ok": true,
+        "error": "",
+        "ingested": 0
       },
       {
         "started": "2026-12-13T08:20:20.640385+00:00",
@@ -3734,14 +2485,6 @@
       {
         "started": "2026-12-10T04:58:56.897547+00:00",
         "display": "Wed 11:58 PM EST",
-        "trigger": "github-actions",
-        "ok": true,
-        "error": "",
-        "ingested": 0
-      },
-      {
-        "started": "2026-12-09T14:00:09.371070+00:00",
-        "display": "Wed 9:00 AM EST",
         "trigger": "github-actions",
         "ok": true,
         "error": "",
