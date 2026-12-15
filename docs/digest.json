@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:10:03.523378+00:00",
+  "generated_at": "2026-12-15T12:25:40.692918+00:00",
   "video_count": 0,
   "videos": [],
   "aggregate": {
@@ -67,6 +67,25 @@
     }
   },
   "catalysts": [
+    {
+      "event_id": "cat_2d2a14fdf71b02",
+      "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
+      "source": "SEC Press Releases",
+      "published": "2026-12-14T11:45:00-05:00",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+      "category": "regulatory",
+      "body_chars": 0,
+      "has_body": false,
+      "findings": {
+        "is_market_relevant": false,
+        "event_type": "regulatory_action",
+        "summary": "The SEC approved the 2027 budget and accounting support fee for the PCAOB. The announcement retrieved contains only a headline and no body text.",
+        "companies": [],
+        "direction": "unclear",
+        "materiality": 1
+      },
+      "_state": "new"
+    },
     {
       "event_id": "cat_642ff535958a34",
       "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
@@ -220,163 +239,6 @@
         ]
       },
       "_state": "seen"
-    },
-    {
-      "event_id": "cat_2b178669f755af",
-      "title": "Ageless Center of Regenerative & Wellness Medicine Inc. DBA Stem Cell Center of Georgia LLC DBA Ageless Wellness Center - 703400 - 10/28/2026",
-      "source": "FDA Biologics and Vaccines",
-      "published": "2026-12-08T09:20:06-05:00",
-      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ageless-center-regenerative-wellness-medicine-inc-dba-stem-cell-center-georgia-llc-dba-ageless",
-      "category": "regulatory",
-      "body_chars": 11406,
-      "has_body": true,
-      "findings": {
-        "is_market_relevant": false,
-        "event_type": "enforcement",
-        "summary": "FDA CBER issued a warning letter to Ageless Center of Regenerative & Wellness Medicine (dba Stem Cell Center of Georgia / Ageless Wellness Center) alleging that its unapproved adipose-derived stromal vascular fraction product, marketed as stem cell therapy, is an unlicensed, misbranded biologic/drug. The letter requires a written response within 15 working days.",
-        "companies": [
-          {
-            "company": "Ageless Center of Regenerative & Wellness Medicine Inc. (dba Stem Cell Center of Georgia LLC / Ageless Wellness Center)",
-            "ticker": "",
-            "role": "subject"
-          },
-          {
-            "company": "Cell Surgical Network",
-            "ticker": "",
-            "role": "partner"
-          }
-        ],
-        "direction": "likely_negative",
-        "materiality": 1,
-        "scheduled_date": ""
-      },
-      "_state": "seen"
-    },
-    {
-      "event_id": "cat_eb73433af6acc7",
-      "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
-      "source": "SEC Press Releases",
-      "published": "2026-12-08T09:06:33-05:00",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
-      "category": "regulatory",
-      "body_chars": 0,
-      "has_body": false,
-      "findings": {
-        "is_market_relevant": true,
-        "event_type": "regulatory_action",
-        "summary": "The SEC announced a proposal to amend broker-dealer financial responsibility requirements for crypto assets. Only the headline was retrieved, so the specific provisions are not confirmed.",
-        "companies": [],
-        "direction": "unclear",
-        "materiality": 2,
-        "affected_sectors": [
-          "broker-dealers",
-          "crypto assets",
-          "financial services"
-        ]
-      },
-      "_state": "seen"
-    },
-    {
-      "event_id": "cat_56544eb08f587a",
-      "title": "A Rare Convergence: Why the Time is Now for FDA’s New Rare Disease Framework",
-      "source": "FDA Drugs",
-      "published": "2026-12-08T07:54:21-05:00",
-      "url": "http://www.fda.gov/news-events/fda-voices/rare-convergence-why-time-now-fdas-new-rare-disease-framework",
-      "category": "regulatory",
-      "body_chars": 19692,
-      "has_body": true,
-      "findings": {
-        "is_market_relevant": true,
-        "event_type": "regulatory_action",
-        "summary": "FDA leaders (CDER, CBER, and the Rare Disease Innovation Hub) published an article describing the agency's new Rare Disease Framework Initiative, which aims to coordinate rare disease reviews across centers, embed fit-for-purpose evidence standards, and use patient input and flexible trial designs. The piece sets out goals and commitments but does not announce a specific approval, rule, or company action.",
-        "companies": [],
-        "direction": "unclear",
-        "materiality": 3
-      },
-      "_state": "seen"
-    },
-    {
-      "event_id": "cat_56544eb08f587a",
-      "title": "A Rare Convergence: Why the Time is Now for FDA’s New Rare Disease Framework",
-      "source": "FDA Biologics and Vaccines",
-      "published": "2026-12-08T07:54:21-05:00",
-      "url": "http://www.fda.gov/news-events/fda-voices/rare-convergence-why-time-now-fdas-new-rare-disease-framework",
-      "category": "regulatory",
-      "body_chars": 19692,
-      "has_body": true,
-      "findings": {
-        "affected_sectors": [
-          "biotechnology",
-          "pharmaceuticals",
-          "rare disease therapeutics",
-          "gene therapy"
-        ],
-        "direction": "unclear",
-        "event_type": "regulatory_action",
-        "is_market_relevant": true,
-        "materiality": 3,
-        "summary": "FDA leaders (CDER, CBER, and the Rare Disease Innovation Hub) published an article describing the agency's Rare Disease Framework Initiative, which aims to coordinate rare-disease reviews across centers, use fit-for-purpose evidence standards, and possibly revise regulations. The piece is explanatory and does not announce a specific approval, rule, or deadline.",
-        "companies": []
-      },
-      "_state": "seen"
-    },
-    {
-      "event_id": "cat_b75bee7d6af1ec",
-      "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
-      "source": "SEC Press Releases",
-      "published": "2026-12-08T07:10:05-05:00",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
-      "category": "regulatory",
-      "body_chars": 0,
-      "has_body": false,
-      "findings": {
-        "affected_sectors": [
-          "financial services"
-        ],
-        "companies": [],
-        "direction": "unclear",
-        "event_type": "enforcement",
-        "is_market_relevant": true,
-        "materiality": 2,
-        "summary": "The SEC announced charges against 26 individuals and 8 foreign and U.S.-based entities in a cross-border enforcement effort. No body text was retrieved, so the named parties and specific conduct are not known from this item."
-      },
-      "_state": "seen"
-    },
-    {
-      "event_id": "cat_06a803f4e52eab",
-      "title": "Gland Pharma Ltd. Issues Voluntary Nationwide Recall for Phytonadione Injectable Emulsion, USP 10 mg/mL, Single-Dose Ampul, 1 mL Due To Ampuls Breaking And Shattering Upon Opening",
-      "source": "FDA MedWatch Safety Alerts",
-      "published": "2026-12-08T00:00:00-05:00",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gland-pharma-ltd-issues-voluntary-nationwide-recall-phytonadione-injectable-emulsion-usp-10-mgml",
-      "category": "regulatory",
-      "body_chars": 4530,
-      "has_body": true,
-      "findings": {
-        "is_market_relevant": true,
-        "event_type": "recall_safety",
-        "summary": "Gland Pharma Ltd. is voluntarily recalling two batches (G2710017, G2710018) of Phytonadione Injectable Emulsion USP 10 mg/mL, 1 mL single-dose ampuls, distributed in the US by Glenmark Pharmaceuticals, because ampuls can break or shatter on opening. Sixteen complaints were received, including five reports of cuts or lacerations to healthcare personnel.",
-        "companies": [
-          {
-            "company": "Gland Pharma Ltd.",
-            "ticker": "",
-            "role": "subject"
-          },
-          {
-            "company": "Glenmark Pharmaceuticals Inc., USA",
-            "ticker": "",
-            "role": "partner"
-          }
-        ],
-        "direction": "likely_negative",
-        "materiality": 2,
-        "scheduled_date": "",
-        "affected_sectors": [
-          "Pharmaceuticals",
-          "Generic injectables",
-          "Healthcare"
-        ]
-      },
-      "_state": "seen"
     }
   ],
   "ledger": {},
@@ -423,7 +285,7 @@
       "180": 0
     },
     "price_feed_healthy": true,
-    "last_run": "2026-12-14T15:10:03.628177+00:00",
+    "last_run": "2026-12-15T12:25:40.773849+00:00",
     "warning": "",
     "note": "Statistical conclusions need a few hundred resolved signals. At the 7-day horizon there are 159."
   },
@@ -437,8 +299,8 @@
     "diagnostics": [
       {
         "ticker": "SPY",
-        "bars": 1255,
-        "range": "2021-12-14 .. 2026-12-14",
+        "bars": 1254,
+        "range": "2021-12-15 .. 2026-12-14",
         "missing_fields": [],
         "usable": true,
         "last_fired": {
@@ -449,8 +311,8 @@
       },
       {
         "ticker": "QQQ",
-        "bars": 1255,
-        "range": "2021-12-14 .. 2026-12-14",
+        "bars": 1254,
+        "range": "2021-12-15 .. 2026-12-14",
         "missing_fields": [],
         "usable": true,
         "last_fired": {
@@ -493,7 +355,27 @@
     "caveat": "Research priority order, not a trade signal. No component has been validated against realised outcomes yet."
   },
   "catalyst_changes": {
-    "new": [],
+    "new": [
+      {
+        "event_id": "cat_2d2a14fdf71b02",
+        "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
+        "source": "SEC Press Releases",
+        "published": "2026-12-14T11:45:00-05:00",
+        "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+        "category": "regulatory",
+        "body_chars": 0,
+        "has_body": false,
+        "findings": {
+          "is_market_relevant": false,
+          "event_type": "regulatory_action",
+          "summary": "The SEC approved the 2027 budget and accounting support fee for the PCAOB. The announcement retrieved contains only a headline and no body text.",
+          "companies": [],
+          "direction": "unclear",
+          "materiality": 1
+        },
+        "_state": "new"
+      }
+    ],
     "updated": [],
     "unchanged": [
       {
@@ -649,169 +531,12 @@
           ]
         },
         "_state": "seen"
-      },
-      {
-        "event_id": "cat_2b178669f755af",
-        "title": "Ageless Center of Regenerative & Wellness Medicine Inc. DBA Stem Cell Center of Georgia LLC DBA Ageless Wellness Center - 703400 - 10/28/2026",
-        "source": "FDA Biologics and Vaccines",
-        "published": "2026-12-08T09:20:06-05:00",
-        "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ageless-center-regenerative-wellness-medicine-inc-dba-stem-cell-center-georgia-llc-dba-ageless",
-        "category": "regulatory",
-        "body_chars": 11406,
-        "has_body": true,
-        "findings": {
-          "is_market_relevant": false,
-          "event_type": "enforcement",
-          "summary": "FDA CBER issued a warning letter to Ageless Center of Regenerative & Wellness Medicine (dba Stem Cell Center of Georgia / Ageless Wellness Center) alleging that its unapproved adipose-derived stromal vascular fraction product, marketed as stem cell therapy, is an unlicensed, misbranded biologic/drug. The letter requires a written response within 15 working days.",
-          "companies": [
-            {
-              "company": "Ageless Center of Regenerative & Wellness Medicine Inc. (dba Stem Cell Center of Georgia LLC / Ageless Wellness Center)",
-              "ticker": "",
-              "role": "subject"
-            },
-            {
-              "company": "Cell Surgical Network",
-              "ticker": "",
-              "role": "partner"
-            }
-          ],
-          "direction": "likely_negative",
-          "materiality": 1,
-          "scheduled_date": ""
-        },
-        "_state": "seen"
-      },
-      {
-        "event_id": "cat_eb73433af6acc7",
-        "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
-        "source": "SEC Press Releases",
-        "published": "2026-12-08T09:06:33-05:00",
-        "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
-        "category": "regulatory",
-        "body_chars": 0,
-        "has_body": false,
-        "findings": {
-          "is_market_relevant": true,
-          "event_type": "regulatory_action",
-          "summary": "The SEC announced a proposal to amend broker-dealer financial responsibility requirements for crypto assets. Only the headline was retrieved, so the specific provisions are not confirmed.",
-          "companies": [],
-          "direction": "unclear",
-          "materiality": 2,
-          "affected_sectors": [
-            "broker-dealers",
-            "crypto assets",
-            "financial services"
-          ]
-        },
-        "_state": "seen"
-      },
-      {
-        "event_id": "cat_56544eb08f587a",
-        "title": "A Rare Convergence: Why the Time is Now for FDA’s New Rare Disease Framework",
-        "source": "FDA Drugs",
-        "published": "2026-12-08T07:54:21-05:00",
-        "url": "http://www.fda.gov/news-events/fda-voices/rare-convergence-why-time-now-fdas-new-rare-disease-framework",
-        "category": "regulatory",
-        "body_chars": 19692,
-        "has_body": true,
-        "findings": {
-          "is_market_relevant": true,
-          "event_type": "regulatory_action",
-          "summary": "FDA leaders (CDER, CBER, and the Rare Disease Innovation Hub) published an article describing the agency's new Rare Disease Framework Initiative, which aims to coordinate rare disease reviews across centers, embed fit-for-purpose evidence standards, and use patient input and flexible trial designs. The piece sets out goals and commitments but does not announce a specific approval, rule, or company action.",
-          "companies": [],
-          "direction": "unclear",
-          "materiality": 3
-        },
-        "_state": "seen"
-      },
-      {
-        "event_id": "cat_56544eb08f587a",
-        "title": "A Rare Convergence: Why the Time is Now for FDA’s New Rare Disease Framework",
-        "source": "FDA Biologics and Vaccines",
-        "published": "2026-12-08T07:54:21-05:00",
-        "url": "http://www.fda.gov/news-events/fda-voices/rare-convergence-why-time-now-fdas-new-rare-disease-framework",
-        "category": "regulatory",
-        "body_chars": 19692,
-        "has_body": true,
-        "findings": {
-          "affected_sectors": [
-            "biotechnology",
-            "pharmaceuticals",
-            "rare disease therapeutics",
-            "gene therapy"
-          ],
-          "direction": "unclear",
-          "event_type": "regulatory_action",
-          "is_market_relevant": true,
-          "materiality": 3,
-          "summary": "FDA leaders (CDER, CBER, and the Rare Disease Innovation Hub) published an article describing the agency's Rare Disease Framework Initiative, which aims to coordinate rare-disease reviews across centers, use fit-for-purpose evidence standards, and possibly revise regulations. The piece is explanatory and does not announce a specific approval, rule, or deadline.",
-          "companies": []
-        },
-        "_state": "seen"
-      },
-      {
-        "event_id": "cat_b75bee7d6af1ec",
-        "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
-        "source": "SEC Press Releases",
-        "published": "2026-12-08T07:10:05-05:00",
-        "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
-        "category": "regulatory",
-        "body_chars": 0,
-        "has_body": false,
-        "findings": {
-          "affected_sectors": [
-            "financial services"
-          ],
-          "companies": [],
-          "direction": "unclear",
-          "event_type": "enforcement",
-          "is_market_relevant": true,
-          "materiality": 2,
-          "summary": "The SEC announced charges against 26 individuals and 8 foreign and U.S.-based entities in a cross-border enforcement effort. No body text was retrieved, so the named parties and specific conduct are not known from this item."
-        },
-        "_state": "seen"
-      },
-      {
-        "event_id": "cat_06a803f4e52eab",
-        "title": "Gland Pharma Ltd. Issues Voluntary Nationwide Recall for Phytonadione Injectable Emulsion, USP 10 mg/mL, Single-Dose Ampul, 1 mL Due To Ampuls Breaking And Shattering Upon Opening",
-        "source": "FDA MedWatch Safety Alerts",
-        "published": "2026-12-08T00:00:00-05:00",
-        "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gland-pharma-ltd-issues-voluntary-nationwide-recall-phytonadione-injectable-emulsion-usp-10-mgml",
-        "category": "regulatory",
-        "body_chars": 4530,
-        "has_body": true,
-        "findings": {
-          "is_market_relevant": true,
-          "event_type": "recall_safety",
-          "summary": "Gland Pharma Ltd. is voluntarily recalling two batches (G2710017, G2710018) of Phytonadione Injectable Emulsion USP 10 mg/mL, 1 mL single-dose ampuls, distributed in the US by Glenmark Pharmaceuticals, because ampuls can break or shatter on opening. Sixteen complaints were received, including five reports of cuts or lacerations to healthcare personnel.",
-          "companies": [
-            {
-              "company": "Gland Pharma Ltd.",
-              "ticker": "",
-              "role": "subject"
-            },
-            {
-              "company": "Glenmark Pharmaceuticals Inc., USA",
-              "ticker": "",
-              "role": "partner"
-            }
-          ],
-          "direction": "likely_negative",
-          "materiality": 2,
-          "scheduled_date": "",
-          "affected_sectors": [
-            "Pharmaceuticals",
-            "Generic injectables",
-            "Healthcare"
-          ]
-        },
-        "_state": "seen"
       }
     ],
     "counts": {
-      "new": 0,
+      "new": 1,
       "updated": 0,
-      "unchanged": 13
+      "unchanged": 7
     },
     "known_events": 204,
     "note": "Freshness is measured against our own record, not against a publication date. An event is new because we have never stored it, not because it was published recently."
@@ -1212,21 +937,21 @@
       "META": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NVDA": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "TSLA": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
@@ -1240,35 +965,35 @@
       "AAPL": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "LRCX": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NFLX": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "MSFT": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "IBM": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
@@ -1282,224 +1007,224 @@
       "AMD": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "GOOGL": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "T": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "TMUS": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "WDC": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "AXP": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "BE": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "UBER": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NCLH": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "HOOD": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "AMZN": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CVX": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "ORCL": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "VZ": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "XOM": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "TTWO": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "STX": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "SBUX": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "LLY": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "KO": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "KLAC": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CAT": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "V": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "SPGI": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "ADP": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "VRT": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "COR": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CGNX": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NOK": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CHPT": {
         "status": "degraded",
         "detail": "2 move(s) >=35% - possible unadjusted split",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "QQQ": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "SPY": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1255,
+        "bars": 1254,
         "feed": "yfinance",
         "provider": "yfinance"
       }
@@ -1519,7 +1244,7 @@
           "ticker": "META",
           "state": "resolved",
           "why": "",
-          "age_days": 49,
+          "age_days": 50,
           "return_pct": -1.64,
           "relative": {
             "qqq_pct": 1.271,
@@ -1533,7 +1258,7 @@
           "ticker": "NVDA",
           "state": "resolved",
           "why": "",
-          "age_days": 49,
+          "age_days": 50,
           "return_pct": 0.9,
           "relative": {
             "qqq_pct": 1.271,
@@ -1547,7 +1272,7 @@
           "ticker": "TSLA",
           "state": "resolved",
           "why": "",
-          "age_days": 49,
+          "age_days": 50,
           "return_pct": 4.04,
           "relative": {
             "qqq_pct": 1.271,
@@ -1561,7 +1286,7 @@
           "ticker": "CRWV",
           "state": "resolved",
           "why": "",
-          "age_days": 49,
+          "age_days": 50,
           "return_pct": 7.94,
           "relative": {
             "qqq_pct": 1.271,
@@ -1575,7 +1300,7 @@
           "ticker": "AAPL",
           "state": "resolved",
           "why": "",
-          "age_days": 49,
+          "age_days": 50,
           "return_pct": 0.93,
           "relative": {
             "qqq_pct": 1.271,
@@ -1589,7 +1314,7 @@
           "ticker": "LRCX",
           "state": "resolved",
           "why": "",
-          "age_days": 49,
+          "age_days": 50,
           "return_pct": 1.41,
           "relative": {
             "qqq_pct": 1.271,
@@ -1603,7 +1328,7 @@
           "ticker": "NFLX",
           "state": "resolved",
           "why": "",
-          "age_days": 49,
+          "age_days": 50,
           "return_pct": -2.16,
           "relative": {
             "qqq_pct": 1.271,
@@ -1617,7 +1342,7 @@
           "ticker": "MSFT",
           "state": "resolved",
           "why": "",
-          "age_days": 49,
+          "age_days": 50,
           "return_pct": -0.24,
           "relative": {
             "qqq_pct": 1.271,
@@ -1631,7 +1356,7 @@
           "ticker": "IBM",
           "state": "resolved",
           "why": "",
-          "age_days": 49,
+          "age_days": 50,
           "return_pct": -1.26,
           "relative": {
             "qqq_pct": 1.271,
@@ -1645,7 +1370,7 @@
           "ticker": "NBIS",
           "state": "resolved",
           "why": "",
-          "age_days": 49,
+          "age_days": 50,
           "return_pct": 11.22,
           "relative": {
             "qqq_pct": 1.271,
@@ -1659,7 +1384,7 @@
           "ticker": "AMD",
           "state": "resolved",
           "why": "",
-          "age_days": 49,
+          "age_days": 50,
           "return_pct": 5.45,
           "relative": {
             "qqq_pct": 1.271,
@@ -1673,7 +1398,7 @@
           "ticker": "GOOGL",
           "state": "resolved",
           "why": "",
-          "age_days": 49,
+          "age_days": 50,
           "return_pct": 1.19,
           "relative": {
             "qqq_pct": 1.271,
@@ -1689,74 +1414,74 @@
         {
           "ticker": "SOFI",
           "state": "stale",
-          "why": "never measured, 49d old",
-          "age_days": 49
+          "why": "never measured, 50d old",
+          "age_days": 50
         },
         {
           "ticker": "RDDT",
           "state": "stale",
-          "why": "never measured, 49d old",
-          "age_days": 49
+          "why": "never measured, 50d old",
+          "age_days": 50
         },
         {
           "ticker": "NOW",
           "state": "stale",
-          "why": "never measured, 49d old",
-          "age_days": 49
+          "why": "never measured, 50d old",
+          "age_days": 50
         },
         {
           "ticker": "SNDK",
           "state": "stale",
-          "why": "never measured, 49d old",
-          "age_days": 49
+          "why": "never measured, 50d old",
+          "age_days": 50
         },
         {
           "ticker": "SMH",
           "state": "stale",
-          "why": "never measured, 49d old",
-          "age_days": 49
+          "why": "never measured, 50d old",
+          "age_days": 50
         },
         {
           "ticker": "QS",
           "state": "stale",
-          "why": "never measured, 49d old",
-          "age_days": 49
+          "why": "never measured, 50d old",
+          "age_days": 50
         },
         {
           "ticker": "CRWD",
           "state": "stale",
-          "why": "never measured, 49d old",
-          "age_days": 49
+          "why": "never measured, 50d old",
+          "age_days": 50
         },
         {
           "ticker": "CPAY",
           "state": "stale",
-          "why": "never measured, 49d old",
-          "age_days": 49
+          "why": "never measured, 50d old",
+          "age_days": 50
         },
         {
           "ticker": "MRNA",
           "state": "stale",
-          "why": "never measured, 49d old",
-          "age_days": 49
+          "why": "never measured, 50d old",
+          "age_days": 50
         },
         {
           "ticker": "DECK",
           "state": "stale",
-          "why": "never measured, 49d old",
-          "age_days": 49
+          "why": "never measured, 50d old",
+          "age_days": 50
         },
         {
           "ticker": "NEM",
           "state": "stale",
-          "why": "never measured, 49d old",
-          "age_days": 49
+          "why": "never measured, 50d old",
+          "age_days": 50
         },
         {
           "ticker": "OMC",
           "state": "stale",
-          "why": "never measured, 49d old",
-          "age_days": 49
+          "why": "never measured, 50d old",
+          "age_days": 50
         }
       ],
       "unpriceable": [
@@ -1764,37 +1489,37 @@
           "ticker": "ETH",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 49
+          "age_days": 50
         },
         {
           "ticker": "BTC",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 49
+          "age_days": 50
         },
         {
           "ticker": "HYPE",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 49
+          "age_days": 50
         },
         {
           "ticker": "ETH",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 44
+          "age_days": 45
         },
         {
           "ticker": "BTC",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 44
+          "age_days": 45
         },
         {
           "ticker": "HYPE",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 44
+          "age_days": 45
         }
       ],
       "failed": []
@@ -1936,6 +1661,37 @@
     "priority": [],
     "archive": [
       {
+        "event_id": "cat_2d2a14fdf71b02",
+        "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
+        "source": "SEC Press Releases",
+        "published": "2026-12-14T11:45:00-05:00",
+        "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+        "category": "regulatory",
+        "body_chars": 0,
+        "has_body": false,
+        "findings": {
+          "is_market_relevant": false,
+          "event_type": "regulatory_action",
+          "summary": "The SEC approved the 2027 budget and accounting support fee for the PCAOB. The announcement retrieved contains only a headline and no body text.",
+          "companies": [],
+          "direction": "unclear",
+          "materiality": 1
+        },
+        "_state": "new",
+        "_radar": {
+          "bucket": "archive",
+          "reason": "no verified public company behind it",
+          "verified": [],
+          "evidence": {
+            "primary": false,
+            "grade": "headline only",
+            "why": "the announcement body was never retrieved; only the headline is known"
+          },
+          "materiality": 1,
+          "age_days": 0.8205500710763888
+        }
+      },
+      {
         "event_id": "cat_642ff535958a34",
         "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
         "source": "SEC Press Releases",
@@ -1968,7 +1724,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 2.8409672384722224
+          "age_days": 3.7268000710763887
         }
       },
       {
@@ -1999,7 +1755,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 1,
-          "age_days": 2.897136219953704
+          "age_days": 3.78296905255787
         }
       },
       {
@@ -2030,7 +1786,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 1,
-          "age_days": 2.9534672384722223
+          "age_days": 3.8393000710763885
         }
       },
       {
@@ -2061,7 +1817,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 1,
-          "age_days": 2.9932126088425925
+          "age_days": 3.8790454414467592
         }
       },
       {
@@ -2097,7 +1853,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 4.009717238472223
+          "age_days": 4.895550071076388
         }
       },
       {
@@ -2135,7 +1891,7 @@
             "why": "1017 characters of announcement text"
           },
           "materiality": 5,
-          "age_days": 4.840967238472222
+          "age_days": 5.726800071076388
         }
       },
       {
@@ -2170,238 +1926,43 @@
             "why": "418 characters of announcement text"
           },
           "materiality": 3,
-          "age_days": 4.840967238472222
-        }
-      },
-      {
-        "event_id": "cat_2b178669f755af",
-        "title": "Ageless Center of Regenerative & Wellness Medicine Inc. DBA Stem Cell Center of Georgia LLC DBA Ageless Wellness Center - 703400 - 10/28/2026",
-        "source": "FDA Biologics and Vaccines",
-        "published": "2026-12-08T09:20:06-05:00",
-        "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ageless-center-regenerative-wellness-medicine-inc-dba-stem-cell-center-georgia-llc-dba-ageless",
-        "category": "regulatory",
-        "body_chars": 11406,
-        "has_body": true,
-        "findings": {
-          "is_market_relevant": false,
-          "event_type": "enforcement",
-          "summary": "FDA CBER issued a warning letter to Ageless Center of Regenerative & Wellness Medicine (dba Stem Cell Center of Georgia / Ageless Wellness Center) alleging that its unapproved adipose-derived stromal vascular fraction product, marketed as stem cell therapy, is an unlicensed, misbranded biologic/drug. The letter requires a written response within 15 working days.",
-          "companies": [
-            {
-              "company": "Ageless Center of Regenerative & Wellness Medicine Inc. (dba Stem Cell Center of Georgia LLC / Ageless Wellness Center)",
-              "ticker": "",
-              "role": "subject"
-            },
-            {
-              "company": "Cell Surgical Network",
-              "ticker": "",
-              "role": "partner"
-            }
-          ],
-          "direction": "likely_negative",
-          "materiality": 1,
-          "scheduled_date": ""
-        },
-        "_state": "seen",
-        "_radar": {
-          "bucket": "archive",
-          "reason": "no verified public company behind it",
-          "verified": [],
-          "evidence": {
-            "primary": true,
-            "grade": "body read",
-            "why": "11406 characters of announcement text"
-          },
-          "materiality": 1,
-          "age_days": 6.035342238472222
-        }
-      },
-      {
-        "event_id": "cat_eb73433af6acc7",
-        "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
-        "source": "SEC Press Releases",
-        "published": "2026-12-08T09:06:33-05:00",
-        "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
-        "category": "regulatory",
-        "body_chars": 0,
-        "has_body": false,
-        "findings": {
-          "is_market_relevant": true,
-          "event_type": "regulatory_action",
-          "summary": "The SEC announced a proposal to amend broker-dealer financial responsibility requirements for crypto assets. Only the headline was retrieved, so the specific provisions are not confirmed.",
-          "companies": [],
-          "direction": "unclear",
-          "materiality": 2,
-          "affected_sectors": [
-            "broker-dealers",
-            "crypto assets",
-            "financial services"
-          ]
-        },
-        "_state": "seen",
-        "_radar": {
-          "bucket": "archive",
-          "reason": "no verified public company behind it",
-          "verified": [],
-          "evidence": {
-            "primary": false,
-            "grade": "headline only",
-            "why": "the announcement body was never retrieved; only the headline is known"
-          },
-          "materiality": 2,
-          "age_days": 6.044751960694445
-        }
-      },
-      {
-        "event_id": "cat_56544eb08f587a",
-        "title": "A Rare Convergence: Why the Time is Now for FDA’s New Rare Disease Framework",
-        "source": "FDA Drugs",
-        "published": "2026-12-08T07:54:21-05:00",
-        "url": "http://www.fda.gov/news-events/fda-voices/rare-convergence-why-time-now-fdas-new-rare-disease-framework",
-        "category": "regulatory",
-        "body_chars": 19692,
-        "has_body": true,
-        "findings": {
-          "is_market_relevant": true,
-          "event_type": "regulatory_action",
-          "summary": "FDA leaders (CDER, CBER, and the Rare Disease Innovation Hub) published an article describing the agency's new Rare Disease Framework Initiative, which aims to coordinate rare disease reviews across centers, embed fit-for-purpose evidence standards, and use patient input and flexible trial designs. The piece sets out goals and commitments but does not announce a specific approval, rule, or company action.",
-          "companies": [],
-          "direction": "unclear",
-          "materiality": 3
-        },
-        "_state": "seen",
-        "_duplicates": [
-          "FDA Biologics and Vaccines"
-        ],
-        "_radar": {
-          "bucket": "archive",
-          "reason": "no verified public company behind it",
-          "verified": [],
-          "evidence": {
-            "primary": true,
-            "grade": "body read",
-            "why": "19692 characters of announcement text"
-          },
-          "materiality": 3,
-          "age_days": 6.094890849583333
-        }
-      },
-      {
-        "event_id": "cat_b75bee7d6af1ec",
-        "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
-        "source": "SEC Press Releases",
-        "published": "2026-12-08T07:10:05-05:00",
-        "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
-        "category": "regulatory",
-        "body_chars": 0,
-        "has_body": false,
-        "findings": {
-          "affected_sectors": [
-            "financial services"
-          ],
-          "companies": [],
-          "direction": "unclear",
-          "event_type": "enforcement",
-          "is_market_relevant": true,
-          "materiality": 2,
-          "summary": "The SEC announced charges against 26 individuals and 8 foreign and U.S.-based entities in a cross-border enforcement effort. No body text was retrieved, so the named parties and specific conduct are not known from this item."
-        },
-        "_state": "seen",
-        "_radar": {
-          "bucket": "archive",
-          "reason": "no verified public company behind it",
-          "verified": [],
-          "evidence": {
-            "primary": false,
-            "grade": "headline only",
-            "why": "the announcement body was never retrieved; only the headline is known"
-          },
-          "materiality": 2,
-          "age_days": 6.1256315903240734
-        }
-      },
-      {
-        "event_id": "cat_06a803f4e52eab",
-        "title": "Gland Pharma Ltd. Issues Voluntary Nationwide Recall for Phytonadione Injectable Emulsion, USP 10 mg/mL, Single-Dose Ampul, 1 mL Due To Ampuls Breaking And Shattering Upon Opening",
-        "source": "FDA MedWatch Safety Alerts",
-        "published": "2026-12-08T00:00:00-05:00",
-        "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gland-pharma-ltd-issues-voluntary-nationwide-recall-phytonadione-injectable-emulsion-usp-10-mgml",
-        "category": "regulatory",
-        "body_chars": 4530,
-        "has_body": true,
-        "findings": {
-          "is_market_relevant": true,
-          "event_type": "recall_safety",
-          "summary": "Gland Pharma Ltd. is voluntarily recalling two batches (G2710017, G2710018) of Phytonadione Injectable Emulsion USP 10 mg/mL, 1 mL single-dose ampuls, distributed in the US by Glenmark Pharmaceuticals, because ampuls can break or shatter on opening. Sixteen complaints were received, including five reports of cuts or lacerations to healthcare personnel.",
-          "companies": [
-            {
-              "company": "Gland Pharma Ltd.",
-              "ticker": "",
-              "role": "subject"
-            },
-            {
-              "company": "Glenmark Pharmaceuticals Inc., USA",
-              "ticker": "",
-              "role": "partner"
-            }
-          ],
-          "direction": "likely_negative",
-          "materiality": 2,
-          "scheduled_date": "",
-          "affected_sectors": [
-            "Pharmaceuticals",
-            "Generic injectables",
-            "Healthcare"
-          ]
-        },
-        "_state": "seen",
-        "_radar": {
-          "bucket": "archive",
-          "reason": "no verified public company behind it",
-          "verified": [],
-          "evidence": {
-            "primary": true,
-            "grade": "body read",
-            "why": "4530 characters of announcement text"
-          },
-          "materiality": 2,
-          "age_days": 6.424300571805555
+          "age_days": 5.726800071076388
         }
       }
     ],
     "counts": {
       "upcoming": 0,
       "priority": 0,
-      "archive": 12
+      "archive": 8
     },
-    "duplicates_collapsed": 1,
+    "duplicates_collapsed": 0,
     "headline_only_promoted": 0,
     "primary_source_backed": 0,
     "archive_reasons": {
-      "no verified public company behind it": 12
+      "no verified public company behind it": 8
     },
     "note": "Promotion requires a company that resolves to a listed ticker. Archived events are kept, with the reason they were archived."
   },
   "health": {
     "last_attempt": {
-      "at": "2026-12-14T15:06:38.313636+00:00",
-      "display": "Dec 14, 10:06 AM EST",
+      "at": "2026-12-15T12:22:29.845964+00:00",
+      "display": "Dec 15, 7:22 AM EST",
       "trigger": "github-actions",
       "ok": null,
       "error": "",
-      "age_hours": 0.07257125277777778
+      "age_hours": 0.06824463861111112
     },
     "last_success": {
-      "at": "2026-12-14T00:23:25.135300+00:00",
-      "display": "Dec 13, 7:23 PM EST",
+      "at": "2026-12-14T15:06:38.313636+00:00",
+      "display": "Dec 14, 10:06 AM EST",
       "trigger": "github-actions",
-      "age_hours": 14.792898568333332,
+      "age_hours": 21.33255917416667,
       "ingested": 0
     },
     "stale": true,
     "expected_hours": 6.0,
-    "overdue_hours": 8.8,
-    "stale_message": "No successful ingestion in 14.8h - 8.8h past the expected 6h schedule",
+    "overdue_hours": 15.3,
+    "stale_message": "No successful ingestion in 21.3h - 15.3h past the expected 6h schedule",
     "consecutive_failures": 0,
     "crashed_runs": 0,
     "sources": {
@@ -2413,10 +1974,10 @@
       "newest_ingested_display": "not recorded before this release"
     },
     "market_data": {
-      "attempted": "2026-12-14T15:10:03.628177+00:00",
-      "as_of": "2026-12-14T15:10:03.628177+00:00",
-      "as_of_display": "Dec 14, 10:10 AM EST",
-      "attempted_display": "Dec 14, 10:10 AM EST",
+      "attempted": "2026-12-15T12:25:40.773849+00:00",
+      "as_of": "2026-12-15T12:25:40.773849+00:00",
+      "as_of_display": "Dec 15, 7:25 AM EST",
+      "attempted_display": "Dec 15, 7:25 AM EST",
       "feed_healthy": true,
       "scanned": 2,
       "usable": 2,
@@ -2427,12 +1988,20 @@
     },
     "recent": [
       {
-        "started": "2026-12-14T15:06:38.313636+00:00",
-        "display": "Mon 10:06 AM EST",
+        "started": "2026-12-15T12:22:29.845964+00:00",
+        "display": "Tue 7:22 AM EST",
         "trigger": "github-actions",
         "ok": null,
         "error": "",
         "ingested": null
+      },
+      {
+        "started": "2026-12-14T15:06:38.313636+00:00",
+        "display": "Mon 10:06 AM EST",
+        "trigger": "github-actions",
+        "ok": true,
+        "error": "",
+        "ingested": 0
       },
       {
         "started": "2026-12-14T00:23:25.135300+00:00",
@@ -2477,14 +2046,6 @@
       {
         "started": "2026-12-10T20:39:13.988818+00:00",
         "display": "Thu 3:39 PM EST",
-        "trigger": "github-actions",
-        "ok": true,
-        "error": "",
-        "ingested": 0
-      },
-      {
-        "started": "2026-12-10T04:58:56.897547+00:00",
-        "display": "Wed 11:58 PM EST",
         "trigger": "github-actions",
         "ok": true,
         "error": "",

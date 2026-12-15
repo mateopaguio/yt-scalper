@@ -1,5 +1,23 @@
 [
   {
+    "event_id": "cat_2d2a14fdf71b02",
+    "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
+    "source": "SEC Press Releases",
+    "published": "2026-12-14T11:45:00-05:00",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+    "category": "regulatory",
+    "body_chars": 0,
+    "has_body": false,
+    "findings": {
+      "is_market_relevant": false,
+      "event_type": "regulatory_action",
+      "summary": "The SEC approved the 2027 budget and accounting support fee for the PCAOB. The announcement retrieved contains only a headline and no body text.",
+      "companies": [],
+      "direction": "unclear",
+      "materiality": 1
+    }
+  },
+  {
     "event_id": "cat_642ff535958a34",
     "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
     "source": "SEC Press Releases",
