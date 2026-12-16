@@ -1,5 +1,33 @@
 [
   {
+    "event_id": "cat_5576d54b5e25b8",
+    "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+    "source": "SEC Press Releases",
+    "published": "2026-12-16T09:30:24-05:00",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+    "category": "regulatory",
+    "body_chars": 0,
+    "has_body": false,
+    "findings": {
+      "affected_sectors": [
+        "asset management",
+        "financial services"
+      ],
+      "companies": [
+        {
+          "company": "RTW",
+          "ticker": "",
+          "role": "subject"
+        }
+      ],
+      "direction": "likely_negative",
+      "event_type": "enforcement",
+      "is_market_relevant": true,
+      "materiality": 2,
+      "summary": "The SEC announced charges against investment adviser RTW for repeated beneficial ownership reporting violations during a contested director election. Only the headline was retrieved, so the body text, penalties, and specific facts are not confirmed."
+    }
+  },
+  {
     "event_id": "cat_b18c5060bc1848",
     "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
     "source": "SEC Press Releases",
