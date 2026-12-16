@@ -1,5 +1,26 @@
 [
   {
+    "event_id": "cat_b18c5060bc1848",
+    "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+    "source": "SEC Press Releases",
+    "published": "2026-12-15T13:00:14-05:00",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+    "category": "regulatory",
+    "body_chars": 0,
+    "has_body": false,
+    "findings": {
+      "affected_sectors": [
+        "financial services"
+      ],
+      "companies": [],
+      "direction": "unclear",
+      "event_type": "other",
+      "is_market_relevant": false,
+      "materiality": 1,
+      "summary": "The SEC announced it is hosting an examinations summit with the CFTC, FINRA and NFA. Only the headline was retrieved, so no body text or substantive policy details are available."
+    }
+  },
+  {
     "event_id": "cat_2d2a14fdf71b02",
     "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
     "source": "SEC Press Releases",
