@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:44:34.292944+00:00",
+  "generated_at": "2026-12-17T04:09:52.085657+00:00",
   "video_count": 0,
   "videos": [],
   "aggregate": {
@@ -287,7 +287,7 @@
       "180": 0
     },
     "price_feed_healthy": true,
-    "last_run": "2026-12-16T23:44:34.416155+00:00",
+    "last_run": "2026-12-17T04:09:52.200831+00:00",
     "warning": "",
     "note": "Statistical conclusions need a few hundred resolved signals. At the 7-day horizon there are 159."
   },
@@ -1510,19 +1510,19 @@
           "ticker": "ETH",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 46
+          "age_days": 47
         },
         {
           "ticker": "BTC",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 46
+          "age_days": 47
         },
         {
           "ticker": "HYPE",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 46
+          "age_days": 47
         }
       ],
       "failed": []
@@ -1701,7 +1701,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 0.38549931249999997
+          "age_days": 0.5698096693634259
         }
       },
       {
@@ -1735,7 +1735,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 1,
-          "age_days": 1.2397817199074075
+          "age_days": 1.4240920767708334
         }
       },
       {
@@ -1766,7 +1766,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 1,
-          "age_days": 2.2920270902777777
+          "age_days": 2.4763374471412036
         }
       },
       {
@@ -1802,7 +1802,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 5.198277090277777
+          "age_days": 5.382587447141203
         }
       },
       {
@@ -1833,7 +1833,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 1,
-          "age_days": 5.254446071759259
+          "age_days": 5.438756428622685
         }
       },
       {
@@ -1864,7 +1864,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 1,
-          "age_days": 5.310777090277778
+          "age_days": 5.495087447141203
         }
       },
       {
@@ -1895,7 +1895,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 1,
-          "age_days": 5.350522460648148
+          "age_days": 5.534832817511574
         }
       },
       {
@@ -1931,7 +1931,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 6.367027090277778
+          "age_days": 6.551337447141203
         }
       }
     ],
@@ -1950,24 +1950,24 @@
   },
   "health": {
     "last_attempt": {
-      "at": "2026-12-16T23:41:05.270530+00:00",
-      "display": "Dec 16, 6:41 PM EST",
+      "at": "2026-12-17T04:06:37.953750+00:00",
+      "display": "Dec 16, 11:06 PM EST",
       "trigger": "github-actions",
       "ok": null,
       "error": "",
-      "age_hours": 0.0738530013888889
+      "age_hours": 0.07155621305555555
     },
     "last_success": {
-      "at": "2026-12-16T17:42:59.164230+00:00",
-      "display": "Dec 16, 12:42 PM EST",
+      "at": "2026-12-16T23:41:05.270530+00:00",
+      "display": "Dec 16, 6:41 PM EST",
       "trigger": "github-actions",
-      "age_hours": 6.042215862500001,
+      "age_hours": 4.497301551944444,
       "ingested": 0
     },
-    "stale": true,
+    "stale": false,
     "expected_hours": 6.0,
     "overdue_hours": 0.0,
-    "stale_message": "No successful ingestion in 6.0h - 0.0h past the expected 6h schedule",
+    "stale_message": "",
     "consecutive_failures": 0,
     "crashed_runs": 0,
     "sources": {
@@ -1979,10 +1979,10 @@
       "newest_ingested_display": "not recorded before this release"
     },
     "market_data": {
-      "attempted": "2026-12-16T23:44:34.416155+00:00",
-      "as_of": "2026-12-16T23:44:34.416155+00:00",
-      "as_of_display": "Dec 16, 6:44 PM EST",
-      "attempted_display": "Dec 16, 6:44 PM EST",
+      "attempted": "2026-12-17T04:09:52.200831+00:00",
+      "as_of": "2026-12-17T04:09:52.200831+00:00",
+      "as_of_display": "Dec 16, 11:09 PM EST",
+      "attempted_display": "Dec 16, 11:09 PM EST",
       "feed_healthy": true,
       "scanned": 2,
       "usable": 2,
@@ -1993,12 +1993,20 @@
     },
     "recent": [
       {
-        "started": "2026-12-16T23:41:05.270530+00:00",
-        "display": "Wed 6:41 PM EST",
+        "started": "2026-12-17T04:06:37.953750+00:00",
+        "display": "Wed 11:06 PM EST",
         "trigger": "github-actions",
         "ok": null,
         "error": "",
         "ingested": null
+      },
+      {
+        "started": "2026-12-16T23:41:05.270530+00:00",
+        "display": "Wed 6:41 PM EST",
+        "trigger": "github-actions",
+        "ok": true,
+        "error": "",
+        "ingested": 0
       },
       {
         "started": "2026-12-16T17:42:59.164230+00:00",
@@ -2043,14 +2051,6 @@
       {
         "started": "2026-12-13T08:20:20.640385+00:00",
         "display": "Sun 3:20 AM EST",
-        "trigger": "github-actions",
-        "ok": true,
-        "error": "",
-        "ingested": 0
-      },
-      {
-        "started": "2026-12-12T19:10:35.776863+00:00",
-        "display": "Sat 2:10 PM EST",
         "trigger": "github-actions",
         "ok": true,
         "error": "",
