@@ -1,5 +1,28 @@
 [
   {
+    "event_id": "cat_23c315e3cbccb6",
+    "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+    "source": "SEC Press Releases",
+    "published": "2026-12-18T16:12:39-05:00",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+    "category": "regulatory",
+    "body_chars": 0,
+    "has_body": false,
+    "findings": {
+      "is_market_relevant": true,
+      "event_type": "regulatory_action",
+      "summary": "The SEC announced it has rescinded Regulation NMS Rules 611 (Order Protection Rule) and 610(e). The announcement body text was not retrieved, so only the headline is known.",
+      "companies": [],
+      "direction": "unclear",
+      "materiality": 3,
+      "affected_sectors": [
+        "exchanges",
+        "broker-dealers",
+        "equity market structure"
+      ]
+    }
+  },
+  {
     "event_id": "cat_0f6d24d770e46f",
     "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
     "source": "SEC Press Releases",
