@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:19:26.807097+00:00",
+  "generated_at": "2026-12-19T03:26:45.306943+00:00",
   "video_count": 0,
   "videos": [],
   "aggregate": {
@@ -89,7 +89,7 @@
           "equity market structure"
         ]
       },
-      "_state": "new"
+      "_state": "seen"
     },
     {
       "event_id": "cat_0f6d24d770e46f",
@@ -228,7 +228,7 @@
       "180": 0
     },
     "price_feed_healthy": true,
-    "last_run": "2026-12-18T23:19:26.925891+00:00",
+    "last_run": "2026-12-19T03:26:45.372546+00:00",
     "warning": "",
     "note": "Statistical conclusions need a few hundred resolved signals. At the 7-day horizon there are 159."
   },
@@ -298,7 +298,9 @@
     "caveat": "Research priority order, not a trade signal. No component has been validated against realised outcomes yet."
   },
   "catalyst_changes": {
-    "new": [
+    "new": [],
+    "updated": [],
+    "unchanged": [
       {
         "event_id": "cat_23c315e3cbccb6",
         "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
@@ -321,11 +323,8 @@
             "equity market structure"
           ]
         },
-        "_state": "new"
-      }
-    ],
-    "updated": [],
-    "unchanged": [
+        "_state": "seen"
+      },
       {
         "event_id": "cat_0f6d24d770e46f",
         "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
@@ -420,11 +419,11 @@
       }
     ],
     "counts": {
-      "new": 1,
+      "new": 0,
       "updated": 0,
-      "unchanged": 4
+      "unchanged": 5
     },
-    "known_events": 208,
+    "known_events": 209,
     "note": "Freshness is measured against our own record, not against a publication date. An event is new because we have never stored it, not because it was published recently."
   },
   "funnel": {
@@ -744,8 +743,8 @@
   "pending_count": 8,
   "data_quality": {
     "counts": {
-      "usable": 32,
-      "degraded": 10
+      "usable": 34,
+      "degraded": 8
     },
     "usable": [
       "META",
@@ -760,6 +759,7 @@
       "T",
       "TMUS",
       "WDC",
+      "AXP",
       "UBER",
       "NCLH",
       "HOOD",
@@ -773,6 +773,7 @@
       "LLY",
       "KO",
       "KLAC",
+      "CAT",
       "V",
       "SPGI",
       "ADP",
@@ -795,20 +796,12 @@
         "detail": "2 move(s) >=35% - possible unadjusted split"
       },
       {
-        "ticker": "AXP",
-        "detail": "1 bar(s) dropped: failed the OHLC invariant"
-      },
-      {
         "ticker": "BE",
         "detail": "1 move(s) >=35% - possible unadjusted split"
       },
       {
         "ticker": "ORCL",
         "detail": "1 move(s) >=35% - possible unadjusted split"
-      },
-      {
-        "ticker": "CAT",
-        "detail": "1 bar(s) dropped: failed the OHLC invariant"
       },
       {
         "ticker": "VRT",
@@ -820,7 +813,7 @@
       },
       {
         "ticker": "CHPT",
-        "detail": "1 bar(s) dropped: failed the OHLC invariant; 2 move(s) >=35% - possible unadjusted split"
+        "detail": "2 move(s) >=35% - possible unadjusted split"
       }
     ],
     "unusable": [],
@@ -932,9 +925,9 @@
         "provider": "yfinance"
       },
       "AXP": {
-        "status": "degraded",
-        "detail": "1 bar(s) dropped: failed the OHLC invariant",
-        "bars": 1254,
+        "status": "usable",
+        "detail": "complete",
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
@@ -1044,9 +1037,9 @@
         "provider": "yfinance"
       },
       "CAT": {
-        "status": "degraded",
-        "detail": "1 bar(s) dropped: failed the OHLC invariant",
-        "bars": 1254,
+        "status": "usable",
+        "detail": "complete",
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
@@ -1101,8 +1094,8 @@
       },
       "CHPT": {
         "status": "degraded",
-        "detail": "1 bar(s) dropped: failed the OHLC invariant; 2 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "detail": "2 move(s) >=35% - possible unadjusted split",
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
@@ -1399,19 +1392,19 @@
           "ticker": "ETH",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 48
+          "age_days": 49
         },
         {
           "ticker": "BTC",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 48
+          "age_days": 49
         },
         {
           "ticker": "HYPE",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 48
+          "age_days": 49
         }
       ],
       "failed": []
@@ -1574,7 +1567,7 @@
             "equity market structure"
           ]
         },
-        "_state": "new",
+        "_state": "seen",
         "_radar": {
           "bucket": "archive",
           "reason": "no verified public company behind it",
@@ -1585,7 +1578,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 3,
-          "age_days": 0.08873671028935184
+          "age_days": 0.26044133685185183
         }
       },
       {
@@ -1619,7 +1612,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 0.3961325436226852
+          "age_days": 0.5678371701851852
         }
       },
       {
@@ -1660,7 +1653,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 2.3680769880671297
+          "age_days": 2.5397816146296295
         }
       },
       {
@@ -1694,7 +1687,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 1,
-          "age_days": 3.222359395474537
+          "age_days": 3.394064022037037
         }
       },
       {
@@ -1725,7 +1718,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 1,
-          "age_days": 4.274604765844908
+          "age_days": 4.446309392407407
         }
       }
     ],
@@ -1744,18 +1737,18 @@
   },
   "health": {
     "last_attempt": {
-      "at": "2026-12-18T23:16:00.680133+00:00",
-      "display": "Dec 18, 6:16 PM EST",
+      "at": "2026-12-19T03:23:28.226343+00:00",
+      "display": "Dec 18, 10:23 PM EST",
       "trigger": "github-actions",
       "ok": null,
       "error": "",
-      "age_hours": 0.07365897333333334
+      "age_hours": 0.07025159305555555
     },
     "last_success": {
-      "at": "2026-12-18T19:24:04.016909+00:00",
-      "display": "Dec 18, 2:24 PM EST",
+      "at": "2026-12-18T23:16:00.680133+00:00",
+      "display": "Dec 18, 6:16 PM EST",
       "trigger": "github-actions",
-      "age_hours": 3.9393987577777776,
+      "age_hours": 4.194569984722222,
       "ingested": 0
     },
     "stale": false,
@@ -1773,10 +1766,10 @@
       "newest_ingested_display": "not recorded before this release"
     },
     "market_data": {
-      "attempted": "2026-12-18T23:19:26.925891+00:00",
-      "as_of": "2026-12-18T23:19:26.925891+00:00",
-      "as_of_display": "Dec 18, 6:19 PM EST",
-      "attempted_display": "Dec 18, 6:19 PM EST",
+      "attempted": "2026-12-19T03:26:45.372546+00:00",
+      "as_of": "2026-12-19T03:26:45.372546+00:00",
+      "as_of_display": "Dec 18, 10:26 PM EST",
+      "attempted_display": "Dec 18, 10:26 PM EST",
       "feed_healthy": true,
       "scanned": 2,
       "usable": 2,
@@ -1787,12 +1780,20 @@
     },
     "recent": [
       {
-        "started": "2026-12-18T23:16:00.680133+00:00",
-        "display": "Fri 6:16 PM EST",
+        "started": "2026-12-19T03:23:28.226343+00:00",
+        "display": "Fri 10:23 PM EST",
         "trigger": "github-actions",
         "ok": null,
         "error": "",
         "ingested": null
+      },
+      {
+        "started": "2026-12-18T23:16:00.680133+00:00",
+        "display": "Fri 6:16 PM EST",
+        "trigger": "github-actions",
+        "ok": true,
+        "error": "",
+        "ingested": 0
       },
       {
         "started": "2026-12-18T19:24:04.016909+00:00",
@@ -1837,14 +1838,6 @@
       {
         "started": "2026-12-17T17:29:17.502360+00:00",
         "display": "Thu 12:29 PM EST",
-        "trigger": "github-actions",
-        "ok": true,
-        "error": "",
-        "ingested": 0
-      },
-      {
-        "started": "2026-12-17T11:23:24.344323+00:00",
-        "display": "Thu 6:23 AM EST",
         "trigger": "github-actions",
         "ok": true,
         "error": "",
