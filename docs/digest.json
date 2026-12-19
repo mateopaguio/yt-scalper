@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:20:21.063927+00:00",
+  "generated_at": "2026-12-19T19:31:06.623130+00:00",
   "video_count": 0,
   "videos": [],
   "aggregate": {
@@ -228,7 +228,7 @@
       "180": 0
     },
     "price_feed_healthy": true,
-    "last_run": "2026-12-19T15:20:21.161940+00:00",
+    "last_run": "2026-12-19T19:31:06.739849+00:00",
     "warning": "",
     "note": "Statistical conclusions need a few hundred resolved signals. At the 7-day horizon there are 159."
   },
@@ -1578,7 +1578,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 3,
-          "age_days": 0.756061858900463
+          "age_days": 0.930162181875
         }
       },
       {
@@ -1612,7 +1612,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 1.0634576922337964
+          "age_days": 1.2375580152083334
         }
       },
       {
@@ -1653,7 +1653,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 3.0354021366782407
+          "age_days": 3.2095024596527777
         }
       },
       {
@@ -1687,7 +1687,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 1,
-          "age_days": 3.889684544085648
+          "age_days": 4.0637848670601855
         }
       },
       {
@@ -1718,7 +1718,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 1,
-          "age_days": 4.9419299144560185
+          "age_days": 5.1160302374305555
         }
       }
     ],
@@ -1737,18 +1737,18 @@
   },
   "health": {
     "last_attempt": {
-      "at": "2026-12-19T15:17:02.465462+00:00",
-      "display": "Dec 19, 10:17 AM EST",
+      "at": "2026-12-19T19:27:52.106522+00:00",
+      "display": "Dec 19, 2:27 PM EST",
       "trigger": "github-actions",
       "ok": null,
       "error": "",
-      "age_hours": 0.07229992694444445
+      "age_hours": 0.07025184361111111
     },
     "last_success": {
-      "at": "2026-12-19T09:47:10.495256+00:00",
-      "display": "Dec 19, 4:47 AM EST",
+      "at": "2026-12-19T15:17:02.465462+00:00",
+      "display": "Dec 19, 10:17 AM EST",
       "trigger": "github-actions",
-      "age_hours": 5.570069428611111,
+      "age_hours": 4.250707693611111,
       "ingested": 0
     },
     "stale": false,
@@ -1766,10 +1766,10 @@
       "newest_ingested_display": "not recorded before this release"
     },
     "market_data": {
-      "attempted": "2026-12-19T15:20:21.161940+00:00",
-      "as_of": "2026-12-19T15:20:21.161940+00:00",
-      "as_of_display": "Dec 19, 10:20 AM EST",
-      "attempted_display": "Dec 19, 10:20 AM EST",
+      "attempted": "2026-12-19T19:31:06.739849+00:00",
+      "as_of": "2026-12-19T19:31:06.739849+00:00",
+      "as_of_display": "Dec 19, 2:31 PM EST",
+      "attempted_display": "Dec 19, 2:31 PM EST",
       "feed_healthy": true,
       "scanned": 2,
       "usable": 2,
@@ -1780,12 +1780,20 @@
     },
     "recent": [
       {
-        "started": "2026-12-19T15:17:02.465462+00:00",
-        "display": "Sat 10:17 AM EST",
+        "started": "2026-12-19T19:27:52.106522+00:00",
+        "display": "Sat 2:27 PM EST",
         "trigger": "github-actions",
         "ok": null,
         "error": "",
         "ingested": null
+      },
+      {
+        "started": "2026-12-19T15:17:02.465462+00:00",
+        "display": "Sat 10:17 AM EST",
+        "trigger": "github-actions",
+        "ok": true,
+        "error": "",
+        "ingested": 0
       },
       {
         "started": "2026-12-19T09:47:10.495256+00:00",
@@ -1830,14 +1838,6 @@
       {
         "started": "2026-12-18T07:35:53.703131+00:00",
         "display": "Fri 2:35 AM EST",
-        "trigger": "github-actions",
-        "ok": true,
-        "error": "",
-        "ingested": 0
-      },
-      {
-        "started": "2026-12-18T01:07:21.141299+00:00",
-        "display": "Thu 8:07 PM EST",
         "trigger": "github-actions",
         "ok": true,
         "error": "",
