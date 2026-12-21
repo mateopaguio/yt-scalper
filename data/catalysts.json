@@ -1,5 +1,39 @@
 [
   {
+    "event_id": "cat_2465c25568b0fa",
+    "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+    "source": "SEC Press Releases",
+    "published": "2026-12-21T11:52:41-05:00",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
+    "category": "regulatory",
+    "body_chars": 0,
+    "has_body": false,
+    "findings": {
+      "event_type": "enforcement",
+      "summary": "The SEC announced charges against Broad Street Capital Markets, its CEO and head trader, and SRN Advisors and its co-founders over an alleged $68 million fraud scheme. Only the headline was available; no body text was retrieved.",
+      "companies": [
+        {
+          "company": "Broad Street Capital Markets",
+          "ticker": "",
+          "role": "subject"
+        },
+        {
+          "company": "SRN Advisors",
+          "ticker": "",
+          "role": "subject"
+        }
+      ],
+      "direction": "likely_negative",
+      "materiality": 2,
+      "is_market_relevant": true,
+      "affected_sectors": [
+        "financial services",
+        "broker-dealers",
+        "investment advisers"
+      ]
+    }
+  },
+  {
     "event_id": "cat_23c315e3cbccb6",
     "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
     "source": "SEC Press Releases",
