@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T08:21:08.949682+00:00",
+  "generated_at": "2026-12-22T16:27:06.666799+00:00",
   "video_count": 0,
   "videos": [],
   "aggregate": {
@@ -176,28 +176,6 @@
         "summary": "The SEC announced charges against investment adviser RTW for repeated beneficial ownership reporting violations during a contested director election. Only the headline was retrieved, so the body text, penalties, and specific facts are not confirmed."
       },
       "_state": "seen"
-    },
-    {
-      "event_id": "cat_b18c5060bc1848",
-      "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
-      "source": "SEC Press Releases",
-      "published": "2026-12-15T13:00:14-05:00",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
-      "category": "regulatory",
-      "body_chars": 0,
-      "has_body": false,
-      "findings": {
-        "affected_sectors": [
-          "financial services"
-        ],
-        "companies": [],
-        "direction": "unclear",
-        "event_type": "other",
-        "is_market_relevant": false,
-        "materiality": 1,
-        "summary": "The SEC announced it is hosting an examinations summit with the CFTC, FINRA and NFA. Only the headline was retrieved, so no body text or substantive policy details are available."
-      },
-      "_state": "seen"
     }
   ],
   "ledger": {},
@@ -244,7 +222,7 @@
       "180": 0
     },
     "price_feed_healthy": true,
-    "last_run": "2026-12-22T08:21:09.065303+00:00",
+    "last_run": "2026-12-22T16:27:06.785737+00:00",
     "warning": "",
     "note": "Statistical conclusions need a few hundred resolved signals. At the 7-day horizon there are 159."
   },
@@ -258,8 +236,8 @@
     "diagnostics": [
       {
         "ticker": "SPY",
-        "bars": 1254,
-        "range": "2021-12-22 .. 2026-12-21",
+        "bars": 1255,
+        "range": "2021-12-22 .. 2026-12-22",
         "missing_fields": [],
         "usable": true,
         "last_fired": {
@@ -270,8 +248,8 @@
       },
       {
         "ticker": "QQQ",
-        "bars": 1254,
-        "range": "2021-12-22 .. 2026-12-21",
+        "bars": 1255,
+        "range": "2021-12-22 .. 2026-12-22",
         "missing_fields": [],
         "usable": true,
         "last_fired": {
@@ -426,34 +404,12 @@
           "summary": "The SEC announced charges against investment adviser RTW for repeated beneficial ownership reporting violations during a contested director election. Only the headline was retrieved, so the body text, penalties, and specific facts are not confirmed."
         },
         "_state": "seen"
-      },
-      {
-        "event_id": "cat_b18c5060bc1848",
-        "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
-        "source": "SEC Press Releases",
-        "published": "2026-12-15T13:00:14-05:00",
-        "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
-        "category": "regulatory",
-        "body_chars": 0,
-        "has_body": false,
-        "findings": {
-          "affected_sectors": [
-            "financial services"
-          ],
-          "companies": [],
-          "direction": "unclear",
-          "event_type": "other",
-          "is_market_relevant": false,
-          "materiality": 1,
-          "summary": "The SEC announced it is hosting an examinations summit with the CFTC, FINRA and NFA. Only the headline was retrieved, so no body text or substantive policy details are available."
-        },
-        "_state": "seen"
       }
     ],
     "counts": {
       "new": 0,
       "updated": 0,
-      "unchanged": 5
+      "unchanged": 4
     },
     "known_events": 210,
     "note": "Freshness is measured against our own record, not against a publication date. An event is new because we have never stored it, not because it was published recently."
@@ -854,294 +810,294 @@
       "META": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NVDA": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "TSLA": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CRWV": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 436,
+        "bars": 437,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "AAPL": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "LRCX": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NFLX": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "MSFT": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "IBM": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NBIS": {
         "status": "degraded",
         "detail": "2 move(s) >=35% - possible unadjusted split",
-        "bars": 544,
+        "bars": 545,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "AMD": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "GOOGL": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "T": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "TMUS": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "WDC": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "AXP": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "BE": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "UBER": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NCLH": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "HOOD": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "AMZN": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CVX": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "ORCL": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "VZ": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "XOM": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "TTWO": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "STX": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "SBUX": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "LLY": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "KO": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "KLAC": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CAT": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "V": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "SPGI": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "ADP": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "VRT": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "COR": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CGNX": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NOK": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CHPT": {
         "status": "degraded",
         "detail": "2 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "QQQ": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "SPY": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       }
@@ -1161,7 +1117,7 @@
           "ticker": "META",
           "state": "resolved",
           "why": "",
-          "age_days": 56,
+          "age_days": 57,
           "return_pct": -1.64,
           "relative": {
             "qqq_pct": 1.271,
@@ -1175,7 +1131,7 @@
           "ticker": "NVDA",
           "state": "resolved",
           "why": "",
-          "age_days": 56,
+          "age_days": 57,
           "return_pct": 0.9,
           "relative": {
             "qqq_pct": 1.271,
@@ -1189,7 +1145,7 @@
           "ticker": "TSLA",
           "state": "resolved",
           "why": "",
-          "age_days": 56,
+          "age_days": 57,
           "return_pct": 4.04,
           "relative": {
             "qqq_pct": 1.271,
@@ -1203,7 +1159,7 @@
           "ticker": "CRWV",
           "state": "resolved",
           "why": "",
-          "age_days": 56,
+          "age_days": 57,
           "return_pct": 7.94,
           "relative": {
             "qqq_pct": 1.271,
@@ -1217,7 +1173,7 @@
           "ticker": "AAPL",
           "state": "resolved",
           "why": "",
-          "age_days": 56,
+          "age_days": 57,
           "return_pct": 0.93,
           "relative": {
             "qqq_pct": 1.271,
@@ -1231,7 +1187,7 @@
           "ticker": "LRCX",
           "state": "resolved",
           "why": "",
-          "age_days": 56,
+          "age_days": 57,
           "return_pct": 1.41,
           "relative": {
             "qqq_pct": 1.271,
@@ -1245,7 +1201,7 @@
           "ticker": "NFLX",
           "state": "resolved",
           "why": "",
-          "age_days": 56,
+          "age_days": 57,
           "return_pct": -2.16,
           "relative": {
             "qqq_pct": 1.271,
@@ -1259,7 +1215,7 @@
           "ticker": "MSFT",
           "state": "resolved",
           "why": "",
-          "age_days": 56,
+          "age_days": 57,
           "return_pct": -0.24,
           "relative": {
             "qqq_pct": 1.271,
@@ -1273,7 +1229,7 @@
           "ticker": "IBM",
           "state": "resolved",
           "why": "",
-          "age_days": 56,
+          "age_days": 57,
           "return_pct": -1.26,
           "relative": {
             "qqq_pct": 1.271,
@@ -1287,7 +1243,7 @@
           "ticker": "NBIS",
           "state": "resolved",
           "why": "",
-          "age_days": 56,
+          "age_days": 57,
           "return_pct": 11.22,
           "relative": {
             "qqq_pct": 1.271,
@@ -1301,7 +1257,7 @@
           "ticker": "AMD",
           "state": "resolved",
           "why": "",
-          "age_days": 56,
+          "age_days": 57,
           "return_pct": 5.45,
           "relative": {
             "qqq_pct": 1.271,
@@ -1315,7 +1271,7 @@
           "ticker": "GOOGL",
           "state": "resolved",
           "why": "",
-          "age_days": 56,
+          "age_days": 57,
           "return_pct": 1.19,
           "relative": {
             "qqq_pct": 1.271,
@@ -1331,74 +1287,74 @@
         {
           "ticker": "SOFI",
           "state": "stale",
-          "why": "never measured, 56d old",
-          "age_days": 56
+          "why": "never measured, 57d old",
+          "age_days": 57
         },
         {
           "ticker": "RDDT",
           "state": "stale",
-          "why": "never measured, 56d old",
-          "age_days": 56
+          "why": "never measured, 57d old",
+          "age_days": 57
         },
         {
           "ticker": "NOW",
           "state": "stale",
-          "why": "never measured, 56d old",
-          "age_days": 56
+          "why": "never measured, 57d old",
+          "age_days": 57
         },
         {
           "ticker": "SNDK",
           "state": "stale",
-          "why": "never measured, 56d old",
-          "age_days": 56
+          "why": "never measured, 57d old",
+          "age_days": 57
         },
         {
           "ticker": "SMH",
           "state": "stale",
-          "why": "never measured, 56d old",
-          "age_days": 56
+          "why": "never measured, 57d old",
+          "age_days": 57
         },
         {
           "ticker": "QS",
           "state": "stale",
-          "why": "never measured, 56d old",
-          "age_days": 56
+          "why": "never measured, 57d old",
+          "age_days": 57
         },
         {
           "ticker": "CRWD",
           "state": "stale",
-          "why": "never measured, 56d old",
-          "age_days": 56
+          "why": "never measured, 57d old",
+          "age_days": 57
         },
         {
           "ticker": "CPAY",
           "state": "stale",
-          "why": "never measured, 56d old",
-          "age_days": 56
+          "why": "never measured, 57d old",
+          "age_days": 57
         },
         {
           "ticker": "MRNA",
           "state": "stale",
-          "why": "never measured, 56d old",
-          "age_days": 56
+          "why": "never measured, 57d old",
+          "age_days": 57
         },
         {
           "ticker": "DECK",
           "state": "stale",
-          "why": "never measured, 56d old",
-          "age_days": 56
+          "why": "never measured, 57d old",
+          "age_days": 57
         },
         {
           "ticker": "NEM",
           "state": "stale",
-          "why": "never measured, 56d old",
-          "age_days": 56
+          "why": "never measured, 57d old",
+          "age_days": 57
         },
         {
           "ticker": "OMC",
           "state": "stale",
-          "why": "never measured, 56d old",
-          "age_days": 56
+          "why": "never measured, 57d old",
+          "age_days": 57
         }
       ],
       "unpriceable": [
@@ -1406,19 +1362,19 @@
           "ticker": "ETH",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 56
+          "age_days": 57
         },
         {
           "ticker": "BTC",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 56
+          "age_days": 57
         },
         {
           "ticker": "HYPE",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 56
+          "age_days": 57
         },
         {
           "ticker": "ETH",
@@ -1621,7 +1577,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 0.6454335916319445
+          "age_days": 0.9829267000578703
         }
       },
       {
@@ -1657,7 +1613,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 3,
-          "age_days": 3.464901184224537
+          "age_days": 3.8023942926504635
         }
       },
       {
@@ -1691,7 +1647,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 3.7722970175578707
+          "age_days": 4.109790125983797
         }
       },
       {
@@ -1732,77 +1688,43 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 5.744241462002315
-        }
-      },
-      {
-        "event_id": "cat_b18c5060bc1848",
-        "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
-        "source": "SEC Press Releases",
-        "published": "2026-12-15T13:00:14-05:00",
-        "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
-        "category": "regulatory",
-        "body_chars": 0,
-        "has_body": false,
-        "findings": {
-          "affected_sectors": [
-            "financial services"
-          ],
-          "companies": [],
-          "direction": "unclear",
-          "event_type": "other",
-          "is_market_relevant": false,
-          "materiality": 1,
-          "summary": "The SEC announced it is hosting an examinations summit with the CFTC, FINRA and NFA. Only the headline was retrieved, so no body text or substantive policy details are available."
-        },
-        "_state": "seen",
-        "_radar": {
-          "bucket": "archive",
-          "reason": "no verified public company behind it",
-          "verified": [],
-          "evidence": {
-            "primary": false,
-            "grade": "headline only",
-            "why": "the announcement body was never retrieved; only the headline is known"
-          },
-          "materiality": 1,
-          "age_days": 6.598523869409722
+          "age_days": 6.081734570428241
         }
       }
     ],
     "counts": {
       "upcoming": 0,
       "priority": 0,
-      "archive": 5
+      "archive": 4
     },
     "duplicates_collapsed": 0,
     "headline_only_promoted": 0,
     "primary_source_backed": 0,
     "archive_reasons": {
-      "no verified public company behind it": 5
+      "no verified public company behind it": 4
     },
     "note": "Promotion requires a company that resolves to a listed ticker. Archived events are kept, with the reason they were archived."
   },
   "health": {
     "last_attempt": {
-      "at": "2026-12-22T08:17:55.852701+00:00",
-      "display": "Dec 22, 3:17 AM EST",
+      "at": "2026-12-22T16:23:51.401576+00:00",
+      "display": "Dec 22, 11:23 AM EST",
       "trigger": "github-actions",
       "ok": null,
       "error": "",
-      "age_hours": 0.06961396722222223
+      "age_hours": 0.07068499416666667
     },
     "last_success": {
-      "at": "2026-12-22T01:09:11.496988+00:00",
-      "display": "Dec 21, 8:09 PM EST",
+      "at": "2026-12-22T08:17:55.852701+00:00",
+      "display": "Dec 22, 3:17 AM EST",
       "trigger": "github-actions",
-      "age_hours": 7.215268331944444,
-      "ingested": 1
+      "age_hours": 8.169448570555556,
+      "ingested": 0
     },
     "stale": true,
     "expected_hours": 6.0,
-    "overdue_hours": 1.2,
-    "stale_message": "No successful ingestion in 7.2h - 1.2h past the expected 6h schedule",
+    "overdue_hours": 2.2,
+    "stale_message": "No successful ingestion in 8.2h - 2.2h past the expected 6h schedule",
     "consecutive_failures": 0,
     "crashed_runs": 0,
     "sources": {
@@ -1814,10 +1736,10 @@
       "newest_ingested_display": "not recorded before this release"
     },
     "market_data": {
-      "attempted": "2026-12-22T08:21:09.065303+00:00",
-      "as_of": "2026-12-22T08:21:09.065303+00:00",
-      "as_of_display": "Dec 22, 3:21 AM EST",
-      "attempted_display": "Dec 22, 3:21 AM EST",
+      "attempted": "2026-12-22T16:27:06.785737+00:00",
+      "as_of": "2026-12-22T16:27:06.785737+00:00",
+      "as_of_display": "Dec 22, 11:27 AM EST",
+      "attempted_display": "Dec 22, 11:27 AM EST",
       "feed_healthy": true,
       "scanned": 2,
       "usable": 2,
@@ -1828,12 +1750,20 @@
     },
     "recent": [
       {
-        "started": "2026-12-22T08:17:55.852701+00:00",
-        "display": "Tue 3:17 AM EST",
+        "started": "2026-12-22T16:23:51.401576+00:00",
+        "display": "Tue 11:23 AM EST",
         "trigger": "github-actions",
         "ok": null,
         "error": "",
         "ingested": null
+      },
+      {
+        "started": "2026-12-22T08:17:55.852701+00:00",
+        "display": "Tue 3:17 AM EST",
+        "trigger": "github-actions",
+        "ok": true,
+        "error": "",
+        "ingested": 0
       },
       {
         "started": "2026-12-22T01:09:11.496988+00:00",
@@ -1878,14 +1808,6 @@
       {
         "started": "2026-12-20T18:10:57.798759+00:00",
         "display": "Sun 1:10 PM EST",
-        "trigger": "github-actions",
-        "ok": true,
-        "error": "",
-        "ingested": 0
-      },
-      {
-        "started": "2026-12-20T13:58:38.186484+00:00",
-        "display": "Sun 8:58 AM EST",
         "trigger": "github-actions",
         "ok": true,
         "error": "",
