@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:16:56.350022+00:00",
+  "generated_at": "2026-12-23T21:48:43.684353+00:00",
   "video_count": 1,
   "videos": [
     {
@@ -219,7 +219,7 @@
       "180": 0
     },
     "price_feed_healthy": true,
-    "last_run": "2026-12-23T16:16:56.430327+00:00",
+    "last_run": "2026-12-23T21:48:43.804295+00:00",
     "warning": "",
     "note": "Statistical conclusions need a few hundred resolved signals. At the 7-day horizon there are 159."
   },
@@ -233,8 +233,8 @@
     "diagnostics": [
       {
         "ticker": "SPY",
-        "bars": 1254,
-        "range": "2021-12-23 .. 2026-12-23",
+        "bars": 1253,
+        "range": "2021-12-27 .. 2026-12-23",
         "missing_fields": [],
         "usable": true,
         "last_fired": {
@@ -245,8 +245,8 @@
       },
       {
         "ticker": "QQQ",
-        "bars": 1254,
-        "range": "2021-12-23 .. 2026-12-23",
+        "bars": 1253,
+        "range": "2021-12-27 .. 2026-12-23",
         "missing_fields": [],
         "usable": true,
         "last_fired": {
@@ -694,9 +694,9 @@
   "tier4_candidates": [],
   "calendar": [],
   "orphan_catalysts": [],
-  "blocked_count": 0,
-  "skipped_count": 8,
-  "pending_count": 0,
+  "blocked_count": 8,
+  "skipped_count": 0,
+  "pending_count": 8,
   "data_quality": {
     "counts": {
       "usable": 34,
@@ -745,7 +745,7 @@
       },
       {
         "ticker": "NFLX",
-        "detail": "1 of 1255 session(s) missing; 1 move(s) >=35% - possible unadjusted split"
+        "detail": "1 of 1254 session(s) missing; 1 move(s) >=35% - possible unadjusted split"
       },
       {
         "ticker": "NBIS",
@@ -753,23 +753,23 @@
       },
       {
         "ticker": "BE",
-        "detail": "1 of 1255 session(s) missing; 1 move(s) >=35% - possible unadjusted split"
+        "detail": "1 of 1254 session(s) missing; 1 move(s) >=35% - possible unadjusted split"
       },
       {
         "ticker": "ORCL",
-        "detail": "1 of 1255 session(s) missing; 1 move(s) >=35% - possible unadjusted split"
+        "detail": "1 of 1254 session(s) missing; 1 move(s) >=35% - possible unadjusted split"
       },
       {
         "ticker": "VRT",
-        "detail": "1 of 1255 session(s) missing; 1 move(s) >=35% - possible unadjusted split"
+        "detail": "1 of 1254 session(s) missing; 1 move(s) >=35% - possible unadjusted split"
       },
       {
         "ticker": "CGNX",
-        "detail": "1 of 1255 session(s) missing; 1 move(s) >=35% - possible unadjusted split"
+        "detail": "1 of 1254 session(s) missing; 1 move(s) >=35% - possible unadjusted split"
       },
       {
         "ticker": "CHPT",
-        "detail": "1 of 1255 session(s) missing; 2 move(s) >=35% - possible unadjusted split"
+        "detail": "1 of 1254 session(s) missing; 2 move(s) >=35% - possible unadjusted split"
       }
     ],
     "unusable": [],
@@ -777,22 +777,22 @@
     "per_ticker": {
       "META": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NVDA": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "TSLA": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
@@ -805,36 +805,36 @@
       },
       "AAPL": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "LRCX": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NFLX": {
         "status": "degraded",
-        "detail": "1 of 1255 session(s) missing; 1 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing; 1 move(s) >=35% - possible unadjusted split",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "MSFT": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "IBM": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
@@ -847,225 +847,225 @@
       },
       "AMD": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "GOOGL": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "T": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "TMUS": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "WDC": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "AXP": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "BE": {
         "status": "degraded",
-        "detail": "1 of 1255 session(s) missing; 1 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing; 1 move(s) >=35% - possible unadjusted split",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "UBER": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NCLH": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "HOOD": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "AMZN": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CVX": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "ORCL": {
         "status": "degraded",
-        "detail": "1 of 1255 session(s) missing; 1 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing; 1 move(s) >=35% - possible unadjusted split",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "VZ": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "XOM": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "TTWO": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "STX": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "SBUX": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "LLY": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "KO": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "KLAC": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CAT": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "V": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "SPGI": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "ADP": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "VRT": {
         "status": "degraded",
-        "detail": "1 of 1255 session(s) missing; 1 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing; 1 move(s) >=35% - possible unadjusted split",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "COR": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CGNX": {
         "status": "degraded",
-        "detail": "1 of 1255 session(s) missing; 1 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing; 1 move(s) >=35% - possible unadjusted split",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NOK": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CHPT": {
         "status": "degraded",
-        "detail": "1 of 1255 session(s) missing; 2 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing; 2 move(s) >=35% - possible unadjusted split",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "QQQ": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "SPY": {
         "status": "usable",
-        "detail": "1 of 1255 session(s) missing",
-        "bars": 1254,
+        "detail": "1 of 1254 session(s) missing",
+        "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       }
@@ -1545,7 +1545,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 1.9758202575810184
+          "age_days": 2.2062639557986112
         }
       },
       {
@@ -1581,7 +1581,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 3,
-          "age_days": 4.795287850173612
+          "age_days": 5.025731548391204
         }
       },
       {
@@ -1615,7 +1615,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 5.102683683506944
+          "age_days": 5.3331273817245375
         }
       }
     ],
@@ -1634,24 +1634,24 @@
   },
   "health": {
     "last_attempt": {
-      "at": "2026-12-23T16:11:56.509500+00:00",
-      "display": "Dec 23, 11:11 AM EST",
+      "at": "2026-12-23T21:45:27.601062+00:00",
+      "display": "Dec 23, 4:45 PM EST",
       "trigger": "github-actions",
       "ok": null,
       "error": "",
-      "age_hours": 0.09871147166666666
+      "age_hours": 0.07072371777777778
     },
     "last_success": {
-      "at": "2026-12-23T08:08:13.169657+00:00",
-      "display": "Dec 23, 3:08 AM EST",
+      "at": "2026-12-23T16:11:56.509500+00:00",
+      "display": "Dec 23, 11:11 AM EST",
       "trigger": "github-actions",
-      "age_hours": 8.160750316944444,
-      "ingested": 0
+      "age_hours": 5.6293602627777775,
+      "ingested": 8
     },
-    "stale": true,
+    "stale": false,
     "expected_hours": 6.0,
-    "overdue_hours": 2.2,
-    "stale_message": "No successful ingestion in 8.2h - 2.2h past the expected 6h schedule",
+    "overdue_hours": 0.0,
+    "stale_message": "",
     "consecutive_failures": 0,
     "crashed_runs": 0,
     "sources": {
@@ -1663,10 +1663,10 @@
       "newest_ingested_display": "Dec 23, 11:16 AM EST"
     },
     "market_data": {
-      "attempted": "2026-12-23T16:16:56.430327+00:00",
-      "as_of": "2026-12-23T16:16:56.430327+00:00",
-      "as_of_display": "Dec 23, 11:16 AM EST",
-      "attempted_display": "Dec 23, 11:16 AM EST",
+      "attempted": "2026-12-23T21:48:43.804295+00:00",
+      "as_of": "2026-12-23T21:48:43.804295+00:00",
+      "as_of_display": "Dec 23, 4:48 PM EST",
+      "attempted_display": "Dec 23, 4:48 PM EST",
       "feed_healthy": true,
       "scanned": 2,
       "usable": 2,
@@ -1677,12 +1677,20 @@
     },
     "recent": [
       {
-        "started": "2026-12-23T16:11:56.509500+00:00",
-        "display": "Wed 11:11 AM EST",
+        "started": "2026-12-23T21:45:27.601062+00:00",
+        "display": "Wed 4:45 PM EST",
         "trigger": "github-actions",
         "ok": null,
         "error": "",
         "ingested": null
+      },
+      {
+        "started": "2026-12-23T16:11:56.509500+00:00",
+        "display": "Wed 11:11 AM EST",
+        "trigger": "github-actions",
+        "ok": true,
+        "error": "",
+        "ingested": 8
       },
       {
         "started": "2026-12-23T08:08:13.169657+00:00",
@@ -1731,14 +1739,6 @@
         "ok": true,
         "error": "",
         "ingested": 1
-      },
-      {
-        "started": "2026-12-21T18:29:13.106397+00:00",
-        "display": "Mon 1:29 PM EST",
-        "trigger": "github-actions",
-        "ok": true,
-        "error": "",
-        "ingested": 0
       }
     ],
     "alerting": {
