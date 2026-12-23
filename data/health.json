@@ -1,15 +1,6 @@
 {
   "runs": [
     {
-      "id": "2026-10-28T04:17:39.586139+00:00|6",
-      "started": "2026-10-28T04:17:39.586161+00:00",
-      "trigger": "scheduled",
-      "finished": "2026-10-28T04:17:43.732098+00:00",
-      "ok": false,
-      "error": "ValueError: tuple.index(x): x not in tuple",
-      "ingested": null
-    },
-    {
       "id": "2026-10-28T04:17:51.467925+00:00|8",
       "started": "2026-10-28T04:17:51.467938+00:00",
       "trigger": "scheduled",
@@ -1796,6 +1787,15 @@
       "started": "2026-12-22T21:47:02.829833+00:00",
       "trigger": "github-actions",
       "finished": "2026-12-22T21:51:23.346080+00:00",
+      "ok": true,
+      "error": "",
+      "ingested": 0
+    },
+    {
+      "id": "2026-12-23T01:54:26.731497+00:00|2196",
+      "started": "2026-12-23T01:54:26.731513+00:00",
+      "trigger": "github-actions",
+      "finished": "2026-12-23T01:58:48.040216+00:00",
       "ok": true,
       "error": "",
       "ingested": 0
