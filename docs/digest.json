@@ -1,7 +1,207 @@
 {
-  "generated_at": "2026-12-23T21:48:43.684353+00:00",
-  "video_count": 1,
+  "generated_at": "2026-12-24T02:12:42.254539+00:00",
+  "video_count": 9,
   "videos": [
+    {
+      "video_id": "WdS_USVFNEE",
+      "title": "Yahoo Finance at the Close (4:00–4:30 p.m. ET)",
+      "channel": "Yahoo Finance",
+      "published": "2026-12-23T21:36:32+00:00",
+      "url": "https://www.youtube.com/watch?v=WdS_USVFNEE",
+      "tier": 1,
+      "channel_id": "UCEAZeUIeJs0IjQiqTCdVSIg",
+      "source_type": "video",
+      "findings": null,
+      "skip_reason": "YouTubeRequestFailed: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=WdS_USVFNEE! This is most likely caused by:\n\nRequest to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "ingested_at": "2026-12-24T02:12:41.478103+00:00",
+      "relevance": {
+        "bucket": "market_context",
+        "signals": {
+          "tickers": 0,
+          "substantive_tickers": 0,
+          "macro_points": 0,
+          "off_topic_title": false,
+          "macro_language": false,
+          "analysed": false
+        },
+        "reason": "not analysed yet - unknown, not irrelevant"
+      }
+    },
+    {
+      "video_id": "G-65O0_1ebw",
+      "title": "Robinhood CEO Vlad Tenev says the new American Dream is a Trump Account.",
+      "channel": "Yahoo Finance",
+      "published": "2026-12-23T21:31:29+00:00",
+      "url": "https://www.youtube.com/watch?v=G-65O0_1ebw",
+      "tier": 1,
+      "channel_id": "UCEAZeUIeJs0IjQiqTCdVSIg",
+      "source_type": "video",
+      "findings": null,
+      "skip_reason": "YouTubeRequestFailed: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=G-65O0_1ebw! This is most likely caused by:\n\nRequest to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "ingested_at": "2026-12-24T02:12:41.478103+00:00",
+      "relevance": {
+        "bucket": "market_context",
+        "signals": {
+          "tickers": 0,
+          "substantive_tickers": 0,
+          "macro_points": 0,
+          "off_topic_title": false,
+          "macro_language": false,
+          "analysed": false
+        },
+        "reason": "not analysed yet - unknown, not irrelevant"
+      }
+    },
+    {
+      "video_id": "T2MSAG1dsAk",
+      "title": "Market Bounce Makes Tuesday Look Better; CareDx, CrowdStrike, McKesson In Focus | Stock Market Today",
+      "channel": "Investor's Business Daily",
+      "published": "2026-12-23T21:27:17+00:00",
+      "url": "https://www.youtube.com/watch?v=T2MSAG1dsAk",
+      "tier": 1,
+      "channel_id": "UC5fZv7bPcF5j2RsfO-9OiLA",
+      "source_type": "video",
+      "findings": null,
+      "skip_reason": "YouTubeRequestFailed: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=T2MSAG1dsAk! This is most likely caused by:\n\nRequest to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "ingested_at": "2026-12-24T02:12:41.478103+00:00",
+      "relevance": {
+        "bucket": "market_context",
+        "signals": {
+          "tickers": 0,
+          "substantive_tickers": 0,
+          "macro_points": 0,
+          "off_topic_title": false,
+          "macro_language": false,
+          "analysed": false
+        },
+        "reason": "not analysed yet - unknown, not irrelevant"
+      }
+    },
+    {
+      "video_id": "Kuj7cUYWpMo",
+      "title": "Bessent and Greer announce six-month extension of U.S.-China trade truce",
+      "channel": "CNBC Television",
+      "published": "2026-12-23T21:21:03+00:00",
+      "url": "https://www.youtube.com/watch?v=Kuj7cUYWpMo",
+      "tier": 1,
+      "channel_id": "UCrp_UI8XtuYfpiqluWLD7Lw",
+      "source_type": "video",
+      "findings": null,
+      "skip_reason": "YouTubeRequestFailed: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=Kuj7cUYWpMo! This is most likely caused by:\n\nRequest to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "ingested_at": "2026-12-24T02:12:41.478103+00:00",
+      "relevance": {
+        "bucket": "market_context",
+        "signals": {
+          "tickers": 0,
+          "substantive_tickers": 0,
+          "macro_points": 0,
+          "off_topic_title": false,
+          "macro_language": false,
+          "analysed": false
+        },
+        "reason": "not analysed yet - unknown, not irrelevant"
+      }
+    },
+    {
+      "video_id": "Bm2AWB-Ry4Y",
+      "title": "Stay P.O.I.S.E.D.: Etzweiler Six-Part Investment Strategy for 2027",
+      "channel": "Schwab Network",
+      "published": "2026-12-23T21:00:27+00:00",
+      "url": "https://www.youtube.com/watch?v=Bm2AWB-Ry4Y",
+      "tier": 1,
+      "channel_id": "UCqoSrYgusd8ZddtMoWhjHYA",
+      "source_type": "video",
+      "findings": null,
+      "skip_reason": "YouTubeRequestFailed: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=Bm2AWB-Ry4Y! This is most likely caused by:\n\nRequest to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "ingested_at": "2026-12-24T02:12:41.478103+00:00",
+      "relevance": {
+        "bucket": "market_context",
+        "signals": {
+          "tickers": 0,
+          "substantive_tickers": 0,
+          "macro_points": 0,
+          "off_topic_title": false,
+          "macro_language": false,
+          "analysed": false
+        },
+        "reason": "not analysed yet - unknown, not irrelevant"
+      }
+    },
+    {
+      "video_id": "6izRaDfRpVs",
+      "title": "Bradley Tusk says it's time for Jensen Huang to go",
+      "channel": "Yahoo Finance",
+      "published": "2026-12-23T20:49:55+00:00",
+      "url": "https://www.youtube.com/watch?v=6izRaDfRpVs",
+      "tier": 1,
+      "channel_id": "UCEAZeUIeJs0IjQiqTCdVSIg",
+      "source_type": "video",
+      "findings": null,
+      "skip_reason": "YouTubeRequestFailed: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=6izRaDfRpVs! This is most likely caused by:\n\nRequest to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "ingested_at": "2026-12-24T02:12:41.478103+00:00",
+      "relevance": {
+        "bucket": "market_context",
+        "signals": {
+          "tickers": 0,
+          "substantive_tickers": 0,
+          "macro_points": 0,
+          "off_topic_title": false,
+          "macro_language": false,
+          "analysed": false
+        },
+        "reason": "not analysed yet - unknown, not irrelevant"
+      }
+    },
+    {
+      "video_id": "9J5zoQBoBVg",
+      "title": "Jensen Huang, circular financing, and more top Investopedia's terms of 2026",
+      "channel": "CNBC Television",
+      "published": "2026-12-23T20:03:10+00:00",
+      "url": "https://www.youtube.com/watch?v=9J5zoQBoBVg",
+      "tier": 1,
+      "channel_id": "UCrp_UI8XtuYfpiqluWLD7Lw",
+      "source_type": "video",
+      "findings": null,
+      "skip_reason": "YouTubeRequestFailed: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=9J5zoQBoBVg! This is most likely caused by:\n\nRequest to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "ingested_at": "2026-12-24T02:12:41.478103+00:00",
+      "relevance": {
+        "bucket": "market_context",
+        "signals": {
+          "tickers": 0,
+          "substantive_tickers": 0,
+          "macro_points": 0,
+          "off_topic_title": false,
+          "macro_language": false,
+          "analysed": false
+        },
+        "reason": "not analysed yet - unknown, not irrelevant"
+      }
+    },
+    {
+      "video_id": "uiyN5xT8iE4",
+      "title": "Stock Market Recap:  | December 23, 2026",
+      "channel": "Benzinga",
+      "published": "2026-12-23T20:00:38+00:00",
+      "url": "https://www.youtube.com/watch?v=uiyN5xT8iE4",
+      "tier": 1,
+      "channel_id": "UCqQs28K2zj2dOsc5NfXUKEg",
+      "source_type": "video",
+      "findings": null,
+      "skip_reason": "YouTubeRequestFailed: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=uiyN5xT8iE4! This is most likely caused by:\n\nRequest to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
+      "ingested_at": "2026-12-24T02:12:41.478103+00:00",
+      "relevance": {
+        "bucket": "market_context",
+        "signals": {
+          "tickers": 0,
+          "substantive_tickers": 0,
+          "macro_points": 0,
+          "off_topic_title": false,
+          "macro_language": false,
+          "analysed": false
+        },
+        "reason": "not analysed yet - unknown, not irrelevant"
+      }
+    },
     {
       "video_id": "EAQahmaAWrQ",
       "title": "Consumer Caution",
@@ -39,10 +239,10 @@
     "channel_originality": [],
     "freshness_meta": {
       "data_floor": "2026-12-22",
-      "data_days": 1,
+      "data_days": 2,
       "censored_tickers": 0,
       "age_signal_reliable": false,
-      "days_needed": 20,
+      "days_needed": 19,
       "note": "Tickers first seen on the data floor date have unknown true age. There is no 'new' state: a single sighting cannot be told apart from a name we had not sampled yet. Coverage-age states need >=21 days of history to mean anything; the text-based states (late_to_story, forward_catalyst) are valid immediately."
     },
     "ranked": [],
@@ -219,7 +419,7 @@
       "180": 0
     },
     "price_feed_healthy": true,
-    "last_run": "2026-12-23T21:48:43.804295+00:00",
+    "last_run": "2026-12-24T02:12:42.338672+00:00",
     "warning": "",
     "note": "Statistical conclusions need a few hundred resolved signals. At the 7-day horizon there are 159."
   },
@@ -234,7 +434,7 @@
       {
         "ticker": "SPY",
         "bars": 1253,
-        "range": "2021-12-27 .. 2026-12-23",
+        "range": "2021-12-27 .. 2026-12-22",
         "missing_fields": [],
         "usable": true,
         "last_fired": {
@@ -246,7 +446,7 @@
       {
         "ticker": "QQQ",
         "bars": 1253,
-        "range": "2021-12-27 .. 2026-12-23",
+        "range": "2021-12-27 .. 2026-12-22",
         "missing_fields": [],
         "usable": true,
         "last_fired": {
@@ -265,10 +465,10 @@
   "channel_originality": [],
   "freshness_meta": {
     "data_floor": "2026-12-22",
-    "data_days": 1,
+    "data_days": 2,
     "censored_tickers": 0,
     "age_signal_reliable": false,
-    "days_needed": 20,
+    "days_needed": 19,
     "note": "Tickers first seen on the data floor date have unknown true age. There is no 'new' state: a single sighting cannot be told apart from a name we had not sampled yet. Coverage-age states need >=21 days of history to mean anything; the text-based states (late_to_story, forward_catalyst) are valid immediately."
   },
   "rank_meta": {
@@ -694,9 +894,9 @@
   "tier4_candidates": [],
   "calendar": [],
   "orphan_catalysts": [],
-  "blocked_count": 8,
-  "skipped_count": 0,
-  "pending_count": 8,
+  "blocked_count": 0,
+  "skipped_count": 8,
+  "pending_count": 0,
   "data_quality": {
     "counts": {
       "usable": 34,
@@ -741,35 +941,35 @@
     "degraded": [
       {
         "ticker": "CRWV",
-        "detail": "1 of 438 session(s) missing; 1 move(s) >=35% - possible unadjusted split"
+        "detail": "1 move(s) >=35% - possible unadjusted split"
       },
       {
         "ticker": "NFLX",
-        "detail": "1 of 1254 session(s) missing; 1 move(s) >=35% - possible unadjusted split"
+        "detail": "1 move(s) >=35% - possible unadjusted split"
       },
       {
         "ticker": "NBIS",
-        "detail": "1 of 546 session(s) missing; 2 move(s) >=35% - possible unadjusted split"
+        "detail": "2 move(s) >=35% - possible unadjusted split"
       },
       {
         "ticker": "BE",
-        "detail": "1 of 1254 session(s) missing; 1 move(s) >=35% - possible unadjusted split"
+        "detail": "1 move(s) >=35% - possible unadjusted split"
       },
       {
         "ticker": "ORCL",
-        "detail": "1 of 1254 session(s) missing; 1 move(s) >=35% - possible unadjusted split"
+        "detail": "1 move(s) >=35% - possible unadjusted split"
       },
       {
         "ticker": "VRT",
-        "detail": "1 of 1254 session(s) missing; 1 move(s) >=35% - possible unadjusted split"
+        "detail": "1 move(s) >=35% - possible unadjusted split"
       },
       {
         "ticker": "CGNX",
-        "detail": "1 of 1254 session(s) missing; 1 move(s) >=35% - possible unadjusted split"
+        "detail": "1 move(s) >=35% - possible unadjusted split"
       },
       {
         "ticker": "CHPT",
-        "detail": "1 of 1254 session(s) missing; 2 move(s) >=35% - possible unadjusted split"
+        "detail": "2 move(s) >=35% - possible unadjusted split"
       }
     ],
     "unusable": [],
@@ -777,294 +977,294 @@
     "per_ticker": {
       "META": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NVDA": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "TSLA": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CRWV": {
         "status": "degraded",
-        "detail": "1 of 438 session(s) missing; 1 move(s) >=35% - possible unadjusted split",
+        "detail": "1 move(s) >=35% - possible unadjusted split",
         "bars": 437,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "AAPL": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "LRCX": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NFLX": {
         "status": "degraded",
-        "detail": "1 of 1254 session(s) missing; 1 move(s) >=35% - possible unadjusted split",
+        "detail": "1 move(s) >=35% - possible unadjusted split",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "MSFT": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "IBM": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NBIS": {
         "status": "degraded",
-        "detail": "1 of 546 session(s) missing; 2 move(s) >=35% - possible unadjusted split",
+        "detail": "2 move(s) >=35% - possible unadjusted split",
         "bars": 545,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "AMD": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "GOOGL": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "T": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "TMUS": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "WDC": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "AXP": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "BE": {
         "status": "degraded",
-        "detail": "1 of 1254 session(s) missing; 1 move(s) >=35% - possible unadjusted split",
+        "detail": "1 move(s) >=35% - possible unadjusted split",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "UBER": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NCLH": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "HOOD": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "AMZN": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CVX": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "ORCL": {
         "status": "degraded",
-        "detail": "1 of 1254 session(s) missing; 1 move(s) >=35% - possible unadjusted split",
+        "detail": "1 move(s) >=35% - possible unadjusted split",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "VZ": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "XOM": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "TTWO": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "STX": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "SBUX": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "LLY": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "KO": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "KLAC": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CAT": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "V": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "SPGI": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "ADP": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "VRT": {
         "status": "degraded",
-        "detail": "1 of 1254 session(s) missing; 1 move(s) >=35% - possible unadjusted split",
+        "detail": "1 move(s) >=35% - possible unadjusted split",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "COR": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CGNX": {
         "status": "degraded",
-        "detail": "1 of 1254 session(s) missing; 1 move(s) >=35% - possible unadjusted split",
+        "detail": "1 move(s) >=35% - possible unadjusted split",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NOK": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CHPT": {
         "status": "degraded",
-        "detail": "1 of 1254 session(s) missing; 2 move(s) >=35% - possible unadjusted split",
+        "detail": "2 move(s) >=35% - possible unadjusted split",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "QQQ": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "SPY": {
         "status": "usable",
-        "detail": "1 of 1254 session(s) missing",
+        "detail": "complete",
         "bars": 1253,
         "feed": "yfinance",
         "provider": "yfinance"
@@ -1348,19 +1548,19 @@
           "ticker": "ETH",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 53
+          "age_days": 54
         },
         {
           "ticker": "BTC",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 53
+          "age_days": 54
         },
         {
           "ticker": "HYPE",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 53
+          "age_days": 54
         }
       ],
       "failed": []
@@ -1545,7 +1745,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 2.2062639557986112
+          "age_days": 2.3895606034953705
         }
       },
       {
@@ -1581,7 +1781,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 3,
-          "age_days": 5.025731548391204
+          "age_days": 5.209028196087963
         }
       },
       {
@@ -1615,7 +1815,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 5.3331273817245375
+          "age_days": 5.516424029421296
         }
       }
     ],
@@ -1634,19 +1834,19 @@
   },
   "health": {
     "last_attempt": {
-      "at": "2026-12-23T21:45:27.601062+00:00",
-      "display": "Dec 23, 4:45 PM EST",
+      "at": "2026-12-24T02:07:56.486723+00:00",
+      "display": "Dec 23, 9:07 PM EST",
       "trigger": "github-actions",
       "ok": null,
       "error": "",
-      "age_hours": 0.07072371777777778
+      "age_hours": 0.09515277166666666
     },
     "last_success": {
-      "at": "2026-12-23T16:11:56.509500+00:00",
-      "display": "Dec 23, 11:11 AM EST",
+      "at": "2026-12-23T21:45:27.601062+00:00",
+      "display": "Dec 23, 4:45 PM EST",
       "trigger": "github-actions",
-      "age_hours": 5.6293602627777775,
-      "ingested": 8
+      "age_hours": 4.469843233055555,
+      "ingested": 0
     },
     "stale": false,
     "expected_hours": 6.0,
@@ -1655,18 +1855,18 @@
     "consecutive_failures": 0,
     "crashed_runs": 0,
     "sources": {
-      "count": 1,
-      "channels": 1,
-      "newest_published": "2026-12-22T08:00:39+00:00",
-      "newest_published_display": "Dec 22, 3:00 AM EST",
-      "newest_ingested": "2026-12-23T16:16:54.787926+00:00",
-      "newest_ingested_display": "Dec 23, 11:16 AM EST"
+      "count": 9,
+      "channels": 5,
+      "newest_published": "2026-12-23T21:36:32+00:00",
+      "newest_published_display": "Dec 23, 4:36 PM EST",
+      "newest_ingested": "2026-12-24T02:12:41.478103+00:00",
+      "newest_ingested_display": "Dec 23, 9:12 PM EST"
     },
     "market_data": {
-      "attempted": "2026-12-23T21:48:43.804295+00:00",
-      "as_of": "2026-12-23T21:48:43.804295+00:00",
-      "as_of_display": "Dec 23, 4:48 PM EST",
-      "attempted_display": "Dec 23, 4:48 PM EST",
+      "attempted": "2026-12-24T02:12:42.338672+00:00",
+      "as_of": "2026-12-24T02:12:42.338672+00:00",
+      "as_of_display": "Dec 23, 9:12 PM EST",
+      "attempted_display": "Dec 23, 9:12 PM EST",
       "feed_healthy": true,
       "scanned": 2,
       "usable": 2,
@@ -1677,12 +1877,20 @@
     },
     "recent": [
       {
-        "started": "2026-12-23T21:45:27.601062+00:00",
-        "display": "Wed 4:45 PM EST",
+        "started": "2026-12-24T02:07:56.486723+00:00",
+        "display": "Wed 9:07 PM EST",
         "trigger": "github-actions",
         "ok": null,
         "error": "",
         "ingested": null
+      },
+      {
+        "started": "2026-12-23T21:45:27.601062+00:00",
+        "display": "Wed 4:45 PM EST",
+        "trigger": "github-actions",
+        "ok": true,
+        "error": "",
+        "ingested": 0
       },
       {
         "started": "2026-12-23T16:11:56.509500+00:00",
@@ -1731,14 +1939,6 @@
         "ok": true,
         "error": "",
         "ingested": 0
-      },
-      {
-        "started": "2026-12-22T01:09:11.496988+00:00",
-        "display": "Mon 8:09 PM EST",
-        "trigger": "github-actions",
-        "ok": true,
-        "error": "",
-        "ingested": 1
       }
     ],
     "alerting": {
