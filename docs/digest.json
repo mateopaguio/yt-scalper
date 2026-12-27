@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T10:55:52.510021+00:00",
+  "generated_at": "2026-12-27T17:17:18.631889+00:00",
   "video_count": 9,
   "videos": [
     {
@@ -373,7 +373,7 @@
       "180": 0
     },
     "price_feed_healthy": true,
-    "last_run": "2026-12-27T10:55:52.580201+00:00",
+    "last_run": "2026-12-27T17:17:18.711519+00:00",
     "warning": "",
     "note": "Statistical conclusions need a few hundred resolved signals. At the 7-day horizon there are 159."
   },
@@ -1653,7 +1653,7 @@
             "why": "the announcement body was never retrieved; only the headline is known"
           },
           "materiality": 2,
-          "age_days": 5.752932317118056
+          "age_days": 6.017737119918982
         }
       }
     ],
@@ -1672,24 +1672,24 @@
   },
   "health": {
     "last_attempt": {
-      "at": "2026-12-27T10:52:38.083420+00:00",
-      "display": "Dec 27, 5:52 AM EST",
+      "at": "2026-12-27T17:14:01.603561+00:00",
+      "display": "Dec 27, 12:14 PM EST",
       "trigger": "github-actions",
       "ok": null,
       "error": "",
-      "age_hours": 0.07118591694444444
+      "age_hours": 0.06996780527777778
     },
     "last_success": {
-      "at": "2026-12-27T03:43:14.808411+00:00",
-      "display": "Dec 26, 10:43 PM EST",
+      "at": "2026-12-27T10:52:38.083420+00:00",
+      "display": "Dec 27, 5:52 AM EST",
       "trigger": "github-actions",
-      "age_hours": 7.227651197222222,
+      "age_hours": 6.426501177777777,
       "ingested": 0
     },
     "stale": true,
     "expected_hours": 6.0,
-    "overdue_hours": 1.2,
-    "stale_message": "No successful ingestion in 7.2h - 1.2h past the expected 6h schedule",
+    "overdue_hours": 0.4,
+    "stale_message": "No successful ingestion in 6.4h - 0.4h past the expected 6h schedule",
     "consecutive_failures": 0,
     "crashed_runs": 0,
     "sources": {
@@ -1701,10 +1701,10 @@
       "newest_ingested_display": "Dec 23, 9:12 PM EST"
     },
     "market_data": {
-      "attempted": "2026-12-27T10:55:52.580201+00:00",
-      "as_of": "2026-12-27T10:55:52.580201+00:00",
-      "as_of_display": "Dec 27, 5:55 AM EST",
-      "attempted_display": "Dec 27, 5:55 AM EST",
+      "attempted": "2026-12-27T17:17:18.711519+00:00",
+      "as_of": "2026-12-27T17:17:18.711519+00:00",
+      "as_of_display": "Dec 27, 12:17 PM EST",
+      "attempted_display": "Dec 27, 12:17 PM EST",
       "feed_healthy": true,
       "scanned": 2,
       "usable": 2,
@@ -1715,12 +1715,20 @@
     },
     "recent": [
       {
-        "started": "2026-12-27T10:52:38.083420+00:00",
-        "display": "Sun 5:52 AM EST",
+        "started": "2026-12-27T17:14:01.603561+00:00",
+        "display": "Sun 12:14 PM EST",
         "trigger": "github-actions",
         "ok": null,
         "error": "",
         "ingested": null
+      },
+      {
+        "started": "2026-12-27T10:52:38.083420+00:00",
+        "display": "Sun 5:52 AM EST",
+        "trigger": "github-actions",
+        "ok": true,
+        "error": "",
+        "ingested": 0
       },
       {
         "started": "2026-12-27T03:43:14.808411+00:00",
@@ -1765,14 +1773,6 @@
       {
         "started": "2026-12-26T01:57:45.646764+00:00",
         "display": "Fri 8:57 PM EST",
-        "trigger": "github-actions",
-        "ok": true,
-        "error": "",
-        "ingested": 0
-      },
-      {
-        "started": "2026-12-25T21:50:01.238706+00:00",
-        "display": "Fri 4:50 PM EST",
         "trigger": "github-actions",
         "ok": true,
         "error": "",
