@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T09:11:29.751984+00:00",
+  "generated_at": "2026-12-28T20:34:08.465630+00:00",
   "video_count": 9,
   "videos": [
     {
@@ -292,43 +292,7 @@
       "limitation": "No catalyst event currently resolves to a ticker, so nothing can be confirmed. Catalyst articles are being summarised from headlines only, which leaves the model unable to identify the company. This is a pipeline gap, not a verdict on any claim."
     }
   },
-  "catalysts": [
-    {
-      "event_id": "cat_2465c25568b0fa",
-      "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
-      "source": "SEC Press Releases",
-      "published": "2026-12-21T11:52:41-05:00",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
-      "category": "regulatory",
-      "body_chars": 0,
-      "has_body": false,
-      "findings": {
-        "event_type": "enforcement",
-        "summary": "The SEC announced charges against Broad Street Capital Markets, its CEO and head trader, and SRN Advisors and its co-founders over an alleged $68 million fraud scheme. Only the headline was available; no body text was retrieved.",
-        "companies": [
-          {
-            "company": "Broad Street Capital Markets",
-            "ticker": "",
-            "role": "subject"
-          },
-          {
-            "company": "SRN Advisors",
-            "ticker": "",
-            "role": "subject"
-          }
-        ],
-        "direction": "likely_negative",
-        "materiality": 2,
-        "is_market_relevant": true,
-        "affected_sectors": [
-          "financial services",
-          "broker-dealers",
-          "investment advisers"
-        ]
-      },
-      "_state": "seen"
-    }
-  ],
+  "catalysts": [],
   "ledger": {},
   "creator_stats": [],
   "under_the_radar": [],
@@ -373,7 +337,7 @@
       "180": 0
     },
     "price_feed_healthy": true,
-    "last_run": "2026-12-28T09:11:29.824242+00:00",
+    "last_run": "2026-12-28T20:34:08.577750+00:00",
     "warning": "",
     "note": "Statistical conclusions need a few hundred resolved signals. At the 7-day horizon there are 159."
   },
@@ -388,7 +352,7 @@
       {
         "ticker": "SPY",
         "bars": 1255,
-        "range": "2021-12-27 .. 2026-12-24",
+        "range": "2021-12-28 .. 2026-12-28",
         "missing_fields": [],
         "usable": true,
         "last_fired": {
@@ -400,7 +364,7 @@
       {
         "ticker": "QQQ",
         "bars": 1255,
-        "range": "2021-12-27 .. 2026-12-24",
+        "range": "2021-12-28 .. 2026-12-28",
         "missing_fields": [],
         "usable": true,
         "last_fired": {
@@ -445,47 +409,11 @@
   "catalyst_changes": {
     "new": [],
     "updated": [],
-    "unchanged": [
-      {
-        "event_id": "cat_2465c25568b0fa",
-        "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
-        "source": "SEC Press Releases",
-        "published": "2026-12-21T11:52:41-05:00",
-        "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
-        "category": "regulatory",
-        "body_chars": 0,
-        "has_body": false,
-        "findings": {
-          "event_type": "enforcement",
-          "summary": "The SEC announced charges against Broad Street Capital Markets, its CEO and head trader, and SRN Advisors and its co-founders over an alleged $68 million fraud scheme. Only the headline was available; no body text was retrieved.",
-          "companies": [
-            {
-              "company": "Broad Street Capital Markets",
-              "ticker": "",
-              "role": "subject"
-            },
-            {
-              "company": "SRN Advisors",
-              "ticker": "",
-              "role": "subject"
-            }
-          ],
-          "direction": "likely_negative",
-          "materiality": 2,
-          "is_market_relevant": true,
-          "affected_sectors": [
-            "financial services",
-            "broker-dealers",
-            "investment advisers"
-          ]
-        },
-        "_state": "seen"
-      }
-    ],
+    "unchanged": [],
     "counts": {
       "new": 0,
       "updated": 0,
-      "unchanged": 1
+      "unchanged": 0
     },
     "known_events": 210,
     "note": "Freshness is measured against our own record, not against a publication date. An event is new because we have never stored it, not because it was published recently."
@@ -907,7 +835,7 @@
       "CRWV": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 439,
+        "bars": 440,
         "feed": "yfinance",
         "provider": "yfinance"
       },
@@ -949,7 +877,7 @@
       "NBIS": {
         "status": "degraded",
         "detail": "2 move(s) >=35% - possible unadjusted split",
-        "bars": 547,
+        "bars": 548,
         "feed": "yfinance",
         "provider": "yfinance"
       },
@@ -1608,88 +1536,38 @@
   "radar": {
     "upcoming": [],
     "priority": [],
-    "archive": [
-      {
-        "event_id": "cat_2465c25568b0fa",
-        "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
-        "source": "SEC Press Releases",
-        "published": "2026-12-21T11:52:41-05:00",
-        "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
-        "category": "regulatory",
-        "body_chars": 0,
-        "has_body": false,
-        "findings": {
-          "event_type": "enforcement",
-          "summary": "The SEC announced charges against Broad Street Capital Markets, its CEO and head trader, and SRN Advisors and its co-founders over an alleged $68 million fraud scheme. Only the headline was available; no body text was retrieved.",
-          "companies": [
-            {
-              "company": "Broad Street Capital Markets",
-              "ticker": "",
-              "role": "subject"
-            },
-            {
-              "company": "SRN Advisors",
-              "ticker": "",
-              "role": "subject"
-            }
-          ],
-          "direction": "likely_negative",
-          "materiality": 2,
-          "is_market_relevant": true,
-          "affected_sectors": [
-            "financial services",
-            "broker-dealers",
-            "investment advisers"
-          ]
-        },
-        "_state": "seen",
-        "_radar": {
-          "bucket": "archive",
-          "reason": "no verified public company behind it",
-          "verified": [],
-          "evidence": {
-            "primary": false,
-            "grade": "headline only",
-            "why": "the announcement body was never retrieved; only the headline is known"
-          },
-          "materiality": 2,
-          "age_days": 6.680409243553241
-        }
-      }
-    ],
+    "archive": [],
     "counts": {
       "upcoming": 0,
       "priority": 0,
-      "archive": 1
+      "archive": 0
     },
     "duplicates_collapsed": 0,
     "headline_only_promoted": 0,
     "primary_source_backed": 0,
-    "archive_reasons": {
-      "no verified public company behind it": 1
-    },
+    "archive_reasons": {},
     "note": "Promotion requires a company that resolves to a listed ticker. Archived events are kept, with the reason they were archived."
   },
   "health": {
     "last_attempt": {
-      "at": "2026-12-28T09:08:02.953549+00:00",
-      "display": "Dec 28, 4:08 AM EST",
+      "at": "2026-12-28T20:30:27.262478+00:00",
+      "display": "Dec 28, 3:30 PM EST",
       "trigger": "github-actions",
       "ok": null,
       "error": "",
-      "age_hours": 0.07372379027777777
+      "age_hours": 0.0785226236111111
     },
     "last_success": {
-      "at": "2026-12-28T01:52:30.374103+00:00",
-      "display": "Dec 27, 8:52 PM EST",
+      "at": "2026-12-28T09:08:02.953549+00:00",
+      "display": "Dec 28, 4:08 AM EST",
       "trigger": "github-actions",
-      "age_hours": 7.332773636388889,
+      "age_hours": 11.451941770555555,
       "ingested": 0
     },
     "stale": true,
     "expected_hours": 6.0,
-    "overdue_hours": 1.3,
-    "stale_message": "No successful ingestion in 7.3h - 1.3h past the expected 6h schedule",
+    "overdue_hours": 5.5,
+    "stale_message": "No successful ingestion in 11.5h - 5.5h past the expected 6h schedule",
     "consecutive_failures": 0,
     "crashed_runs": 0,
     "sources": {
@@ -1701,10 +1579,10 @@
       "newest_ingested_display": "Dec 23, 9:12 PM EST"
     },
     "market_data": {
-      "attempted": "2026-12-28T09:11:29.824242+00:00",
-      "as_of": "2026-12-28T09:11:29.824242+00:00",
-      "as_of_display": "Dec 28, 4:11 AM EST",
-      "attempted_display": "Dec 28, 4:11 AM EST",
+      "attempted": "2026-12-28T20:34:08.577750+00:00",
+      "as_of": "2026-12-28T20:34:08.577750+00:00",
+      "as_of_display": "Dec 28, 3:34 PM EST",
+      "attempted_display": "Dec 28, 3:34 PM EST",
       "feed_healthy": true,
       "scanned": 2,
       "usable": 2,
@@ -1715,12 +1593,20 @@
     },
     "recent": [
       {
-        "started": "2026-12-28T09:08:02.953549+00:00",
-        "display": "Mon 4:08 AM EST",
+        "started": "2026-12-28T20:30:27.262478+00:00",
+        "display": "Mon 3:30 PM EST",
         "trigger": "github-actions",
         "ok": null,
         "error": "",
         "ingested": null
+      },
+      {
+        "started": "2026-12-28T09:08:02.953549+00:00",
+        "display": "Mon 4:08 AM EST",
+        "trigger": "github-actions",
+        "ok": true,
+        "error": "",
+        "ingested": 0
       },
       {
         "started": "2026-12-28T01:52:30.374103+00:00",
@@ -1765,14 +1651,6 @@
       {
         "started": "2026-12-26T23:16:17.895879+00:00",
         "display": "Sat 6:16 PM EST",
-        "trigger": "github-actions",
-        "ok": true,
-        "error": "",
-        "ingested": 0
-      },
-      {
-        "started": "2026-12-26T19:51:05.343325+00:00",
-        "display": "Sat 2:51 PM EST",
         "trigger": "github-actions",
         "ok": true,
         "error": "",
