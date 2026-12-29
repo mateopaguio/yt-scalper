@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T03:25:21.376314+00:00",
-  "video_count": 9,
+  "generated_at": "2026-12-29T11:57:31.272093+00:00",
+  "video_count": 8,
   "videos": [
     {
       "video_id": "WdS_USVFNEE",
@@ -201,31 +201,6 @@
         },
         "reason": "not analysed yet - unknown, not irrelevant"
       }
-    },
-    {
-      "video_id": "EAQahmaAWrQ",
-      "title": "Consumer Caution",
-      "channel": "CNBC Television",
-      "published": "2026-12-22T08:00:39+00:00",
-      "url": "https://www.youtube.com/watch?v=EAQahmaAWrQ",
-      "tier": 1,
-      "channel_id": "UCrp_UI8XtuYfpiqluWLD7Lw",
-      "source_type": "video",
-      "findings": null,
-      "skip_reason": "YouTubeRequestFailed: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=EAQahmaAWrQ! This is most likely caused by:\n\nRequest to YouTube failed: 403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8\n\nIf you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
-      "ingested_at": "2026-12-23T16:16:54.787926+00:00",
-      "relevance": {
-        "bucket": "market_context",
-        "signals": {
-          "tickers": 0,
-          "substantive_tickers": 0,
-          "macro_points": 0,
-          "off_topic_title": false,
-          "macro_language": false,
-          "analysed": false
-        },
-        "reason": "not analysed yet - unknown, not irrelevant"
-      }
     }
   ],
   "aggregate": {
@@ -238,11 +213,11 @@
     "echo_chamber": [],
     "channel_originality": [],
     "freshness_meta": {
-      "data_floor": "2026-12-22",
-      "data_days": 2,
+      "data_floor": "2026-12-23",
+      "data_days": 1,
       "censored_tickers": 0,
       "age_signal_reliable": false,
-      "days_needed": 19,
+      "days_needed": 20,
       "note": "Tickers first seen on the data floor date have unknown true age. There is no 'new' state: a single sighting cannot be told apart from a name we had not sampled yet. Coverage-age states need >=21 days of history to mean anything; the text-based states (late_to_story, forward_catalyst) are valid immediately."
     },
     "ranked": [],
@@ -337,7 +312,7 @@
       "180": 0
     },
     "price_feed_healthy": true,
-    "last_run": "2026-12-29T03:25:21.493415+00:00",
+    "last_run": "2026-12-29T11:57:31.343179+00:00",
     "warning": "",
     "note": "Statistical conclusions need a few hundred resolved signals. At the 7-day horizon there are 159."
   },
@@ -382,11 +357,11 @@
   "shared_events": [],
   "channel_originality": [],
   "freshness_meta": {
-    "data_floor": "2026-12-22",
-    "data_days": 2,
+    "data_floor": "2026-12-23",
+    "data_days": 1,
     "censored_tickers": 0,
     "age_signal_reliable": false,
-    "days_needed": 19,
+    "days_needed": 20,
     "note": "Tickers first seen on the data floor date have unknown true age. There is no 'new' state: a single sighting cannot be told apart from a name we had not sampled yet. Coverage-age states need >=21 days of history to mean anything; the text-based states (late_to_story, forward_catalyst) are valid immediately."
   },
   "rank_meta": {
@@ -1121,7 +1096,7 @@
           "ticker": "META",
           "state": "resolved",
           "why": "",
-          "age_days": 63,
+          "age_days": 64,
           "return_pct": -1.64,
           "relative": {
             "qqq_pct": 1.271,
@@ -1135,7 +1110,7 @@
           "ticker": "NVDA",
           "state": "resolved",
           "why": "",
-          "age_days": 63,
+          "age_days": 64,
           "return_pct": 0.9,
           "relative": {
             "qqq_pct": 1.271,
@@ -1149,7 +1124,7 @@
           "ticker": "TSLA",
           "state": "resolved",
           "why": "",
-          "age_days": 63,
+          "age_days": 64,
           "return_pct": 4.04,
           "relative": {
             "qqq_pct": 1.271,
@@ -1163,7 +1138,7 @@
           "ticker": "CRWV",
           "state": "resolved",
           "why": "",
-          "age_days": 63,
+          "age_days": 64,
           "return_pct": 7.94,
           "relative": {
             "qqq_pct": 1.271,
@@ -1177,7 +1152,7 @@
           "ticker": "AAPL",
           "state": "resolved",
           "why": "",
-          "age_days": 63,
+          "age_days": 64,
           "return_pct": 0.93,
           "relative": {
             "qqq_pct": 1.271,
@@ -1191,7 +1166,7 @@
           "ticker": "LRCX",
           "state": "resolved",
           "why": "",
-          "age_days": 63,
+          "age_days": 64,
           "return_pct": 1.41,
           "relative": {
             "qqq_pct": 1.271,
@@ -1205,7 +1180,7 @@
           "ticker": "NFLX",
           "state": "resolved",
           "why": "",
-          "age_days": 63,
+          "age_days": 64,
           "return_pct": -2.16,
           "relative": {
             "qqq_pct": 1.271,
@@ -1219,7 +1194,7 @@
           "ticker": "MSFT",
           "state": "resolved",
           "why": "",
-          "age_days": 63,
+          "age_days": 64,
           "return_pct": -0.24,
           "relative": {
             "qqq_pct": 1.271,
@@ -1233,7 +1208,7 @@
           "ticker": "IBM",
           "state": "resolved",
           "why": "",
-          "age_days": 63,
+          "age_days": 64,
           "return_pct": -1.26,
           "relative": {
             "qqq_pct": 1.271,
@@ -1247,7 +1222,7 @@
           "ticker": "NBIS",
           "state": "resolved",
           "why": "",
-          "age_days": 63,
+          "age_days": 64,
           "return_pct": 11.22,
           "relative": {
             "qqq_pct": 1.271,
@@ -1261,7 +1236,7 @@
           "ticker": "AMD",
           "state": "resolved",
           "why": "",
-          "age_days": 63,
+          "age_days": 64,
           "return_pct": 5.45,
           "relative": {
             "qqq_pct": 1.271,
@@ -1275,7 +1250,7 @@
           "ticker": "GOOGL",
           "state": "resolved",
           "why": "",
-          "age_days": 63,
+          "age_days": 64,
           "return_pct": 1.19,
           "relative": {
             "qqq_pct": 1.271,
@@ -1291,74 +1266,74 @@
         {
           "ticker": "SOFI",
           "state": "stale",
-          "why": "never measured, 63d old",
-          "age_days": 63
+          "why": "never measured, 64d old",
+          "age_days": 64
         },
         {
           "ticker": "RDDT",
           "state": "stale",
-          "why": "never measured, 63d old",
-          "age_days": 63
+          "why": "never measured, 64d old",
+          "age_days": 64
         },
         {
           "ticker": "NOW",
           "state": "stale",
-          "why": "never measured, 63d old",
-          "age_days": 63
+          "why": "never measured, 64d old",
+          "age_days": 64
         },
         {
           "ticker": "SNDK",
           "state": "stale",
-          "why": "never measured, 63d old",
-          "age_days": 63
+          "why": "never measured, 64d old",
+          "age_days": 64
         },
         {
           "ticker": "SMH",
           "state": "stale",
-          "why": "never measured, 63d old",
-          "age_days": 63
+          "why": "never measured, 64d old",
+          "age_days": 64
         },
         {
           "ticker": "QS",
           "state": "stale",
-          "why": "never measured, 63d old",
-          "age_days": 63
+          "why": "never measured, 64d old",
+          "age_days": 64
         },
         {
           "ticker": "CRWD",
           "state": "stale",
-          "why": "never measured, 63d old",
-          "age_days": 63
+          "why": "never measured, 64d old",
+          "age_days": 64
         },
         {
           "ticker": "CPAY",
           "state": "stale",
-          "why": "never measured, 63d old",
-          "age_days": 63
+          "why": "never measured, 64d old",
+          "age_days": 64
         },
         {
           "ticker": "MRNA",
           "state": "stale",
-          "why": "never measured, 63d old",
-          "age_days": 63
+          "why": "never measured, 64d old",
+          "age_days": 64
         },
         {
           "ticker": "DECK",
           "state": "stale",
-          "why": "never measured, 63d old",
-          "age_days": 63
+          "why": "never measured, 64d old",
+          "age_days": 64
         },
         {
           "ticker": "NEM",
           "state": "stale",
-          "why": "never measured, 63d old",
-          "age_days": 63
+          "why": "never measured, 64d old",
+          "age_days": 64
         },
         {
           "ticker": "OMC",
           "state": "stale",
-          "why": "never measured, 63d old",
-          "age_days": 63
+          "why": "never measured, 64d old",
+          "age_days": 64
         }
       ],
       "unpriceable": [
@@ -1366,19 +1341,19 @@
           "ticker": "ETH",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 63
+          "age_days": 64
         },
         {
           "ticker": "BTC",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 63
+          "age_days": 64
         },
         {
           "ticker": "HYPE",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 63
+          "age_days": 64
         },
         {
           "ticker": "ETH",
@@ -1550,28 +1525,28 @@
   },
   "health": {
     "last_attempt": {
-      "at": "2026-12-29T03:22:01.885362+00:00",
-      "display": "Dec 28, 10:22 PM EST",
+      "at": "2026-12-29T11:54:08.558164+00:00",
+      "display": "Dec 29, 6:54 AM EST",
       "trigger": "github-actions",
       "ok": null,
       "error": "",
-      "age_hours": 0.07230892583333334
+      "age_hours": 0.07263737027777778
     },
     "last_success": {
-      "at": "2026-12-28T20:30:27.262478+00:00",
-      "display": "Dec 28, 3:30 PM EST",
+      "at": "2026-12-29T03:22:01.885362+00:00",
+      "display": "Dec 28, 10:22 PM EST",
       "trigger": "github-actions",
-      "age_hours": 6.931926393611111,
+      "age_hours": 8.607824259722221,
       "ingested": 0
     },
     "stale": true,
     "expected_hours": 6.0,
-    "overdue_hours": 0.9,
-    "stale_message": "No successful ingestion in 6.9h - 0.9h past the expected 6h schedule",
+    "overdue_hours": 2.6,
+    "stale_message": "No successful ingestion in 8.6h - 2.6h past the expected 6h schedule",
     "consecutive_failures": 0,
     "crashed_runs": 0,
     "sources": {
-      "count": 9,
+      "count": 8,
       "channels": 5,
       "newest_published": "2026-12-23T21:36:32+00:00",
       "newest_published_display": "Dec 23, 4:36 PM EST",
@@ -1579,10 +1554,10 @@
       "newest_ingested_display": "Dec 23, 9:12 PM EST"
     },
     "market_data": {
-      "attempted": "2026-12-29T03:25:21.493415+00:00",
-      "as_of": "2026-12-29T03:25:21.493415+00:00",
-      "as_of_display": "Dec 28, 10:25 PM EST",
-      "attempted_display": "Dec 28, 10:25 PM EST",
+      "attempted": "2026-12-29T11:57:31.343179+00:00",
+      "as_of": "2026-12-29T11:57:31.343179+00:00",
+      "as_of_display": "Dec 29, 6:57 AM EST",
+      "attempted_display": "Dec 29, 6:57 AM EST",
       "feed_healthy": true,
       "scanned": 2,
       "usable": 2,
@@ -1593,12 +1568,20 @@
     },
     "recent": [
       {
-        "started": "2026-12-29T03:22:01.885362+00:00",
-        "display": "Mon 10:22 PM EST",
+        "started": "2026-12-29T11:54:08.558164+00:00",
+        "display": "Tue 6:54 AM EST",
         "trigger": "github-actions",
         "ok": null,
         "error": "",
         "ingested": null
+      },
+      {
+        "started": "2026-12-29T03:22:01.885362+00:00",
+        "display": "Mon 10:22 PM EST",
+        "trigger": "github-actions",
+        "ok": true,
+        "error": "",
+        "ingested": 0
       },
       {
         "started": "2026-12-28T20:30:27.262478+00:00",
@@ -1643,14 +1626,6 @@
       {
         "started": "2026-12-27T10:52:38.083420+00:00",
         "display": "Sun 5:52 AM EST",
-        "trigger": "github-actions",
-        "ok": true,
-        "error": "",
-        "ingested": 0
-      },
-      {
-        "started": "2026-12-27T03:43:14.808411+00:00",
-        "display": "Sat 10:43 PM EST",
         "trigger": "github-actions",
         "ok": true,
         "error": "",
