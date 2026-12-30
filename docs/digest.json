@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T08:55:52.918902+00:00",
+  "generated_at": "2026-12-30T16:47:18.455485+00:00",
   "video_count": 8,
   "videos": [
     {
@@ -312,7 +312,7 @@
       "180": 0
     },
     "price_feed_healthy": true,
-    "last_run": "2026-12-30T08:55:53.038682+00:00",
+    "last_run": "2026-12-30T16:47:18.529427+00:00",
     "warning": "",
     "note": "Statistical conclusions need a few hundred resolved signals. At the 7-day horizon there are 159."
   },
@@ -326,8 +326,8 @@
     "diagnostics": [
       {
         "ticker": "SPY",
-        "bars": 1254,
-        "range": "2021-12-30 .. 2026-12-29",
+        "bars": 1255,
+        "range": "2021-12-30 .. 2026-12-30",
         "missing_fields": [],
         "usable": true,
         "last_fired": {
@@ -338,8 +338,8 @@
       },
       {
         "ticker": "QQQ",
-        "bars": 1254,
-        "range": "2021-12-30 .. 2026-12-29",
+        "bars": 1255,
+        "range": "2021-12-30 .. 2026-12-30",
         "missing_fields": [],
         "usable": true,
         "last_fired": {
@@ -789,294 +789,294 @@
       "META": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NVDA": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "TSLA": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CRWV": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 441,
+        "bars": 442,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "AAPL": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "LRCX": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NFLX": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "MSFT": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "IBM": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NBIS": {
         "status": "degraded",
         "detail": "2 move(s) >=35% - possible unadjusted split",
-        "bars": 549,
+        "bars": 550,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "AMD": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "GOOGL": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "T": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "TMUS": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "WDC": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "AXP": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "BE": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "UBER": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NCLH": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "HOOD": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "AMZN": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CVX": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "ORCL": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "VZ": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "XOM": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "TTWO": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "STX": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "SBUX": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "LLY": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "KO": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "KLAC": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CAT": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "V": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "SPGI": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "ADP": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "VRT": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "COR": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CGNX": {
         "status": "degraded",
         "detail": "1 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "NOK": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "CHPT": {
         "status": "degraded",
         "detail": "2 move(s) >=35% - possible unadjusted split",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "QQQ": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       },
       "SPY": {
         "status": "usable",
         "detail": "complete",
-        "bars": 1254,
+        "bars": 1255,
         "feed": "yfinance",
         "provider": "yfinance"
       }
@@ -1096,7 +1096,7 @@
           "ticker": "META",
           "state": "resolved",
           "why": "",
-          "age_days": 64,
+          "age_days": 65,
           "return_pct": -1.64,
           "relative": {
             "qqq_pct": 1.271,
@@ -1110,7 +1110,7 @@
           "ticker": "NVDA",
           "state": "resolved",
           "why": "",
-          "age_days": 64,
+          "age_days": 65,
           "return_pct": 0.9,
           "relative": {
             "qqq_pct": 1.271,
@@ -1124,7 +1124,7 @@
           "ticker": "TSLA",
           "state": "resolved",
           "why": "",
-          "age_days": 64,
+          "age_days": 65,
           "return_pct": 4.04,
           "relative": {
             "qqq_pct": 1.271,
@@ -1138,7 +1138,7 @@
           "ticker": "CRWV",
           "state": "resolved",
           "why": "",
-          "age_days": 64,
+          "age_days": 65,
           "return_pct": 7.94,
           "relative": {
             "qqq_pct": 1.271,
@@ -1152,7 +1152,7 @@
           "ticker": "AAPL",
           "state": "resolved",
           "why": "",
-          "age_days": 64,
+          "age_days": 65,
           "return_pct": 0.93,
           "relative": {
             "qqq_pct": 1.271,
@@ -1166,7 +1166,7 @@
           "ticker": "LRCX",
           "state": "resolved",
           "why": "",
-          "age_days": 64,
+          "age_days": 65,
           "return_pct": 1.41,
           "relative": {
             "qqq_pct": 1.271,
@@ -1180,7 +1180,7 @@
           "ticker": "NFLX",
           "state": "resolved",
           "why": "",
-          "age_days": 64,
+          "age_days": 65,
           "return_pct": -2.16,
           "relative": {
             "qqq_pct": 1.271,
@@ -1194,7 +1194,7 @@
           "ticker": "MSFT",
           "state": "resolved",
           "why": "",
-          "age_days": 64,
+          "age_days": 65,
           "return_pct": -0.24,
           "relative": {
             "qqq_pct": 1.271,
@@ -1208,7 +1208,7 @@
           "ticker": "IBM",
           "state": "resolved",
           "why": "",
-          "age_days": 64,
+          "age_days": 65,
           "return_pct": -1.26,
           "relative": {
             "qqq_pct": 1.271,
@@ -1222,7 +1222,7 @@
           "ticker": "NBIS",
           "state": "resolved",
           "why": "",
-          "age_days": 64,
+          "age_days": 65,
           "return_pct": 11.22,
           "relative": {
             "qqq_pct": 1.271,
@@ -1236,7 +1236,7 @@
           "ticker": "AMD",
           "state": "resolved",
           "why": "",
-          "age_days": 64,
+          "age_days": 65,
           "return_pct": 5.45,
           "relative": {
             "qqq_pct": 1.271,
@@ -1250,7 +1250,7 @@
           "ticker": "GOOGL",
           "state": "resolved",
           "why": "",
-          "age_days": 64,
+          "age_days": 65,
           "return_pct": 1.19,
           "relative": {
             "qqq_pct": 1.271,
@@ -1266,74 +1266,74 @@
         {
           "ticker": "SOFI",
           "state": "stale",
-          "why": "never measured, 64d old",
-          "age_days": 64
+          "why": "never measured, 65d old",
+          "age_days": 65
         },
         {
           "ticker": "RDDT",
           "state": "stale",
-          "why": "never measured, 64d old",
-          "age_days": 64
+          "why": "never measured, 65d old",
+          "age_days": 65
         },
         {
           "ticker": "NOW",
           "state": "stale",
-          "why": "never measured, 64d old",
-          "age_days": 64
+          "why": "never measured, 65d old",
+          "age_days": 65
         },
         {
           "ticker": "SNDK",
           "state": "stale",
-          "why": "never measured, 64d old",
-          "age_days": 64
+          "why": "never measured, 65d old",
+          "age_days": 65
         },
         {
           "ticker": "SMH",
           "state": "stale",
-          "why": "never measured, 64d old",
-          "age_days": 64
+          "why": "never measured, 65d old",
+          "age_days": 65
         },
         {
           "ticker": "QS",
           "state": "stale",
-          "why": "never measured, 64d old",
-          "age_days": 64
+          "why": "never measured, 65d old",
+          "age_days": 65
         },
         {
           "ticker": "CRWD",
           "state": "stale",
-          "why": "never measured, 64d old",
-          "age_days": 64
+          "why": "never measured, 65d old",
+          "age_days": 65
         },
         {
           "ticker": "CPAY",
           "state": "stale",
-          "why": "never measured, 64d old",
-          "age_days": 64
+          "why": "never measured, 65d old",
+          "age_days": 65
         },
         {
           "ticker": "MRNA",
           "state": "stale",
-          "why": "never measured, 64d old",
-          "age_days": 64
+          "why": "never measured, 65d old",
+          "age_days": 65
         },
         {
           "ticker": "DECK",
           "state": "stale",
-          "why": "never measured, 64d old",
-          "age_days": 64
+          "why": "never measured, 65d old",
+          "age_days": 65
         },
         {
           "ticker": "NEM",
           "state": "stale",
-          "why": "never measured, 64d old",
-          "age_days": 64
+          "why": "never measured, 65d old",
+          "age_days": 65
         },
         {
           "ticker": "OMC",
           "state": "stale",
-          "why": "never measured, 64d old",
-          "age_days": 64
+          "why": "never measured, 65d old",
+          "age_days": 65
         }
       ],
       "unpriceable": [
@@ -1341,19 +1341,19 @@
           "ticker": "ETH",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 64
+          "age_days": 65
         },
         {
           "ticker": "BTC",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 64
+          "age_days": 65
         },
         {
           "ticker": "HYPE",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 64
+          "age_days": 65
         },
         {
           "ticker": "ETH",
@@ -1525,18 +1525,18 @@
   },
   "health": {
     "last_attempt": {
-      "at": "2026-12-30T08:52:39.253761+00:00",
-      "display": "Dec 30, 3:52 AM EST",
+      "at": "2026-12-30T16:44:04.678486+00:00",
+      "display": "Dec 30, 11:44 AM EST",
       "trigger": "github-actions",
       "ok": null,
       "error": "",
-      "age_hours": 0.07004709277777778
+      "age_hours": 0.06992254416666667
     },
     "last_success": {
-      "at": "2026-12-30T01:03:44.648015+00:00",
-      "display": "Dec 29, 8:03 PM EST",
+      "at": "2026-12-30T08:52:39.253761+00:00",
+      "display": "Dec 30, 3:52 AM EST",
       "trigger": "github-actions",
-      "age_hours": 7.885215355555556,
+      "age_hours": 7.926984967777778,
       "ingested": 0
     },
     "stale": true,
@@ -1554,10 +1554,10 @@
       "newest_ingested_display": "Dec 23, 9:12 PM EST"
     },
     "market_data": {
-      "attempted": "2026-12-30T08:55:53.038682+00:00",
-      "as_of": "2026-12-30T08:55:53.038682+00:00",
-      "as_of_display": "Dec 30, 3:55 AM EST",
-      "attempted_display": "Dec 30, 3:55 AM EST",
+      "attempted": "2026-12-30T16:47:18.529427+00:00",
+      "as_of": "2026-12-30T16:47:18.529427+00:00",
+      "as_of_display": "Dec 30, 11:47 AM EST",
+      "attempted_display": "Dec 30, 11:47 AM EST",
       "feed_healthy": true,
       "scanned": 2,
       "usable": 2,
@@ -1568,12 +1568,20 @@
     },
     "recent": [
       {
-        "started": "2026-12-30T08:52:39.253761+00:00",
-        "display": "Wed 3:52 AM EST",
+        "started": "2026-12-30T16:44:04.678486+00:00",
+        "display": "Wed 11:44 AM EST",
         "trigger": "github-actions",
         "ok": null,
         "error": "",
         "ingested": null
+      },
+      {
+        "started": "2026-12-30T08:52:39.253761+00:00",
+        "display": "Wed 3:52 AM EST",
+        "trigger": "github-actions",
+        "ok": true,
+        "error": "",
+        "ingested": 0
       },
       {
         "started": "2026-12-30T01:03:44.648015+00:00",
@@ -1618,14 +1626,6 @@
       {
         "started": "2026-12-28T09:08:02.953549+00:00",
         "display": "Mon 4:08 AM EST",
-        "trigger": "github-actions",
-        "ok": true,
-        "error": "",
-        "ingested": 0
-      },
-      {
-        "started": "2026-12-28T01:52:30.374103+00:00",
-        "display": "Sun 8:52 PM EST",
         "trigger": "github-actions",
         "ok": true,
         "error": "",
