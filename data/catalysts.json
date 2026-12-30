@@ -1,5 +1,29 @@
 [
   {
+    "event_id": "cat_8655541140e0dc",
+    "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+    "source": "Fed Monetary Policy",
+    "published": "2026-12-30T19:00:00+00:00",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+    "category": "macro",
+    "body_chars": 758,
+    "has_body": true,
+    "findings": {
+      "affected_sectors": [
+        "financials",
+        "broad market",
+        "rates"
+      ],
+      "direction": "unclear",
+      "event_type": "macro_rates",
+      "is_market_relevant": true,
+      "materiality": 2,
+      "scheduled_date": "",
+      "summary": "The Federal Reserve released the minutes of the December 8-9, 2026 FOMC meeting, which describe economic and financial conditions as known at that meeting. The release notes minutes are generally published three weeks after each policy decision.",
+      "companies": []
+    }
+  },
+  {
     "event_id": "cat_2465c25568b0fa",
     "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
     "source": "SEC Press Releases",
