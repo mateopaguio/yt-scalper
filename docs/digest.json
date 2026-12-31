@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:40:29.595644+00:00",
+  "generated_at": "2026-12-31T03:21:24.375224+00:00",
   "video_count": 0,
   "videos": [],
   "aggregate": {
@@ -90,7 +90,7 @@
         "summary": "The Federal Reserve released the minutes of the December 8-9, 2026 FOMC meeting, which describe economic and financial conditions as known at that meeting. The release notes minutes are generally published three weeks after each policy decision.",
         "companies": []
       },
-      "_state": "new"
+      "_state": "seen"
     }
   ],
   "ledger": {},
@@ -137,7 +137,7 @@
       "180": 0
     },
     "price_feed_healthy": true,
-    "last_run": "2026-12-30T22:40:29.703993+00:00",
+    "last_run": "2026-12-31T03:21:24.493396+00:00",
     "warning": "",
     "note": "Statistical conclusions need a few hundred resolved signals. At the 7-day horizon there are 159."
   },
@@ -207,7 +207,9 @@
     "caveat": "Research priority order, not a trade signal. No component has been validated against realised outcomes yet."
   },
   "catalyst_changes": {
-    "new": [
+    "new": [],
+    "updated": [],
+    "unchanged": [
       {
         "event_id": "cat_8655541140e0dc",
         "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
@@ -231,17 +233,15 @@
           "summary": "The Federal Reserve released the minutes of the December 8-9, 2026 FOMC meeting, which describe economic and financial conditions as known at that meeting. The release notes minutes are generally published three weeks after each policy decision.",
           "companies": []
         },
-        "_state": "new"
+        "_state": "seen"
       }
     ],
-    "updated": [],
-    "unchanged": [],
     "counts": {
-      "new": 1,
+      "new": 0,
       "updated": 0,
-      "unchanged": 0
+      "unchanged": 1
     },
-    "known_events": 210,
+    "known_events": 211,
     "note": "Freshness is measured against our own record, not against a publication date. An event is new because we have never stored it, not because it was published recently."
   },
   "funnel": {
@@ -1210,19 +1210,19 @@
           "ticker": "ETH",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 60
+          "age_days": 61
         },
         {
           "ticker": "BTC",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 60
+          "age_days": 61
         },
         {
           "ticker": "HYPE",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 60
+          "age_days": 61
         }
       ],
       "failed": []
@@ -1386,7 +1386,7 @@
           "summary": "The Federal Reserve released the minutes of the December 8-9, 2026 FOMC meeting, which describe economic and financial conditions as known at that meeting. The release notes minutes are generally published three weeks after each policy decision.",
           "companies": []
         },
-        "_state": "new",
+        "_state": "seen",
         "_radar": {
           "bucket": "archive",
           "reason": "no verified public company behind it",
@@ -1397,7 +1397,7 @@
             "why": "758 characters of announcement text"
           },
           "materiality": 2,
-          "age_days": 0.15377267872685185
+          "age_days": 0.34888244083333336
         }
       }
     ],
@@ -1416,18 +1416,18 @@
   },
   "health": {
     "last_attempt": {
-      "at": "2026-12-30T22:37:03.600746+00:00",
-      "display": "Dec 30, 5:37 PM EST",
+      "at": "2026-12-31T03:18:10.386202+00:00",
+      "display": "Dec 30, 10:18 PM EST",
       "trigger": "github-actions",
       "ok": null,
       "error": "",
-      "age_hours": 0.0728775725
+      "age_hours": 0.07029368
     },
     "last_success": {
-      "at": "2026-12-30T16:44:04.678486+00:00",
-      "display": "Dec 30, 11:44 AM EST",
+      "at": "2026-12-30T22:37:03.600746+00:00",
+      "display": "Dec 30, 5:37 PM EST",
       "trigger": "github-actions",
-      "age_hours": 5.955911533611111,
+      "age_hours": 4.755511862222222,
       "ingested": 0
     },
     "stale": false,
@@ -1445,10 +1445,10 @@
       "newest_ingested_display": "not recorded before this release"
     },
     "market_data": {
-      "attempted": "2026-12-30T22:40:29.703993+00:00",
-      "as_of": "2026-12-30T22:40:29.703993+00:00",
-      "as_of_display": "Dec 30, 5:40 PM EST",
-      "attempted_display": "Dec 30, 5:40 PM EST",
+      "attempted": "2026-12-31T03:21:24.493396+00:00",
+      "as_of": "2026-12-31T03:21:24.493396+00:00",
+      "as_of_display": "Dec 30, 10:21 PM EST",
+      "attempted_display": "Dec 30, 10:21 PM EST",
       "feed_healthy": true,
       "scanned": 2,
       "usable": 2,
@@ -1459,12 +1459,20 @@
     },
     "recent": [
       {
-        "started": "2026-12-30T22:37:03.600746+00:00",
-        "display": "Wed 5:37 PM EST",
+        "started": "2026-12-31T03:18:10.386202+00:00",
+        "display": "Wed 10:18 PM EST",
         "trigger": "github-actions",
         "ok": null,
         "error": "",
         "ingested": null
+      },
+      {
+        "started": "2026-12-30T22:37:03.600746+00:00",
+        "display": "Wed 5:37 PM EST",
+        "trigger": "github-actions",
+        "ok": true,
+        "error": "",
+        "ingested": 0
       },
       {
         "started": "2026-12-30T16:44:04.678486+00:00",
@@ -1509,14 +1517,6 @@
       {
         "started": "2026-12-29T03:22:01.885362+00:00",
         "display": "Mon 10:22 PM EST",
-        "trigger": "github-actions",
-        "ok": true,
-        "error": "",
-        "ingested": 0
-      },
-      {
-        "started": "2026-12-28T20:30:27.262478+00:00",
-        "display": "Mon 3:30 PM EST",
         "trigger": "github-actions",
         "ok": true,
         "error": "",
