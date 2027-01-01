@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:09:29.291896+00:00",
+  "generated_at": "2027-01-01T17:54:52.030145+00:00",
   "video_count": 0,
   "videos": [],
   "aggregate": {
@@ -137,7 +137,7 @@
       "180": 0
     },
     "price_feed_healthy": true,
-    "last_run": "2027-01-01T09:09:29.352041+00:00",
+    "last_run": "2027-01-01T17:54:52.149331+00:00",
     "warning": "",
     "note": "Statistical conclusions need a few hundred resolved signals. At the 7-day horizon there are 159."
   },
@@ -947,7 +947,7 @@
           "ticker": "META",
           "state": "resolved",
           "why": "",
-          "age_days": 66,
+          "age_days": 67,
           "return_pct": -1.64,
           "relative": {
             "qqq_pct": 1.271,
@@ -961,7 +961,7 @@
           "ticker": "NVDA",
           "state": "resolved",
           "why": "",
-          "age_days": 66,
+          "age_days": 67,
           "return_pct": 0.9,
           "relative": {
             "qqq_pct": 1.271,
@@ -975,7 +975,7 @@
           "ticker": "TSLA",
           "state": "resolved",
           "why": "",
-          "age_days": 66,
+          "age_days": 67,
           "return_pct": 4.04,
           "relative": {
             "qqq_pct": 1.271,
@@ -989,7 +989,7 @@
           "ticker": "CRWV",
           "state": "resolved",
           "why": "",
-          "age_days": 66,
+          "age_days": 67,
           "return_pct": 7.94,
           "relative": {
             "qqq_pct": 1.271,
@@ -1003,7 +1003,7 @@
           "ticker": "AAPL",
           "state": "resolved",
           "why": "",
-          "age_days": 66,
+          "age_days": 67,
           "return_pct": 0.93,
           "relative": {
             "qqq_pct": 1.271,
@@ -1017,7 +1017,7 @@
           "ticker": "LRCX",
           "state": "resolved",
           "why": "",
-          "age_days": 66,
+          "age_days": 67,
           "return_pct": 1.41,
           "relative": {
             "qqq_pct": 1.271,
@@ -1031,7 +1031,7 @@
           "ticker": "NFLX",
           "state": "resolved",
           "why": "",
-          "age_days": 66,
+          "age_days": 67,
           "return_pct": -2.16,
           "relative": {
             "qqq_pct": 1.271,
@@ -1045,7 +1045,7 @@
           "ticker": "MSFT",
           "state": "resolved",
           "why": "",
-          "age_days": 66,
+          "age_days": 67,
           "return_pct": -0.24,
           "relative": {
             "qqq_pct": 1.271,
@@ -1059,7 +1059,7 @@
           "ticker": "IBM",
           "state": "resolved",
           "why": "",
-          "age_days": 66,
+          "age_days": 67,
           "return_pct": -1.26,
           "relative": {
             "qqq_pct": 1.271,
@@ -1073,7 +1073,7 @@
           "ticker": "NBIS",
           "state": "resolved",
           "why": "",
-          "age_days": 66,
+          "age_days": 67,
           "return_pct": 11.22,
           "relative": {
             "qqq_pct": 1.271,
@@ -1087,7 +1087,7 @@
           "ticker": "AMD",
           "state": "resolved",
           "why": "",
-          "age_days": 66,
+          "age_days": 67,
           "return_pct": 5.45,
           "relative": {
             "qqq_pct": 1.271,
@@ -1101,7 +1101,7 @@
           "ticker": "GOOGL",
           "state": "resolved",
           "why": "",
-          "age_days": 66,
+          "age_days": 67,
           "return_pct": 1.19,
           "relative": {
             "qqq_pct": 1.271,
@@ -1117,74 +1117,74 @@
         {
           "ticker": "SOFI",
           "state": "stale",
-          "why": "never measured, 66d old",
-          "age_days": 66
+          "why": "never measured, 67d old",
+          "age_days": 67
         },
         {
           "ticker": "RDDT",
           "state": "stale",
-          "why": "never measured, 66d old",
-          "age_days": 66
+          "why": "never measured, 67d old",
+          "age_days": 67
         },
         {
           "ticker": "NOW",
           "state": "stale",
-          "why": "never measured, 66d old",
-          "age_days": 66
+          "why": "never measured, 67d old",
+          "age_days": 67
         },
         {
           "ticker": "SNDK",
           "state": "stale",
-          "why": "never measured, 66d old",
-          "age_days": 66
+          "why": "never measured, 67d old",
+          "age_days": 67
         },
         {
           "ticker": "SMH",
           "state": "stale",
-          "why": "never measured, 66d old",
-          "age_days": 66
+          "why": "never measured, 67d old",
+          "age_days": 67
         },
         {
           "ticker": "QS",
           "state": "stale",
-          "why": "never measured, 66d old",
-          "age_days": 66
+          "why": "never measured, 67d old",
+          "age_days": 67
         },
         {
           "ticker": "CRWD",
           "state": "stale",
-          "why": "never measured, 66d old",
-          "age_days": 66
+          "why": "never measured, 67d old",
+          "age_days": 67
         },
         {
           "ticker": "CPAY",
           "state": "stale",
-          "why": "never measured, 66d old",
-          "age_days": 66
+          "why": "never measured, 67d old",
+          "age_days": 67
         },
         {
           "ticker": "MRNA",
           "state": "stale",
-          "why": "never measured, 66d old",
-          "age_days": 66
+          "why": "never measured, 67d old",
+          "age_days": 67
         },
         {
           "ticker": "DECK",
           "state": "stale",
-          "why": "never measured, 66d old",
-          "age_days": 66
+          "why": "never measured, 67d old",
+          "age_days": 67
         },
         {
           "ticker": "NEM",
           "state": "stale",
-          "why": "never measured, 66d old",
-          "age_days": 66
+          "why": "never measured, 67d old",
+          "age_days": 67
         },
         {
           "ticker": "OMC",
           "state": "stale",
-          "why": "never measured, 66d old",
-          "age_days": 66
+          "why": "never measured, 67d old",
+          "age_days": 67
         }
       ],
       "unpriceable": [
@@ -1192,19 +1192,19 @@
           "ticker": "ETH",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 66
+          "age_days": 67
         },
         {
           "ticker": "BTC",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 66
+          "age_days": 67
         },
         {
           "ticker": "HYPE",
           "state": "unpriceable",
           "why": "not a US equity - no price source configured",
-          "age_days": 66
+          "age_days": 67
         },
         {
           "ticker": "ETH",
@@ -1397,7 +1397,7 @@
             "why": "758 characters of announcement text"
           },
           "materiality": 2,
-          "age_days": 1.5905650731249998
+          "age_days": 1.9554457552662037
         }
       }
     ],
@@ -1416,24 +1416,24 @@
   },
   "health": {
     "last_attempt": {
-      "at": "2027-01-01T09:06:18.788138+00:00",
-      "display": "Jan 01, 4:06 AM EST",
+      "at": "2027-01-01T17:51:40.192097+00:00",
+      "display": "Jan 01, 12:51 PM EST",
       "trigger": "github-actions",
       "ok": null,
       "error": "",
-      "age_hours": 0.06834294416666667
+      "age_hours": 0.06953382888888889
     },
     "last_success": {
-      "at": "2027-01-01T01:04:54.608553+00:00",
-      "display": "Dec 31, 8:04 PM EST",
+      "at": "2027-01-01T09:06:18.788138+00:00",
+      "display": "Jan 01, 4:06 AM EST",
       "trigger": "github-actions",
-      "age_hours": 8.091726162222223,
+      "age_hours": 8.825479373055556,
       "ingested": 0
     },
     "stale": true,
     "expected_hours": 6.0,
-    "overdue_hours": 2.1,
-    "stale_message": "No successful ingestion in 8.1h - 2.1h past the expected 6h schedule",
+    "overdue_hours": 2.8,
+    "stale_message": "No successful ingestion in 8.8h - 2.8h past the expected 6h schedule",
     "consecutive_failures": 0,
     "crashed_runs": 0,
     "sources": {
@@ -1445,10 +1445,10 @@
       "newest_ingested_display": "not recorded before this release"
     },
     "market_data": {
-      "attempted": "2027-01-01T09:09:29.352041+00:00",
-      "as_of": "2027-01-01T09:09:29.352041+00:00",
-      "as_of_display": "Jan 01, 4:09 AM EST",
-      "attempted_display": "Jan 01, 4:09 AM EST",
+      "attempted": "2027-01-01T17:54:52.149331+00:00",
+      "as_of": "2027-01-01T17:54:52.149331+00:00",
+      "as_of_display": "Jan 01, 12:54 PM EST",
+      "attempted_display": "Jan 01, 12:54 PM EST",
       "feed_healthy": true,
       "scanned": 2,
       "usable": 2,
@@ -1459,12 +1459,20 @@
     },
     "recent": [
       {
-        "started": "2027-01-01T09:06:18.788138+00:00",
-        "display": "Fri 4:06 AM EST",
+        "started": "2027-01-01T17:51:40.192097+00:00",
+        "display": "Fri 12:51 PM EST",
         "trigger": "github-actions",
         "ok": null,
         "error": "",
         "ingested": null
+      },
+      {
+        "started": "2027-01-01T09:06:18.788138+00:00",
+        "display": "Fri 4:06 AM EST",
+        "trigger": "github-actions",
+        "ok": true,
+        "error": "",
+        "ingested": 0
       },
       {
         "started": "2027-01-01T01:04:54.608553+00:00",
@@ -1509,14 +1517,6 @@
       {
         "started": "2026-12-30T16:44:04.678486+00:00",
         "display": "Wed 11:44 AM EST",
-        "trigger": "github-actions",
-        "ok": true,
-        "error": "",
-        "ingested": 0
-      },
-      {
-        "started": "2026-12-30T08:52:39.253761+00:00",
-        "display": "Wed 3:52 AM EST",
         "trigger": "github-actions",
         "ok": true,
         "error": "",
